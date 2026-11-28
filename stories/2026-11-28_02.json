@@ -1,0 +1,64 @@
+{
+ "date": "2026-11-28",
+ "edition": "abend",
+ "say": {},
+ "scenes": [
+  {
+   "type": "headline",
+   "label": "Politik",
+   "headline": "Schweiz stimmt über vier Vorlagen ab",
+   "source": "Quelle: Bundesrat, SRF",
+   "vo": "Morgen ist Abstimmungssonntag. Die Schweiz entscheidet über vier eidgenössische Vorlagen. Dazu kommen kantonale Abstimmungen und Wahlen."
+  },
+  {
+   "type": "photo",
+   "image": "File:Bundeshaus in Bern 2022.jpg",
+   "label": "Was steht an?",
+   "text": "AHV, Kriegsmaterial, Feuerwerk und Heiratsstrafe",
+   "vo": "Es geht um die Finanzierung der dreizehnten AHV-Rente, um Waffenexporte, um lautes Feuerwerk und um die Steuern von Ehepaaren. Hier ist der Überblick."
+  },
+  {
+   "type": "number",
+   "label": "1 · AHV",
+   "number": "0,4",
+   "unit": "%-Punkte",
+   "text": "mehr Mehrwertsteuer für die 13. AHV-Rente",
+   "source": "Quelle: Bundesrat, SRF",
+   "vo": "Die Mehrwertsteuer soll um null Komma vier Prozentpunkte steigen. Das bringt laut Bund rund eine Komma vier Milliarden Franken pro Jahr. Lebensmittel und Medikamente sind ausgenommen. Bundesrat und Parlament sagen Ja. Weil die Verfassung ändert, braucht es auch die Mehrheit der Kantone."
+  },
+  {
+   "type": "statement",
+   "text": [
+    "Waffenexporte an Partner|staaten werden einfacher.",
+    "Auch wenn diese in einen Konflikt verwickelt sind.",
+    "Lieferungen an die Ukraine bleiben verboten."
+   ],
+   "vo": "Beim Kriegsmaterialgesetz sollen Exporte an westliche Partnerstaaten einfacher werden. Das gilt auch, wenn diese in einen bewaffneten Konflikt verwickelt sind. Lieferungen an die Ukraine bleiben laut Bund verboten."
+  },
+  {
+   "type": "photo",
+   "image": "File:Bern Parliament Plaza Flagged Wide 2019-09-13 23-11.jpg",
+   "label": "Zwei Initiativen",
+   "text": "Weniger Feuerwerk, keine Heiratsstrafe",
+   "vo": "Die Feuerwerks-Initiative will lautes Feuerwerk einschränken, leises bliebe erlaubt. Die Initiative der Mitte will, dass Ehepaare bei der Bundessteuer nicht mehr zahlen als unverheiratete Paare."
+  },
+  {
+   "type": "number",
+   "label": "Wie geht es weiter?",
+   "number": "12",
+   "unit": "Uhr",
+   "text": "Dann schliessen morgen die Urnen",
+   "source": "Quelle: SRF, YouGov, gfs.bern",
+   "vo": "Laut Umfragen liegt bei der AHV-Finanzierung das Nein vorne. Beim Kriegsmaterialgesetz, das linke Parteien per Referendum bekämpfen, wird es knapp. Die Urnen schliessen morgen um zwölf Uhr, die ersten Resultate kommen am Nachmittag."
+  }
+ ],
+ "title": "Abstimmungssonntag: AHV, Kriegsmaterial, Feuerwerk und Heiratsstrafe kurz erklärt",
+ "caption": "Am Sonntag stimmt die Schweiz über vier Vorlagen ab: mehr Mehrwertsteuer für die 13. AHV-Rente, ein gelockertes Kriegsmaterialgesetz, die Feuerwerks-Initiative und die Initiative gegen die Heiratsstrafe. Umfragen zeigen bei der AHV ein Nein-Lager vorne und beim Kriegsmaterialgesetz ein knappes Rennen. Die Urnen schliessen um 12 Uhr.",
+ "hashtags": [
+  "schweiz",
+  "news",
+  "swissnews",
+  "abstimmung",
+  "ahv"
+ ]
+}
