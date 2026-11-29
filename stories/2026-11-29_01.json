@@ -1,0 +1,49 @@
+{
+ "date": "2026-11-29",
+ "edition": "morgen",
+ "say": {
+  "Muci": "Mutsi",
+  "Mountain": "Mauntän"
+ },
+ "scenes": [
+  {
+   "type": "recap",
+   "title": "Das Wichtigste seit gestern",
+   "items": [
+    {"label": "Ski", "text": "Super-G wegen Wetter abgesagt"},
+    {"label": "Fussball", "text": "GC schlägt Basel in letzter Minute"},
+    {"label": "Abstimmung", "text": "Heute vier Vorlagen an der Urne"}
+   ],
+   "vo": "Das sind die wichtigsten Meldungen seit gestern Morgen. Im Ski-Weltcup fällt der erste Super-G der Männer dem Wetter zum Opfer. GC schlägt den FC Basel in letzter Minute. Und heute stimmt die Schweiz über vier Vorlagen ab."
+  },
+  {
+   "type": "headline",
+   "label": "1 · Ski",
+   "headline": "Wetter stoppt Super-G in Copper Mountain",
+   "source": "Quelle: Keystone-SDA, APA",
+   "vo": "In Copper Mountain in Colorado ist der Super-G der Männer abgesagt worden. Grund sind Neuschnee und Wind, teilt der Ski-Verband FIS mit. Marco Odermatt und Franjo von Allmen müssen weiter warten. Heute ist dort ein Riesenslalom geplant."
+  },
+  {
+   "type": "number",
+   "label": "2 · Fussball",
+   "number": "2:1",
+   "unit": "für GC",
+   "text": "Nikolas Muci trifft in letzter Minute gegen Basel",
+   "source": "Quelle: Nau, Tages-Anzeiger",
+   "vo": "In der Super League gewinnt GC gegen den FC Basel zwei zu eins. Das Siegtor schiesst Nikolas Muci kurz vor Schluss. Für Basel ist es ein weiterer Rückschlag."
+  },
+  {
+   "type": "place",
+   "label": "3 · Abstimmung",
+   "place": "Bern",
+   "lat": 46.948,
+   "lon": 7.4474,
+   "line": "Abstimmungssonntag · Urnen schliessen um 12 Uhr",
+   "source": "Quelle: Bundesrat, SRF",
+   "vo": "Heute ist Abstimmungssonntag. Es geht um die dreizehnte AHV-Rente, das Kriegsmaterialgesetz, das Feuerwerk und die Heiratsstrafe. Die Urnen schliessen um zwölf Uhr. Erste Resultate kommen am Nachmittag."
+  }
+ ],
+ "title": "Super-G in Copper Mountain abgesagt, GC schlägt Basel, heute Abstimmungssonntag",
+ "caption": "Der erste Super-G der Männer in Copper Mountain fällt wegen Neuschnee und Wind aus, heute ist dort ein Riesenslalom geplant. In der Super League gewinnt GC dank eines späten Tors von Nikolas Muci 2:1 gegen den FC Basel. Heute stimmt die Schweiz über vier Vorlagen ab, die Urnen schliessen um 12 Uhr.",
+ "hashtags": ["schweiz", "news", "swissnews", "skiweltcup", "abstimmung"]
+}
