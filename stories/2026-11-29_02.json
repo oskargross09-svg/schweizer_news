@@ -1,0 +1,68 @@
+{
+ "date": "2026-11-29",
+ "edition": "abend",
+ "say": {
+  "Baume-Schneider": "Bohm-Schneider"
+ },
+ "scenes": [
+  {
+   "type": "headline",
+   "label": "Politik",
+   "headline": "Stimmvolk lehnt AHV-Mehrwertsteuer ab",
+   "source": "Quelle: Keystone-SDA, swissinfo",
+   "vo": "Die Schweiz sagt Nein zu einer höheren Mehrwertsteuer für die AHV. Damit fehlt das Geld für die dreizehnte AHV-Rente. Was heisst das jetzt?"
+  },
+  {
+   "type": "number",
+   "label": "Das Resultat",
+   "number": "55,2",
+   "unit": "%",
+   "text": "Nein – auch 24 von 26 Kantonen lehnen ab",
+   "source": "Quelle: Keystone-SDA, swissinfo",
+   "vo": "Fünfundfünfzig Komma zwei Prozent stimmen Nein. Auch die Kantone sagen klar Nein, vierundzwanzig von sechsundzwanzig. Nur Basel-Stadt und Neuenburg sagen Ja."
+  },
+  {
+   "type": "photo",
+   "image": "File:Bundeshaus in Bern 2022.jpg",
+   "label": "Was heisst das?",
+   "text": "Die 13. AHV-Rente kommt trotzdem.",
+   "vo": "Wichtig: Die dreizehnte AHV-Rente kommt trotzdem. Sie wird wie geplant ausbezahlt, zum ersten Mal diesen Dezember. Offen ist nur, wer sie bezahlt."
+  },
+  {
+   "type": "number",
+   "label": "Das Problem",
+   "number": "4",
+   "unit": "Mrd. CHF",
+   "text": "fehlen der AHV pro Jahr, sagt der Bundesrat",
+   "source": "Quelle: Blick, swissinfo",
+   "vo": "Laut Sozialministerin Elisabeth Baume-Schneider fehlen rund vier Milliarden Franken pro Jahr. Die Mehrwertsteuer hätte etwa eineinhalb Milliarden gebracht. Ohne neues Geld schrumpft der AHV-Fonds schneller. Die Situation sei ernst, sagt sie."
+  },
+  {
+   "type": "statement",
+   "text": [
+    "Anfang 2027 prüft der Bundesrat neue Lösungen.",
+    "Auch ein höheres Rentenalter ist eine offene Frage.",
+    "Die Stabilität der AHV hat oberste Priorität."
+   ],
+   "vo": "Anfang 2027 will der Bundesrat eine Auslegeordnung machen. Auch ein höheres Rentenalter ist laut Baume-Schneider eine offene Frage. Ihre oberste Priorität sei eine stabile AHV."
+  },
+  {
+   "type": "number",
+   "label": "Die anderen Vorlagen",
+   "number": "3",
+   "unit": "weitere Entscheide",
+   "text": "Ja zu Kriegs|material|gesetz und Feuerwerks|initiative, Nein zur Mitte-Initiative",
+   "source": "Quelle: SRF, swissinfo",
+   "vo": "Auch die anderen Entscheide sind gefallen. Das neue Kriegsmaterialgesetz wird angenommen. Die Feuerwerksinitiative ebenfalls, laute Privatfeuerwerke werden eingeschränkt. Die Initiative der Mitte gegen die Heiratsstrafe scheitert."
+  }
+ ],
+ "title": "Nein zur AHV-Mehrwertsteuer: Was jetzt mit der 13. AHV-Rente passiert",
+ "caption": "Die Schweiz lehnt eine höhere Mehrwertsteuer für die 13. AHV-Rente mit 55,2 Prozent ab, 24 von 26 Kantonen sagen Nein. Die Rente wird trotzdem ab Dezember ausbezahlt, doch laut Bundesrat fehlen der AHV rund vier Milliarden Franken pro Jahr. Anfang 2027 will der Bundesrat neue Lösungen prüfen. Angenommen wurden das Kriegsmaterialgesetz und die Feuerwerksinitiative, die Mitte-Initiative scheitert.",
+ "hashtags": [
+  "schweiz",
+  "news",
+  "swissnews",
+  "ahv",
+  "abstimmung"
+ ]
+}
