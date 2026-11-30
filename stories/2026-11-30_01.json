@@ -1,0 +1,64 @@
+{
+ "date": "2026-11-30",
+ "edition": "morgen",
+ "say": {
+  "Pinheiro": "Pinjäiro",
+  "Killington": "Killingten",
+  "Meillard": "Mejaa"
+ },
+ "scenes": [
+  {
+   "type": "recap",
+   "title": "Das Wichtigste seit gestern",
+   "items": [
+    {
+     "label": "Ski",
+     "text": "Camille Rast gewinnt in Killington"
+    },
+    {
+     "label": "Ski",
+     "text": "Odermatt nur Achter im Riesenslalom"
+    },
+    {
+     "label": "Abstimmung",
+     "text": "Klares Ja zur Feuerwerks|initiative"
+    }
+   ],
+   "vo": "Das sind die wichtigsten Meldungen seit gestern Morgen. Camille Rast gewinnt den Slalom in Killington. Marco Odermatt verpasst in Copper Mountain das Podest klar. Und die Feuerwerksinitiative wird deutlich angenommen."
+  },
+  {
+   "type": "headline",
+   "label": "1 · Ski",
+   "headline": "Camille Rast gewinnt Slalom in Killington",
+   "source": "Quelle: SRF, AFP",
+   "vo": "Camille Rast gewinnt den Slalom im amerikanischen Killington. Die Walliserin siegt neun Hundertstel vor Lara Colturi aus Albanien. Mikaela Shiffrin wird Dritte. Für Rast ist es der zweite Sieg in Killington nach 2024. Wendy Holdener scheidet aus."
+  },
+  {
+   "type": "number",
+   "label": "2 · Ski",
+   "number": "8.",
+   "unit": "Rang",
+   "text": "Marco Odermatt im Riesenslalom von Copper Mountain",
+   "source": "Quelle: Nau, RTS",
+   "vo": "Bei den Männern gewinnt Lucas Pinheiro Braathen den Riesenslalom in Copper Mountain. Marco Odermatt wird nach Fehlern in beiden Läufen nur Achter. Loïc Meillard fällt auf Rang zweiundzwanzig zurück."
+  },
+  {
+   "type": "number",
+   "label": "3 · Abstimmung",
+   "number": "59,8",
+   "unit": "% Ja",
+   "text": "Alle Kantone sagen Ja zur Feuerwerks|initiative",
+   "source": "Quelle: SRF, Tages-Anzeiger",
+   "vo": "Die Feuerwerksinitiative wird mit neunundfünfzig Komma acht Prozent angenommen. Alle Kantone sagen Ja. Laute private Feuerwerke werden damit eingeschränkt. Die höhere Mehrwertsteuer für die AHV lehnt das Stimmvolk dagegen ab."
+  }
+ ],
+ "title": "Rast gewinnt in Killington, Odermatt Achter, klares Ja zur Feuerwerksinitiative",
+ "caption": "Camille Rast gewinnt den Slalom in Killington knapp vor Lara Colturi, Mikaela Shiffrin wird Dritte. Marco Odermatt wird im Riesenslalom von Copper Mountain nur Achter. Die Feuerwerksinitiative wird mit 59,8 Prozent und von allen Kantonen angenommen, laute private Feuerwerke werden eingeschränkt.",
+ "hashtags": [
+  "schweiz",
+  "news",
+  "swissnews",
+  "skiweltcup",
+  "feuerwerk"
+ ]
+}
