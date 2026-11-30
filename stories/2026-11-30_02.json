@@ -1,0 +1,56 @@
+{
+ "date": "2026-11-30",
+ "edition": "abend",
+ "say": {},
+ "scenes": [
+  {
+   "type": "headline",
+   "label": "Politik",
+   "headline": "Parlament startet in die Wintersession",
+   "source": "Quelle: SRF, 20 Minuten",
+   "vo": "In Bern hat heute die Wintersession begonnen. Drei Wochen lang entscheidet das Parlament über grosse Fragen. Und gleich zum Auftakt gab es eine Premiere. Hier der Überblick."
+  },
+  {
+   "type": "number",
+   "label": "Neue Präsidentin",
+   "number": "155",
+   "unit": "",
+   "text": "Stimmen für Katja Christ – erste Grün|liberale an der Spitze des Nationalrats",
+   "source": "Quelle: SRF, 20 Minuten",
+   "vo": "Die Baslerin Katja Christ wird mit hundertfünfundfünfzig Stimmen Nationalratspräsidentin. Zum ersten Mal stellen die Grünliberalen die höchste Schweizerin. Die Anwältin sitzt seit 2019 im Nationalrat. Sie leitet den Rat für ein Jahr."
+  },
+  {
+   "type": "photo",
+   "image": "File:Bundeshaus in Bern 2022.jpg",
+   "label": "Die grossen Themen",
+   "text": "Bis am 18. Dezember tagen National- und Ständerat.",
+   "vo": "Bis am achtzehnten Dezember tagen beide Räte. Der Nationalrat berät das neue Vertragspaket mit der EU, der Ständerat hat es im Herbst schon behandelt. Dazu kommen das Bundesbudget für 2027 und strengere Kapitalregeln für die UBS."
+  },
+  {
+   "type": "number",
+   "label": "Streit ums Armeegeld",
+   "number": "24",
+   "unit": "Mrd. CHF",
+   "text": "für einen Rüstungs|fonds, so will es der Ständerat",
+   "source": "Quelle: SRF, Südostschweiz",
+   "vo": "Umstritten ist das Geld für die Armee. Der Bundesrat wollte die Mehrwertsteuer um null Komma fünf Prozentpunkte erhöhen. Der Ständerat will nur null Komma zwei und einen Fonds von vierundzwanzig Milliarden Franken. Im Nationalrat hat diese Lösung einen schweren Stand."
+  },
+  {
+   "type": "statement",
+   "text": [
+    "Am 9. Dezember wählt das Parlament einen neuen Bundesrat.",
+    "Gesucht wird die Nachfolge von Guy Parmelin."
+   ],
+   "vo": "Als Nächstes wählt die Bundesversammlung am neunten Dezember ein neues Mitglied des Bundesrats. Gesucht wird die Nachfolge von Bundesrat Guy Parmelin aus der Waadt."
+  }
+ ],
+ "title": "Wintersession startet: Katja Christ ist erste grünliberale Nationalratspräsidentin",
+ "caption": "Das Parlament hat die Wintersession eröffnet, Katja Christ (GLP) wurde mit 155 Stimmen zur Nationalratspräsidentin gewählt – als erste Grünliberale. Bis am 18. Dezember geht es um das EU-Vertragspaket, das Budget 2027, die Lex UBS und das Geld für die Armee. Am 9. Dezember wählt die Bundesversammlung die Nachfolge von Bundesrat Guy Parmelin.",
+ "hashtags": [
+  "schweiz",
+  "news",
+  "swissnews",
+  "parlament",
+  "wintersession"
+ ]
+}
