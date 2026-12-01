@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-01",
+ "edition": "abend",
+ "say": {},
+ "scenes": [
+  {
+   "type": "headline",
+   "label": "Politik",
+   "headline": "Nationalrat will Mehrwertsteuer für Armee",
+   "source": "Quelle: Keystone-SDA, AWP",
+   "vo": "Der Nationalrat will mehr Geld für die Armee und dafür die Mehrwertsteuer erhöhen. Das hat er heute in Bern entschieden. Und das zwei Tage, nachdem das Stimmvolk eine höhere Mehrwertsteuer für die 13. AHV-Rente abgelehnt hat."
+  },
+  {
+   "type": "photo",
+   "image": "File:Bundeshaus in Bern 2022.jpg",
+   "label": "Knappe Mehrheit",
+   "text": "SP, Grüne, GLP und Mitte setzen sich durch.",
+   "vo": "Eine knappe Mehrheit aus SP, Grünen, Grünliberalen und Mitte setzt sich durch. Die SVP stimmt dagegen. Die FDP wollte das Geld ohne neue Steuer beschaffen, unter anderem mit weniger Geld für die Kantone und die internationale Zusammenarbeit."
+  },
+  {
+   "type": "number",
+   "label": "Höhere Steuer",
+   "number": "0,2",
+   "unit": "Punkte",
+   "text": "mehr Mehrwertsteuer, befristet – der Bundesrat wollte 0,5 Punkte",
+   "source": "Quelle: Keystone-SDA, AWP",
+   "vo": "Die Mehrwertsteuer soll befristet um null Komma zwei Prozentpunkte steigen. Dazu kommen Überschüsse aus der Bundeskasse. Der Bundesrat wollte null Komma fünf Prozentpunkte, für zwölf Jahre. Das lehnt der Nationalrat ab."
+  },
+  {
+   "type": "number",
+   "label": "Wofür das Geld ist",
+   "number": "24",
+   "unit": "Mrd. CHF",
+   "text": "für einen neuen Rüstungs|fonds der Armee",
+   "source": "Quelle: Keystone-SDA, AWP",
+   "vo": "Das Geld fliesst in einen neuen Rüstungsfonds von vierundzwanzig Milliarden Franken. Die Armee soll sich besser gegen Drohnen, Cyberangriffe und Angriffe aus der Distanz schützen können. Geplant ist auch ein zweites System zur Luftverteidigung. Verteidigungsminister Martin Pfister zeigt sich zufrieden."
+  },
+  {
+   "type": "statement",
+   "text": [
+    "Jetzt ist wieder der Ständerat am Zug.",
+    "Am Schluss entscheiden Volk und Stände."
+   ],
+   "vo": "Die Vorlage geht jetzt zurück an den Ständerat. Weil die Mehrwertsteuer steigt, haben am Schluss Volk und Stände das letzte Wort."
+  }
+ ],
+ "title": "Nationalrat will Mehrwertsteuer um 0,2 Prozentpunkte für die Armee erhöhen",
+ "caption": "Der Nationalrat will einen Rüstungsfonds von 24 Milliarden Franken auch mit einer befristeten Mehrwertsteuererhöhung um 0,2 Prozentpunkte finanzieren – eine knappe Mehrheit aus SP, Grünen, GLP und Mitte setzte sich gegen SVP und FDP durch. Der Bundesrat wollte 0,5 Prozentpunkte. Die Vorlage geht zurück an den Ständerat, am Schluss entscheiden Volk und Stände.",
+ "hashtags": [
+  "schweiz",
+  "news",
+  "swissnews",
+  "armee",
+  "mehrwertsteuer"
+ ]
+}
