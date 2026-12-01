@@ -1,0 +1,65 @@
+{
+ "date": "2026-12-01",
+ "edition": "morgen",
+ "say": {
+  "Buffat": "Büffa",
+  "Renens": "Rönang",
+  "Michaël": "Mika-el"
+ },
+ "scenes": [
+  {
+   "type": "recap",
+   "title": "Das Wichtigste seit gestern",
+   "items": [
+    {
+     "label": "Neuhausen",
+     "text": "Razzia, Moschee geschlossen"
+    },
+    {
+     "label": "Justiz",
+     "text": "Nationalrat Buffat verurteilt"
+    },
+    {
+     "label": "Winterthur",
+     "text": "Brand beim Club Bolero"
+    }
+   ],
+   "vo": "Das sind die wichtigsten Meldungen seit gestern Morgen. In Neuhausen schliesst die Polizei nach einer Razzia eine Moschee. SVP-Nationalrat Michaël Buffat wird zu drei Jahren Freiheitsstrafe verurteilt. Und in Winterthur brennt es beim Club Bolero."
+  },
+  {
+   "type": "place",
+   "label": "1 · Terrorverdacht",
+   "place": "Neuhausen am Rheinfall",
+   "lat": 47.6833,
+   "lon": 8.6167,
+   "line": "19 Hausdurchsuchungen · 6 Festnahmen",
+   "source": "Quelle: Blick, watson",
+   "vo": "Bei einer Razzia in drei Kantonen nimmt die Polizei sechs Personen fest. Sie sollen Propaganda für den IS und Al-Kaida verbreitet haben, sagt die Bundesanwaltschaft. In Neuhausen wird eine Moschee bis auf Weiteres geschlossen. Es gilt die Unschuldsvermutung."
+  },
+  {
+   "type": "number",
+   "label": "2 · Justiz",
+   "number": "3",
+   "unit": "Jahre",
+   "text": "Freiheitsstrafe für SVP-Nationalrat Michaël Buffat",
+   "source": "Quelle: SRF, Nau",
+   "vo": "Ein Gericht in Renens verurteilt Michaël Buffat wegen Gewalt gegen seine Ex-Partnerin. Sechs Monate davon sind unbedingt. Buffat verlässt die SVP-Fraktion, die anderen Parteien fordern seinen Rücktritt. Ob er das Urteil weiterzieht, ist offen."
+  },
+  {
+   "type": "headline",
+   "label": "3 · Unglück",
+   "headline": "Brand trifft Club Bolero in Winterthur",
+   "source": "Quelle: Keystone-SDA, watson",
+   "vo": "Beim Bahnhof Winterthur fängt gestern Mittag eine Baumaschine Feuer. Die Flammen greifen auf das Gebäude mit dem Club Bolero über. Verletzt wird niemand. Die Ursache wird untersucht."
+  }
+ ],
+ "title": "Terror-Razzia und Moschee geschlossen, Buffat verurteilt, Brand in Winterthur",
+ "caption": "Bei einer Razzia in Schaffhausen, Zürich und im Thurgau werden sechs Personen wegen Terrorverdachts festgenommen, in Neuhausen am Rheinfall wird eine Moschee geschlossen. SVP-Nationalrat Michaël Buffat wird zu drei Jahren Freiheitsstrafe verurteilt, sechs Monate unbedingt; ob er das Urteil weiterzieht, ist offen. In Winterthur greift ein Brand auf den Club Bolero über, verletzt wurde niemand.",
+ "hashtags": [
+  "schweiz",
+  "news",
+  "swissnews",
+  "neuhausen",
+  "winterthur"
+ ]
+}
