@@ -1,0 +1,65 @@
+{
+ "date": "2026-12-02",
+ "edition": "abend",
+ "say": {},
+ "scenes": [
+  {
+   "type": "headline",
+   "label": "Sport",
+   "headline": "Ständerat sagt Ja zu Olympia 2038",
+   "source": "Quelle: Keystone-SDA, AWP",
+   "vo": "Die Schweiz kommt den Olympischen Winterspielen 2038 einen Schritt näher. Der Ständerat hat heute zugestimmt, dass der Bund bis zu zweihundert Millionen Franken beisteuert. Das Resultat: dreiundvierzig zu null Stimmen."
+  },
+  {
+   "type": "number",
+   "label": "Bundesbeitrag",
+   "number": "200",
+   "unit": "Mio. CHF",
+   "text": "zahlt der Bund höchstens, ohne Defizit|garantie",
+   "source": "Quelle: Keystone-SDA, AWP",
+   "vo": "Sechzig Millionen davon gehen an die Paralympics. Fünfzig Millionen sind für günstigere Tickets im öffentlichen Verkehr gedacht. Achtzig Millionen gehen an die Organisatoren, zehn sind für Unvorhergesehenes. Eine Defizitgarantie gibt der Bund nicht."
+  },
+  {
+   "type": "number",
+   "label": "Gesamtbudget",
+   "number": "2,2",
+   "unit": "Mrd. CHF",
+   "text": "sollen die Spiele laut Organisatoren kosten",
+   "source": "Quelle: Keystone-SDA, AWP",
+   "vo": "Insgesamt sollen die Spiele rund zwei Komma zwei Milliarden Franken kosten. Den Grossteil wollen die Organisatoren privat finanzieren. Kantone und Gemeinden sollen mindestens gleich viel beitragen wie der Bund."
+  },
+  {
+   "type": "photo",
+   "image": "File:IBU Biathlon World Championships 2025 Lenzerheide 02.jpg",
+   "label": "Zehn Kantone",
+   "text": "Geplant sind dezentrale Spiele auf bestehenden Anlagen.",
+   "vo": "Die Spiele sollen dezentral stattfinden, verteilt auf zehn Kantone. Genutzt werden sollen vor allem Anlagen, die es schon gibt. Zuletzt war die Schweiz 1948 in Sankt Moritz Gastgeberin von Winterspielen."
+  },
+  {
+   "type": "statement",
+   "text": [
+    "Eine nationale Volksabstimmung ist nicht vorgesehen.",
+    "Die Kantone können über ihre Beiträge abstimmen."
+   ],
+   "vo": "Eine nationale Volksabstimmung gibt es nach heutigem Stand nicht, das Parlament hat kein Referendum vorgesehen. In den Kantonen sind Abstimmungen über ihre Beiträge aber möglich."
+  },
+  {
+   "type": "number",
+   "label": "Wie geht es weiter?",
+   "number": "Feb.",
+   "unit": "",
+   "text": "Frist für die Bewerbung 2027, IOC-Entscheid Ende April",
+   "source": "Quelle: Keystone-SDA, AWP",
+   "vo": "Am Donnerstag bereinigt der Nationalrat noch letzte Differenzen. Bis Februar 2027 muss die Schweiz ihre Bewerbung beim Internationalen Olympischen Komitee einreichen. Ende April soll das Komitee entscheiden."
+  }
+ ],
+ "title": "Olympia 2038: Ständerat sagt Ja zu 200 Millionen Franken vom Bund",
+ "caption": "Der Ständerat hat mit 43 zu 0 Stimmen einem Bundesbeitrag von bis zu 200 Millionen Franken für die Olympischen und Paralympischen Winterspiele 2038 zugestimmt. Die Spiele sollen rund 2,2 Milliarden Franken kosten, grösstenteils privat finanziert, und dezentral in zehn Kantonen stattfinden. Am Donnerstag bereinigt der Nationalrat die letzten Differenzen, im Februar 2027 geht die Bewerbung ans IOC.",
+ "hashtags": [
+  "schweiz",
+  "news",
+  "swissnews",
+  "olympia2038",
+  "winterspiele"
+ ]
+}
