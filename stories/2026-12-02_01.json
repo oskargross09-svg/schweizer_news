@@ -1,0 +1,63 @@
+{
+ "date": "2026-12-02",
+ "edition": "morgen",
+ "say": {
+  "Buffat": "Büffa",
+  "Michaël": "Mika-el",
+  "Crans-Montana": "Krang-Montana",
+  "Brandtragödie": "Brand-Tragödie"
+ },
+ "scenes": [
+  {
+   "type": "recap",
+   "title": "Das Wichtigste seit gestern",
+   "items": [
+    {
+     "label": "Bern",
+     "text": "SVP verlangt Buffats Rücktritt"
+    },
+    {
+     "label": "Fussball",
+     "text": "Frauen-Nati verliert 0:1"
+    },
+    {
+     "label": "Sprache",
+     "text": "Wort des Jahres gewählt"
+    }
+   ],
+   "vo": "Das sind die wichtigsten Meldungen seit gestern Morgen. Jetzt fordert auch die SVP den Rücktritt von Nationalrat Michaël Buffat. Die Frauen-Nati verliert das erste WM-Playoff-Spiel gegen Österreich. Und das Deutschschweizer Wort des Jahres heisst Brandtragödie."
+  },
+  {
+   "type": "photo",
+   "image": "File:Bundeshaus in Bern 2022.jpg",
+   "label": "1 · Politik",
+   "text": "Auch die SVP will jetzt, dass Buffat zurücktritt.",
+   "vo": "Buffat ist am Montag wegen häuslicher Gewalt zu drei Jahren Freiheitsstrafe verurteilt worden. Das Urteil ist nicht rechtskräftig. Danach trat er aus der SVP-Fraktion aus. Nun verlangt auch die SVP, dass er den Nationalrat verlässt. Die anderen fünf Fraktionen hatten das schon am Montagabend gefordert."
+  },
+  {
+   "type": "number",
+   "label": "2 · Sport",
+   "number": "0:1",
+   "unit": "",
+   "text": "gegen Österreich im WM-Playoff, vor 22 029 Fans in Bern",
+   "source": "Quelle: Keystone-SDA, ORF",
+   "vo": "Die Schweizer Fussballerinnen verlieren im Berner Wankdorf null zu eins. Sarah Gutmann trifft kurz nach der Pause für Österreich. Über zweiundzwanzigtausend Fans sind im Stadion, ein Rekord. Das Rückspiel ist am Samstag in Wien, es geht um die WM 2027."
+  },
+  {
+   "type": "headline",
+   "label": "3 · Gesellschaft",
+   "headline": "«Brandtragödie» ist Wort des Jahres",
+   "source": "Quelle: ZHAW, Keystone-SDA",
+   "vo": "Die Zürcher Hochschule für Angewandte Wissenschaften kürt Brandtragödie zum Deutschschweizer Wort des Jahres. Es steht für das Feuer in Crans-Montana in der Neujahrsnacht. Auf Platz zwei folgt KI-generiert, auf Platz drei Hitzewelle."
+  }
+ ],
+ "title": "SVP fordert Buffats Rücktritt, Frauen-Nati verliert, «Brandtragödie» ist Wort des Jahres",
+ "caption": "Nach seiner Verurteilung wegen häuslicher Gewalt fordert nun auch die SVP-Fraktion den Rücktritt von Nationalrat Michaël Buffat. Die Frauen-Nati verliert das WM-Playoff-Hinspiel in Bern vor 22 029 Fans 0:1 gegen Österreich, das Rückspiel ist am Samstag in Wien. Und «Brandtragödie» ist das Deutschschweizer Wort des Jahres 2026.",
+ "hashtags": [
+  "schweiz",
+  "news",
+  "swissnews",
+  "buffat",
+  "frauennati"
+ ]
+}
