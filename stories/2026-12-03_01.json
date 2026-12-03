@@ -1,0 +1,57 @@
+{
+ "date": "2026-12-03",
+ "edition": "morgen",
+ "say": {},
+ "scenes": [
+  {
+   "type": "recap",
+   "title": "Das Wichtigste seit gestern",
+   "items": [
+    {
+     "label": "Bern",
+     "text": "Mehr Geld für Bauern"
+    },
+    {
+     "label": "Fussball",
+     "text": "YB schlägt Basel im Cup"
+    }
+   ],
+   "vo": "Das sind die wichtigsten Meldungen seit gestern Morgen. Der Nationalrat will im Budget mehr Geld für die Bauern, heute entscheidet er über das ganze Budget. Und die Young Boys werfen den FC Basel klar aus dem Schweizer Cup."
+  },
+  {
+   "type": "number",
+   "label": "1 · Politik",
+   "number": "15",
+   "unit": "Mio. CHF",
+   "text": "mehr für die Milch|produktion, wegen der Trockenheit",
+   "source": "Quelle: Keystone-SDA, watson, cash",
+   "vo": "Der Nationalrat will fünfzehn Millionen Franken mehr für die Milchproduktion ausgeben. Das soll Kosten wegen der Trockenheit ausgleichen. Zehn Millionen mehr gehen an den Weinbau. Bei Schweiz Tourismus kürzt der Rat dagegen rund fünf Komma sechs Millionen."
+  },
+  {
+   "type": "statement",
+   "text": [
+    "Heute entscheidet der Nationalrat über das ganze Budget.",
+    "SVP, SP und Grüne wollen es zurückschicken."
+   ],
+   "vo": "Heute stimmt der Nationalrat über das Budget 2027 als Ganzes ab. SVP, SP und Grüne wollen es an den Bundesrat zurückschicken, FDP, Mitte und GLP wollen es annehmen."
+  },
+  {
+   "type": "number",
+   "label": "2 · Sport",
+   "number": "4:0",
+   "unit": "",
+   "text": "YB gegen Basel im Cup-Achtelfinal, vor 21 087 Fans",
+   "source": "Quelle: watson, kicker",
+   "vo": "Die Young Boys schlagen den FC Basel im Berner Wankdorf vier zu null. Basel spielt nach einer frühen roten Karte fast die ganze Partie zu zehnt. Zur Pause steht es schon drei zu null. Im Viertelfinal Anfang Februar trifft YB auf den SC Brühl aus der Promotion League."
+  }
+ ],
+ "title": "Nationalrat entscheidet über Budget 2027, YB wirft Basel aus dem Cup",
+ "caption": "Der Nationalrat will im Budget 2027 mehr Geld für Milchbauern und Weinbau und weniger für Schweiz Tourismus. Heute entscheidet er, ob er das ganze Budget an den Bundesrat zurückschickt. Im Schweizer Cup gewinnen die Young Boys gegen den FC Basel 4:0 und treffen im Viertelfinal auf den SC Brühl.",
+ "hashtags": [
+  "schweiz",
+  "news",
+  "swissnews",
+  "budget",
+  "schweizercup"
+ ]
+}
