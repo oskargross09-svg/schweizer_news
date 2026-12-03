@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-03",
+ "edition": "abend",
+ "say": {},
+ "scenes": [
+  {
+   "type": "headline",
+   "label": "Gesellschaft",
+   "headline": "Neuer Fahrplan bringt mehr Verbindungen",
+   "source": "Quelle: SBB, Keystone-SDA",
+   "vo": "Am dreizehnten Dezember wechselt in der Schweiz der Fahrplan. Die SBB haben heute gesagt, was sich ändert. Es gibt mehr Züge und neue Verbindungen ins Ausland, aber auch viele Baustellen."
+  },
+  {
+   "type": "place",
+   "label": "Inland",
+   "place": "Zürich",
+   "lat": 47.3779,
+   "lon": 8.5403,
+   "line": "Neu · Wochenend-Nachtzug nach Chur",
+   "source": "Quelle: SBB, Keystone-SDA",
+   "vo": "Zwischen Luzern und Zürich gibt es mehr Sitzplätze. Zwischen Zürich und Schaffhausen fahren modernere Züge. Neu fährt am Wochenende ein Nachtzug von Zürich nach Chur. Und testweise gibt es einen Direktzug von Zürich zum Europaplatz in Bern."
+  },
+  {
+   "type": "place",
+   "label": "Ostschweiz",
+   "place": "St. Gallen",
+   "lat": 47.4245,
+   "lon": 9.3767,
+   "line": "Neue S3 · stündlich bis Bregenz",
+   "source": "Quelle: SBB, Keystone-SDA",
+   "vo": "In der Ostschweiz fährt die neue S3 von Thurbo jede Stunde ohne Umsteigen von Weinfelden über St. Gallen nach Bregenz. Die S14 nach Konstanz fährt neu auch am Sonntag im Halbstundentakt."
+  },
+  {
+   "type": "statement",
+   "text": [
+    "Neue Verbindungen auch ins Ausland.",
+    "Ab Juli 2027: TGV Basel–Brüssel am Wochenende.",
+    "Ab April: wieder drei TGV täglich nach Paris."
+   ],
+   "vo": "Auch ins Ausland gibt es neue Verbindungen. Ab Juli 2027 fährt von Freitag bis Sonntag ein TGV von Basel nach Brüssel. Ab April fahren wieder drei TGV pro Tag von Lausanne und Genf nach Paris."
+  },
+  {
+   "type": "place",
+   "label": "Wie geht es weiter?",
+   "place": "Solothurn",
+   "lat": 47.2088,
+   "lon": 7.5323,
+   "line": "2027 · Bauarbeiten Biel–Solothurn",
+   "source": "Quelle: SBB, Keystone-SDA",
+   "vo": "Im Jahr 2027 gibt es aber auch viele Baustellen. Von Juni bis November wird zwischen Biel und Solothurn gebaut. Auch zwischen Zürich und Winterthur gibt es Einschränkungen. Die Bahnen raten, vor der Reise den Online-Fahrplan zu prüfen."
+  }
+ ],
+ "title": "Fahrplanwechsel am 13. Dezember: neue Verbindungen und viele Baustellen",
+ "caption": "Am 13. Dezember tritt der neue Fahrplan in Kraft: mehr Sitzplätze zwischen Luzern und Zürich, ein Wochenend-Nachtzug Zürich–Chur und eine neue S3 von Weinfelden nach Bregenz. 2027 kommen ein TGV Basel–Brüssel und wieder drei TGV täglich nach Paris dazu. Gleichzeitig gibt es viele Baustellen, etwa zwischen Biel und Solothurn – die Bahnen raten, vor der Reise den Online-Fahrplan zu prüfen.",
+ "hashtags": ["schweiz", "news", "swissnews", "sbb", "fahrplan"]
+}
