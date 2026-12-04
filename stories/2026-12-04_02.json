@@ -1,0 +1,54 @@
+{
+ "date": "2026-12-04",
+ "edition": "abend",
+ "say": {"Franchise": "Franschiese", "Mindestfranchise": "Mindestfranschiese"},
+ "scenes": [
+  {
+   "type": "headline",
+   "label": "Politik",
+   "headline": "Bundesrat will höhere Mindest|franchise",
+   "source": "Quelle: Bundesrat, Blick, watson",
+   "vo": "Wer zum Arzt geht, soll künftig mehr selbst bezahlen. Der Bundesrat will die Mindestfranchise der Krankenkasse erhöhen. Heute hat er seine Vorlage ans Parlament geschickt."
+  },
+  {
+   "type": "number",
+   "label": "Was ändert sich?",
+   "number": "400",
+   "unit": "CHF",
+   "text": "Mindestfranchise pro Jahr, heute sind es 300 Franken",
+   "source": "Quelle: Bundesrat, Blick, watson",
+   "vo": "Die Mindestfranchise soll von dreihundert auf vierhundert Franken steigen. Bis zu diesem Betrag zahlst du Arztrechnungen selbst. Erst danach übernimmt die Krankenkasse den Grossteil. Zuletzt wurde die Franchise 2004 erhöht."
+  },
+  {
+   "type": "photo",
+   "image": "File:Stethoscope-ja-2019.jpg",
+   "label": "Warum?",
+   "text": "Der Bundesrat will den Prämien|anstieg bremsen.",
+   "vo": "Warum? Die Kosten im Gesundheitswesen steigen. Mit der höheren Franchise will der Bundesrat den Anstieg der Prämien bremsen. Wer mehr selbst zahlt, geht womöglich seltener zum Arzt, so die Überlegung."
+  },
+  {
+   "type": "number",
+   "label": "Wer ist betroffen?",
+   "number": "45",
+   "unit": "%",
+   "text": "der Erwachsenen haben heute die Mindestfranchise",
+   "source": "Quelle: Bundesrat, Blick",
+   "vo": "Betroffen sind viele. Rund fünfundvierzig Prozent der Erwachsenen haben die tiefste Franchise. Das ist fast die Hälfte aller, die Prämien zahlen. Kinder bezahlen weiterhin keine Franchise."
+  },
+  {
+   "type": "statement",
+   "text": ["Die Franchise soll sich künftig automatisch anpassen.", "Unter 13,5 % Eigenanteil steigt sie weiter."],
+   "vo": "Neu soll die Franchise zudem regelmässig an die Kosten angepasst werden. Sinkt der Anteil, den die Versicherten selbst tragen, unter dreizehneinhalb Prozent, steigt sie weiter."
+  },
+  {
+   "type": "photo",
+   "image": "File:Bundeshaus in Bern 2022.jpg",
+   "label": "Wie geht es weiter?",
+   "text": "Nun ist das Parlament am Zug.",
+   "vo": "Die Erhöhung geht auf einen Vorstoss von SVP-Ständerätin Esther Friedli zurück. Jetzt entscheidet das Parlament. Ab wann die neue Franchise gilt, ist noch offen. Die SP erwägt bereits ein Referendum. Dann hätte das Stimmvolk das letzte Wort."
+  }
+ ],
+ "title": "Bundesrat will Mindestfranchise von 300 auf 400 Franken erhöhen",
+ "caption": "Der Bundesrat hat dem Parlament vorgeschlagen, die Mindestfranchise der Krankenkasse von 300 auf 400 Franken zu erhöhen, erstmals seit 2004. Rund 45 Prozent der Erwachsenen haben heute die tiefste Franchise. Künftig soll sie sich zudem automatisch an die Kosten anpassen. Nun entscheidet das Parlament, die SP erwägt ein Referendum.",
+ "hashtags": ["schweiz", "news", "swissnews", "krankenkasse", "franchise"]
+}
