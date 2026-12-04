@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-04",
+ "edition": "morgen",
+ "say": {"OSZE": "O Es Zet E"},
+ "scenes": [
+  {
+   "type": "recap",
+   "title": "Das Wichtigste seit gestern",
+   "items": [
+    {"label": "Bern", "text": "Nationalrat lehnt Budget 2027 ab"},
+    {"label": "Lugano", "text": "OSZE-Minister treffen sich"}
+   ],
+   "vo": "Das sind die wichtigsten Meldungen seit gestern Morgen. Der Nationalrat lehnt das Bundesbudget für das Jahr 2027 ab. Und in Lugano treffen sich Ministerinnen und Minister der OSZE."
+  },
+  {
+   "type": "number",
+   "label": "1 · Politik",
+   "number": "113",
+   "unit": "Nein",
+   "text": "Stimmen gegen das Budget, 65 dafür",
+   "source": "Quelle: SRF, Keystone-SDA",
+   "vo": "Hundertdreizehn Mitglieder des Nationalrats stimmen gegen das Budget, fünfundsechzig dafür. Dagegen sind SVP, SP und Grüne. Die SVP will mehr sparen, etwa beim Asyl. SP und Grüne wollen mehr Geld für Klimaschutz und Entwicklungshilfe."
+  },
+  {
+   "type": "place",
+   "label": "1 · Wie geht es weiter?",
+   "place": "Bern",
+   "lat": 46.9466,
+   "lon": 7.4440,
+   "line": "Bundeshaus · Ständerat ist am Zug",
+   "source": "Quelle: SRF, Keystone-SDA",
+   "vo": "Alle bisherigen Entscheide des Nationalrats zum Budget sind damit ungültig. Jetzt berät der Ständerat das Budget neu, ausgehend vom Vorschlag des Bundesrats. Stimmt er zu, entscheidet der Nationalrat am vierzehnten Dezember noch einmal."
+  },
+  {
+   "type": "place",
+   "label": "2 · Lugano",
+   "place": "Lugano",
+   "lat": 46.0037,
+   "lon": 8.9511,
+   "line": "OSZE-Ministerrat · 57 Staaten",
+   "source": "Quelle: OSZE, Keystone-SDA",
+   "vo": "In Lugano hat Aussenminister Ignazio Cassis gestern den Ministerrat der OSZE eröffnet. Es geht unter anderem um den Krieg in der Ukraine. Offen ist, wer den Vorsitz 2027 übernimmt, vier Länder haben sich gemeldet. Heute endet das Treffen."
+  }
+ ],
+ "title": "Nationalrat lehnt Budget 2027 ab, OSZE-Ministerrat in Lugano",
+ "caption": "Der Nationalrat hat das Bundesbudget 2027 mit 113 zu 65 Stimmen abgelehnt, SVP, SP und Grüne stimmten dagegen. Jetzt berät der Ständerat das Budget neu, am 14. Dezember könnte der Nationalrat erneut entscheiden. In Lugano hat Bundesrat Ignazio Cassis den OSZE-Ministerrat eröffnet, das Treffen endet heute.",
+ "hashtags": ["schweiz", "news", "swissnews", "budget", "osze"]
+}
