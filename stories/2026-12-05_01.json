@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-05",
+ "edition": "morgen",
+ "say": {"OSZE": "O Es Zet E"},
+ "scenes": [
+  {
+   "type": "recap",
+   "title": "Das Wichtigste seit gestern",
+   "items": [
+    {"label": "Bern", "text": "Bundesrat plant Asylreform"},
+    {"label": "Lugano", "text": "OSZE ohne Vorsitz für 2027"}
+   ],
+   "vo": "Das sind die wichtigsten Meldungen seit gestern Morgen. Der Bundesrat will das Asylsystem umbauen. Und das OSZE-Treffen in Lugano endet ohne Einigung auf einen neuen Vorsitz."
+  },
+  {
+   "type": "number",
+   "label": "1 · Politik",
+   "number": "2",
+   "unit": "Jahre",
+   "text": "Test mit Vorprüfung von Asyl|gesuchen",
+   "source": "Quelle: Keystone-SDA, watson",
+   "vo": "Justizminister Beat Jans hat gestern eine grosse Asylreform vorgestellt. Zwei Jahre lang soll eine Vorprüfung getestet werden. Fehlen offensichtlich Asylgründe, gibt es kein Asylverfahren. Das betrifft rund jedes fünfte Gesuch."
+  },
+  {
+   "type": "place",
+   "label": "1 · Wie geht es weiter?",
+   "place": "Bern",
+   "lat": 46.9466,
+   "lon": 7.4440,
+   "line": "Vernehmlassung bis März 2027",
+   "source": "Quelle: Keystone-SDA, watson",
+   "vo": "Kinder mit Bleiberecht sollen schon vor der Schule eine Landessprache lernen. Die SVP spricht von kosmetischen Korrekturen. Die SP sieht die Vorprüfung kritisch. Bis März können Kantone und Parteien Stellung nehmen."
+  },
+  {
+   "type": "place",
+   "label": "2 · Lugano",
+   "place": "Lugano",
+   "lat": 46.0037,
+   "lon": 8.9511,
+   "line": "OSZE-Ministerrat · Vorsitz 2027 offen",
+   "source": "Quelle: Keystone-SDA, watson",
+   "vo": "In Lugano ist der Ministerrat der OSZE ohne Einigung zu Ende gegangen. Offen bleibt, wer die Organisation 2027 führt. Alle siebenundfünfzig Staaten müssen zustimmen. Nächste Woche gehen die Gespräche in Wien weiter. Ohne Vorsitz drohe eine Blockade, warnt die Schweiz."
+  }
+ ],
+ "title": "Bundesrat plant Asylreform, OSZE-Treffen in Lugano ohne Vorsitz für 2027",
+ "caption": "Justizminister Beat Jans hat eine Asylreform in die Vernehmlassung geschickt: Zwei Jahre lang soll eine Vorprüfung von Asylgesuchen getestet werden, betroffen wäre rund jedes fünfte Gesuch. Die Vernehmlassung läuft bis März 2027. Der OSZE-Ministerrat in Lugano ist ohne Einigung auf einen Vorsitz für 2027 zu Ende gegangen, die Gespräche gehen in Wien weiter.",
+ "hashtags": ["schweiz", "news", "swissnews", "asyl", "osze"]
+}
