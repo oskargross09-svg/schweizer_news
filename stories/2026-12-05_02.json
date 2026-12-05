@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-05",
+ "edition": "abend",
+ "say": {
+  "Roche": "Rosch",
+  "Inception": "Inßepschen",
+  "Gigabyte": "Gigabait"
+ },
+ "scenes": [
+  {
+   "type": "headline",
+   "label": "Wirtschaft",
+   "headline": "Hacker setzen Roche unter Druck",
+   "source": "Quelle: Blick, watson, inside-it.ch",
+   "vo": "Der Basler Pharmakonzern Roche ist möglicherweise Opfer eines Cyberangriffs. Eine Hackergruppe behauptet, sensible Daten erbeutet zu haben. Roche untersucht den Fall."
+  },
+  {
+   "type": "number",
+   "label": "Was ist passiert?",
+   "number": "3",
+   "unit": "Mio. Datensätze",
+   "text": "will die Gruppe Inception erbeutet haben",
+   "source": "Quelle: Blick, watson",
+   "vo": "Die Gruppe nennt sich Inception. Im Darknet schreibt sie, sie habe rund drei Millionen Datensätze gestohlen. Überprüfen lässt sich das bisher nicht. Roche hat einen Datenabfluss weder bestätigt noch dementiert."
+  },
+  {
+   "type": "place",
+   "label": "Wer ist betroffen?",
+   "place": "Basel",
+   "lat": 47.5596,
+   "lon": 7.605,
+   "line": "Hauptsitz Roche · Pharmageschäft",
+   "source": "Quelle: Blick, watson",
+   "vo": "Betroffen wäre laut den Hackern das Pharmageschäft in Basel. Die Daten sollen Patientinnen und Patienten betreffen, aber auch Angestellte, medizinisches Personal und Geschäftspartner. Es ginge also auch um Gesundheitsdaten."
+  },
+  {
+   "type": "statement",
+   "text": [
+    "Roche prüft den Fall mit externen Fachleuten.",
+    "Medikamente seien weiterhin gesichert, sagt Roche."
+   ],
+   "vo": "Roche sagt, man wisse von einem möglichen Vorfall und untersuche ihn mit internen und externen Fachleuten. Die Versorgung mit Medikamenten und Diagnostik sei weiterhin gesichert."
+  },
+  {
+   "type": "place",
+   "label": "Warum?",
+   "place": "Bern",
+   "lat": 46.948,
+   "lon": 7.4474,
+   "line": "Bundesamt für Cybersicherheit · BACS",
+   "source": "Quelle: watson",
+   "vo": "Warum gerade Gesundheitsdaten? Organisationen im Gesundheitswesen seien attraktive Ziele, sagt das Bundesamt für Cybersicherheit. Mit sensiblen Gesundheitsdaten lasse sich Druck aufbauen, um Geld zu erpressen. Zum konkreten Fall äussert sich das Amt nicht."
+  },
+  {
+   "type": "number",
+   "label": "Wie geht es weiter?",
+   "number": "169",
+   "unit": "GB",
+   "text": "Daten drohen die Hacker zu veröffentlichen",
+   "source": "Quelle: watson, Blick",
+   "vo": "Eine einzelne Datei soll hundertneunundsechzig Gigabyte gross sein. Die Hacker drohten, die Daten am Freitag zu veröffentlichen. Zu einer Lösegeldforderung äussert sich Roche nicht. Das Bundesamt rät grundsätzlich, kein Lösegeld zu zahlen."
+  }
+ ],
+ "title": "Hackergruppe behauptet Datendiebstahl bei Roche – Konzern untersucht den Fall",
+ "caption": "Die Hackergruppe Inception behauptet, rund drei Millionen Datensätze aus dem Pharmageschäft von Roche in Basel erbeutet zu haben, darunter Gesundheitsdaten. Überprüft sind die Angaben nicht. Roche untersucht einen möglichen Vorfall mit internen und externen Fachleuten und sagt, die Versorgung mit Medikamenten sei gesichert. Das Bundesamt für Cybersicherheit rät grundsätzlich davon ab, Lösegeld zu zahlen.",
+ "hashtags": [
+  "schweiz",
+  "news",
+  "swissnews",
+  "roche",
+  "cyberangriff"
+ ]
+}
