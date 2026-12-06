@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-06",
+ "edition": "morgen",
+ "say": {"Beaver Creek": "Biewer Krieck", "Lausanne": "Losann", "Super-G": "Super-Dschi"},
+ "scenes": [
+  {
+   "type": "recap",
+   "title": "Das Wichtigste seit gestern",
+   "items": [
+    {"label": "Fussball", "text": "Frauen-Nati verpasst die WM"},
+    {"label": "Ski", "text": "Odermatt Zweiter im Super-G"},
+    {"label": "Lausanne", "text": "Demo gegen Polizeigewalt"}
+   ],
+   "vo": "Das sind die wichtigsten Meldungen seit gestern Morgen. Die Schweizer Frauen-Nati verpasst die Fussball-WM. Marco Odermatt wird im Super-G von Beaver Creek Zweiter. Und in Lausanne demonstrieren rund achthundert Menschen gegen Polizeigewalt."
+  },
+  {
+   "type": "headline",
+   "label": "1 · Sport",
+   "headline": "Frauen-Nati verpasst die WM",
+   "source": "Quelle: watson, Nau.ch",
+   "vo": "Die Frauen-Nati spielt im Rückspiel in Wien eins zu eins gegen Österreich. Das Hinspiel in Bern hatte sie null zu eins verloren. Kurz vor Schluss verschiesst Sydney Schertenleib einen Penalty. Damit fehlt die Schweiz an der WM 2027 in Brasilien."
+  },
+  {
+   "type": "number",
+   "label": "2 · Ski",
+   "number": "0,17",
+   "unit": "Sek.",
+   "text": "fehlen Marco Odermatt im Super-G zum Sieg",
+   "source": "Quelle: SRF, Nau.ch",
+   "vo": "Im Super-G von Beaver Creek in den USA fehlen Marco Odermatt siebzehn Hundertstel zum Sieg. Es gewinnt der Österreicher Raphael Haaser. Am Freitag hatte Odermatt die Abfahrt gewonnen. Franjo von Allmen wird Fünfter."
+  },
+  {
+   "type": "place",
+   "label": "3 · Lausanne",
+   "place": "Lausanne",
+   "lat": 46.5197,
+   "lon": 6.6323,
+   "line": "Kanton Waadt · Demo gegen Polizeigewalt",
+   "source": "Quelle: Keystone-SDA, watson",
+   "vo": "In Lausanne ziehen am Samstag rund achthundert Menschen durch die Innenstadt. Sie protestieren gegen Rassismus und Polizeigewalt. Sie fordern unter anderem eine unabhängige Beschwerdestelle. Die Demo bleibt friedlich, berichtet Keystone-SDA."
+  }
+ ],
+ "title": "Frauen-Nati verpasst die WM, Odermatt Zweiter im Super-G, Demo in Lausanne",
+ "caption": "Die Schweizer Frauen-Nati verpasst nach einem 1:1 in Wien gegen Österreich die WM 2027 in Brasilien, das Hinspiel in Bern ging 0:1 verloren. Marco Odermatt fehlen im Super-G von Beaver Creek 0,17 Sekunden zum Sieg. In Lausanne demonstrierten rund 800 Menschen friedlich gegen Rassismus und Polizeigewalt.",
+ "hashtags": ["schweiz", "news", "swissnews", "frauennati", "odermatt"]
+}
