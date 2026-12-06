@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-06",
+ "edition": "abend",
+ "say": {},
+ "scenes": [
+  {
+   "type": "headline",
+   "label": "Politik",
+   "headline": "Graber zieht Bundesrats|kandidatur zurück",
+   "source": "Quelle: SRF, watson",
+   "vo": "Drei Tage vor der Bundesratswahl verliert die SVP einen ihrer zwei Kandidaten. Nationalrat Michael Graber zieht seine Kandidatur zurück. Das hat er am Sonntag in einem Video auf Instagram bekanntgegeben."
+  },
+  {
+   "type": "photo",
+   "image": "File:Bern Parliament Plaza Flagged Wide 2019-09-13 23-11.jpg",
+   "label": "Was ist passiert?",
+   "text": "Ein Video von 2016 zeigt einen Familienstreit.",
+   "vo": "Grund ist ein Video aus dem Jahr 2016. Es zeigt Graber bei einem Streit an einem Familienfest im Wallis. Er beleidigt und stösst seinen damaligen Schwager. Graber sagt, er habe seinen Vater schützen wollen. Der Schwager bestreitet das."
+  },
+  {
+   "type": "statement",
+   "text": ["«Meine Liebsten sind mir wichtiger als jedes Amt.»", "Graber bleibt Nationalrat für das Wallis."],
+   "vo": "In seinem Video sagt Graber: Meine Liebsten sind mir wichtiger als jedes Amt. Als Nationalrat will er weiterarbeiten."
+  },
+  {
+   "type": "number",
+   "label": "Wer ist betroffen?",
+   "number": "1",
+   "unit": "Kandidat",
+   "text": "steht noch auf dem SVP-Ticket: Thomas Aeschi",
+   "source": "Quelle: SRF, Nau.ch",
+   "vo": "Damit steht nur noch Fraktionschef Thomas Aeschi auf dem offiziellen Ticket der SVP. Die Parteileitung nimmt den Rückzug mit Bedauern zur Kenntnis. Die Grünliberalen fordern, dass die SVP mindestens eine weitere Person nominiert."
+  },
+  {
+   "type": "place",
+   "label": "Wie geht es weiter?",
+   "place": "Bundeshaus, Bern",
+   "lat": 46.9466,
+   "lon": 7.4440,
+   "line": "Bundesratswahl · Mittwoch, 9. Dezember",
+   "source": "Quelle: SRF, Nau.ch",
+   "vo": "Die SVP-Fraktion trifft sich am Montagvormittag zu einer ausserordentlichen Sitzung. Sie entscheidet über eine Ersatzkandidatur. Genannt wird unter anderem der Berner Regierungsrat Pierre Alain Schnegg. Gewählt wird am Mittwoch von der Vereinigten Bundesversammlung."
+  }
+ ],
+ "title": "Bundesratswahl: Michael Graber zieht seine Kandidatur zurück",
+ "caption": "SVP-Nationalrat Michael Graber zieht seine Bundesratskandidatur zurück, nachdem ein Video von 2016 eines Familienstreits im Wallis publik wurde. Damit steht nur noch Thomas Aeschi auf dem offiziellen SVP-Ticket für die Nachfolge von Guy Parmelin. Die SVP-Fraktion berät am Montag über eine Ersatzkandidatur, gewählt wird am 9. Dezember.",
+ "hashtags": ["schweiz", "news", "swissnews", "bundesratswahl", "svp"]
+}
