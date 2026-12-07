@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-07",
+ "edition": "morgen",
+ "say": {"Beaver Creek": "Biewer Krieck", "Meillard": "Mejar", "Loïc": "Loïk"},
+ "scenes": [
+  {
+   "type": "recap",
+   "title": "Das Wichtigste seit gestern",
+   "items": [
+    {"label": "Bundesrat", "text": "SVP sucht Ersatz für Graber"},
+    {"label": "Ski", "text": "Odermatt holt Schweizer Rekord"}
+   ],
+   "vo": "Das sind die wichtigsten Meldungen seit gestern Morgen. Nach dem Rückzug von Michael Graber sucht die SVP einen neuen Bundesratskandidaten. Und Marco Odermatt gewinnt in Beaver Creek und stellt einen Schweizer Rekord auf."
+  },
+  {
+   "type": "headline",
+   "label": "1 · Politik",
+   "headline": "SVP sucht Ersatz für Graber",
+   "source": "Quelle: SRF, CH Media",
+   "vo": "Nach dem Rückzug von Michael Graber trifft sich die SVP-Fraktion heute zu einer ausserordentlichen Sitzung. Sie will einen zweiten Kandidaten neben Thomas Aeschi nominieren."
+  },
+  {
+   "type": "photo",
+   "image": "File:Bern Parliament Plaza Flagged Wide 2019-09-13 23-11.jpg",
+   "label": "Wie geht es weiter?",
+   "text": "Die Bundesratswahl ist weiter für Mittwoch geplant.",
+   "vo": "Laut Fraktionsvize Franz Grüter kommen nur Personen in Frage, die bereits geprüft wurden. Mehrere Parlamentarier fordern jemanden aus der lateinischen Schweiz. Die Wahl soll wie geplant am Mittwoch stattfinden."
+  },
+  {
+   "type": "number",
+   "label": "2 · Ski",
+   "number": "56",
+   "unit": "Siege",
+   "text": "im Weltcup: Marco Odermatt überholt Vreni Schneider",
+   "source": "Quelle: SRF, CH Media",
+   "vo": "Marco Odermatt gewinnt den Riesenslalom von Beaver Creek in den USA. Es ist sein sechsundfünfzigster Weltcupsieg. Das ist Schweizer Rekord, er überholt Vreni Schneider. Loïc Meillard wird Dritter."
+  }
+ ],
+ "title": "SVP sucht Ersatz für Graber, Odermatt stellt mit 56 Weltcupsiegen Schweizer Rekord auf",
+ "caption": "Nach dem Rückzug von Michael Graber will die SVP-Fraktion heute einen zweiten Bundesratskandidaten neben Thomas Aeschi nominieren, die Wahl ist weiterhin für Mittwoch geplant. Marco Odermatt gewinnt den Riesenslalom von Beaver Creek und holt seinen 56. Weltcupsieg, Schweizer Rekord vor Vreni Schneider. Loïc Meillard wird Dritter.",
+ "hashtags": ["schweiz", "news", "swissnews", "bundesratswahl", "odermatt"]
+}
