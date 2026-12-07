@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-07",
+ "edition": "abend",
+ "say": {"Chiesa": "Kiesa", "Parmelin": "Parmeläng", "Ignazio": "Ignazjo", "Alliance": "Allians", "Vatter": "Fatter"},
+ "scenes": [
+  {
+   "type": "headline",
+   "label": "Politik",
+   "headline": "SVP nominiert Chiesa für Bundesrat",
+   "source": "Quelle: SRF, nau.ch",
+   "vo": "Die SVP hat einen neuen Bundesratskandidaten. Die Fraktion nominiert den Tessiner Ständerat Marco Chiesa. Er tritt am Mittwoch neben Fraktionschef Thomas Aeschi an."
+  },
+  {
+   "type": "number",
+   "label": "Was ist passiert?",
+   "number": "44",
+   "unit": "Stimmen",
+   "text": "für Chiesa im dritten Wahlgang der SVP-Fraktion",
+   "source": "Quelle: nau.ch, Südostschweiz",
+   "vo": "Am Sonntag hatte Michael Graber seine Kandidatur zurückgezogen. Grund war ein Video von einem Familienstreit. Heute hat die Fraktion einen Ersatz gesucht. Chiesa setzt sich im dritten Wahlgang mit vierundvierzig Stimmen durch."
+  },
+  {
+   "type": "place",
+   "label": "Wer ist Marco Chiesa?",
+   "place": "Lugano",
+   "lat": 46.0037,
+   "lon": 8.9511,
+   "line": "Kanton Tessin · Ständerat seit 2019",
+   "source": "Quelle: SRF, nau.ch",
+   "vo": "Marco Chiesa ist zweiundfünfzig Jahre alt und kommt aus Lugano. Seit 2019 sitzt er im Ständerat. Von 2020 bis 2024 war er Präsident der SVP Schweiz. Erstmals nominiert die SVP einen Tessiner für den Bundesrat."
+  },
+  {
+   "type": "statement",
+   "text": ["Chiesa: «Ich bin ein Brückenbauer.»", "Grüne: Die Romandie ist wieder nicht vertreten.", "Alliance F: Keine Frau auf dem Ticket."],
+   "vo": "Chiesa sagt, er sei ein Brückenbauer, vom Tessin bis in die Romandie und die Deutschschweiz. Die Grünen kritisieren, die Romandie sei erneut nicht vertreten. Der Frauendachverband Alliance F bedauert, dass die SVP keine Frau nominiert hat."
+  },
+  {
+   "type": "photo",
+   "image": "File:Bundeshaus in Bern 2022.jpg",
+   "label": "Wie geht es weiter?",
+   "text": "Die Bundesratswahl findet am Mittwoch statt.",
+   "vo": "Morgen stellt sich Chiesa den anderen Fraktionen vor. Am Mittwoch wählt die Bundesversammlung die Nachfolge von Guy Parmelin. Politologe Adrian Vatter gibt Chiesa gute Chancen. Entscheidend seien FDP und Mitte. Mit Ignazio Cassis sässen dann zwei Tessiner im Bundesrat."
+  }
+ ],
+ "title": "SVP nominiert Marco Chiesa: Tessiner tritt neben Aeschi zur Bundesratswahl an",
+ "caption": "Nach dem Rückzug von Michael Graber nominiert die SVP-Fraktion den Tessiner Ständerat Marco Chiesa, im dritten Wahlgang mit 44 Stimmen. Er tritt neben Fraktionschef Thomas Aeschi an. Am Mittwoch wählt die Bundesversammlung die Nachfolge von Guy Parmelin.",
+ "hashtags": ["schweiz", "news", "swissnews", "bundesratswahl", "svp"]
+}
