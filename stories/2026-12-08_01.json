@@ -1,0 +1,67 @@
+{
+ "date": "2026-12-08",
+ "edition": "morgen",
+ "say": {
+  "Thierry": "Tjerri"
+ },
+ "scenes": [
+  {
+   "type": "recap",
+   "title": "Das Wichtigste seit gestern",
+   "items": [
+    {
+     "label": "Nationalrat",
+     "text": "Ja zur Beratung der EU-Verträge"
+    },
+    {
+     "label": "Ständerat",
+     "text": "Nein zum EU-Strom|abkommen"
+    }
+   ],
+   "vo": "Das sind die wichtigsten Meldungen seit gestern Morgen. Der Nationalrat steigt in die Beratung der neuen EU-Verträge ein. Und der Ständerat lehnt das Stromabkommen mit der EU ab."
+  },
+  {
+   "type": "number",
+   "label": "1 · Politik",
+   "number": "120",
+   "unit": "zu 70",
+   "text": "Stimmen: Nationalrat tritt auf EU-Vertrags|paket ein",
+   "source": "Quelle: watson, Bote der Urschweiz",
+   "vo": "Der Nationalrat will die neuen Verträge mit der EU im Detail beraten. Er tritt mit hundertzwanzig zu siebzig Stimmen auf das Paket ein. Dagegen waren die SVP und einige FDP-Mitglieder."
+  },
+  {
+   "type": "photo",
+   "image": "File:Bundeshaus in Bern 2022.jpg",
+   "label": "Wie geht es weiter?",
+   "text": "Ab heute berät der Nationalrat das Paket im Detail.",
+   "vo": "Ab heute geht es um die einzelnen Punkte, zuerst um den Lohnschutz. Insgesamt sind rund siebenundzwanzig Stunden Debatte geplant."
+  },
+  {
+   "type": "number",
+   "label": "2 · Politik",
+   "number": "21",
+   "unit": "zu 19",
+   "text": "Stimmen: Ständerat lehnt Strom|abkommen mit der EU ab",
+   "source": "Quelle: SRF, nau.ch",
+   "vo": "Der Ständerat sagt nein zum Stromabkommen mit der EU. Nach über sechs Stunden Debatte fällt der Entscheid mit einundzwanzig zu neunzehn Stimmen, bei fünf Enthaltungen."
+  },
+  {
+   "type": "statement",
+   "text": [
+    "Gegner: Schutz der Wasserkraft nicht im Vertrag.",
+    "Befürworter: Zugang zum EU-Strommarkt.",
+    "Jetzt entscheidet der Nationalrat."
+   ],
+   "vo": "Gegner wie Beat Rieder von der Mitte sagen, der Schutz der Wasserkraft stehe nicht im Vertrag. Befürworter wie Thierry Burkart von der FDP wollen gleichberechtigten Zugang zum EU-Strommarkt. Sagt auch der Nationalrat nein, oder der Ständerat ein zweites Mal, ist das Abkommen vom Tisch."
+  }
+ ],
+ "title": "Nationalrat berät EU-Verträge, Ständerat lehnt Stromabkommen mit der EU ab",
+ "caption": "Der Nationalrat tritt mit 120 zu 70 Stimmen auf das EU-Vertragspaket ein, ab heute folgt die Beratung im Detail, zuerst zum Lohnschutz. Der Ständerat lehnt dagegen das Stromabkommen mit der EU mit 21 zu 19 Stimmen bei 5 Enthaltungen ab. Nun ist der Nationalrat am Zug.",
+ "hashtags": [
+  "schweiz",
+  "news",
+  "swissnews",
+  "eu",
+  "stromabkommen"
+ ]
+}
