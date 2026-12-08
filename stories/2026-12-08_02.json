@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-08",
+ "edition": "abend",
+ "say": {
+  "Shutdown": "Schattdaun"
+ },
+ "scenes": [
+  {
+   "type": "headline",
+   "label": "Politik",
+   "headline": "Ständerat sagt Ja zum Bundesbudget",
+   "source": "Quelle: SRF, watson",
+   "vo": "Das Bundesbudget für 2027 ist noch nicht gescheitert. Der Ständerat hat es heute ohne Gegenstimme gutgeheissen. Jetzt ist wieder der Nationalrat am Zug."
+  },
+  {
+   "type": "number",
+   "label": "Was ist passiert?",
+   "number": "113",
+   "unit": "zu 65",
+   "text": "Stimmen: Nationalrat lehnte das Budget letzte Woche ab",
+   "source": "Quelle: SRF, watson",
+   "vo": "Letzten Donnerstag hatte der Nationalrat das Budget abgelehnt. Mit hundertdreizehn zu fünfundsechzig Stimmen, bei sieben Enthaltungen."
+  },
+  {
+   "type": "statement",
+   "text": [
+    "SVP: sparen bei Ausland, Asyl und Personal.",
+    "SP und Grüne: mehr für Klima, weniger für Rüstung.",
+    "FDP, Mitte und GLP stimmten Ja."
+   ],
+   "vo": "Die SVP wollte bei Auslandhilfe, Asyl und Bundespersonal sparen. SP und Grüne wollten mehr Geld für Klimaschutz und Entwicklungshilfe, aber weniger für Rüstung. FDP, Mitte und GLP stimmten Ja, blieben aber in der Minderheit."
+  },
+  {
+   "type": "number",
+   "label": "Was ändert der Ständerat?",
+   "number": "101",
+   "unit": "Mio. CHF",
+   "text": "mehr für Rüstung, im Asyl|bereich 88 Mio. CHF weniger",
+   "source": "Quelle: SRF, cash.ch",
+   "vo": "Der Ständerat hat das Budget neu beraten. Er gibt rund hunderteins Millionen Franken mehr für Rüstung aus. Im Asylbereich kürzt er dagegen achtundachtzig Millionen, weil weniger Asylgesuche erwartet werden. Mehr Geld gibt es auch für die Landwirtschaft."
+  },
+  {
+   "type": "place",
+   "label": "Wer ist betroffen?",
+   "place": "Bundeshaus Bern",
+   "lat": 46.9466,
+   "lon": 7.444,
+   "line": "Bundesverwaltung · Budget 2027",
+   "source": "Quelle: SRF",
+   "vo": "Ohne Budget fehlt der Bundesverwaltung ab Januar die Grundlage für Zahlungen. Einen Shutdown wie in den USA gäbe es laut SRF aber nicht. Viele Ausgaben sind im Gesetz geregelt."
+  },
+  {
+   "type": "number",
+   "label": "Wie geht es weiter?",
+   "number": "14",
+   "unit": "Dezember",
+   "text": "Nationalrat stimmt erneut über das Budget ab",
+   "source": "Quelle: SRF, watson",
+   "vo": "Am vierzehnten Dezember stimmt der Nationalrat erneut ab. Sagt er wieder Nein, muss der Bundesrat noch in der Session ein Übergangsbudget vorlegen."
+  }
+ ],
+ "title": "Ständerat sagt Ja zum Bundesbudget 2027 – jetzt entscheidet der Nationalrat erneut",
+ "caption": "Der Ständerat heisst das Bundesbudget 2027 ohne Gegenstimme gut, nachdem der Nationalrat es letzte Woche mit 113 zu 65 Stimmen abgelehnt hatte. Der Ständerat gibt rund 101 Mio. Franken mehr für Rüstung aus und kürzt im Asylbereich 88 Mio. Am 14. Dezember entscheidet der Nationalrat erneut – sagt er wieder Nein, braucht es ein Übergangsbudget.",
+ "hashtags": [
+  "schweiz",
+  "news",
+  "swissnews",
+  "budget",
+  "parlament"
+ ]
+}
