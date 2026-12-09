@@ -1,0 +1,63 @@
+{
+ "date": "2026-12-09",
+ "edition": "morgen",
+ "say": {
+  "Chiesa": "Kiesa",
+  "Parmelin": "Parmeläng"
+ },
+ "scenes": [
+  {
+   "type": "recap",
+   "title": "Das Wichtigste seit gestern",
+   "items": [
+    {
+     "label": "Bundesrat",
+     "text": "Heute wird gewählt"
+    },
+    {
+     "label": "Bundesgericht",
+     "text": "Richterin nicht wiedergewählt"
+    },
+    {
+     "label": "Nestlé",
+     "text": "Möglicher Cyber|angriff"
+    }
+   ],
+   "vo": "Das sind die wichtigsten Meldungen seit gestern Morgen. Heute wählt das Parlament einen neuen Bundesrat. Eine Bundesrichterin wird nicht wiedergewählt. Und Nestlé prüft einen möglichen Hackerangriff."
+  },
+  {
+   "type": "photo",
+   "image": "File:Bundeshaus in Bern 2022.jpg",
+   "label": "1 · Bundesrat",
+   "text": "Zur Wahl: Thomas Aeschi und Marco Chiesa von der SVP.",
+   "vo": "Heute Morgen wählt das Parlament die Nachfolge von Bundesrat Guy Parmelin. Die SVP schlägt Thomas Aeschi und Marco Chiesa vor. Chiesa ersetzt Michael Graber, der am Montag zurückgezogen hat. Die Grünen stellen eine eigene Kandidatin."
+  },
+  {
+   "type": "number",
+   "label": "2 · Justiz",
+   "number": "107",
+   "unit": "von 120",
+   "text": "nötigen Stimmen: van de Graaf verpasst Wiederwahl ans Bundes|gericht",
+   "source": "Quelle: SRF, cash.ch",
+   "vo": "Bundesrichterin Beatrice van de Graaf ist nicht wiedergewählt. Sie erhielt hundertsieben Stimmen, nötig waren hundertzwanzig. Grund ist eine Beziehung zu einem Richterkollegen, die das Bundesgericht als unerlaubt einstufte."
+  },
+  {
+   "type": "number",
+   "label": "3 · Wirtschaft",
+   "number": "80",
+   "unit": "Mio. USD",
+   "text": "fordert eine Hacker|gruppe von Nestlé, Nestlé bestätigt nichts",
+   "source": "Quelle: inside-it.ch, it-markt.ch",
+   "vo": "Nestlé untersucht einen möglichen Cyberangriff. Eine Hackergruppe behauptet, Daten gestohlen zu haben, und fordert achtzig Millionen Dollar. Nestlé bestätigt das nicht. Bisher gebe es keine Folgen für das Geschäft, sagt der Konzern."
+  }
+ ],
+ "title": "Bundesratswahl heute, Bundesrichterin nicht wiedergewählt, Hacker fordern Geld von Nestlé",
+ "caption": "Heute wählt die Bundesversammlung die Nachfolge von Guy Parmelin – zur Wahl stehen Thomas Aeschi und Marco Chiesa (SVP). Bundesrichterin Beatrice van de Graaf wurde mit 107 Stimmen nicht wiedergewählt, nötig waren 120. Und Nestlé untersucht einen möglichen Cyberangriff, Hacker fordern 80 Millionen Dollar.",
+ "hashtags": [
+  "schweiz",
+  "news",
+  "swissnews",
+  "bundesrat",
+  "nestle"
+ ]
+}
