@@ -1,0 +1,65 @@
+{
+ "date": "2026-12-09",
+ "edition": "abend",
+ "say": {
+  "Chiesa": "Kiesa",
+  "Parmelin": "Parmeläng",
+  "Broggini": "Brodschini"
+ },
+ "scenes": [
+  {
+   "type": "headline",
+   "label": "Politik",
+   "headline": "Marco Chiesa wird Bundesrat",
+   "source": "Quelle: Parlament, Tages-Anzeiger",
+   "vo": "Die Schweiz hat einen neuen Bundesrat. Das Parlament hat heute den Tessiner SVP-Ständerat Marco Chiesa gewählt. Er folgt auf Guy Parmelin, der Ende Jahr zurücktritt."
+  },
+  {
+   "type": "number",
+   "label": "Was ist passiert?",
+   "number": "132",
+   "unit": "von 244",
+   "text": "Stimmen im 3. Wahlgang – nötig waren 123",
+   "source": "Quelle: Parlament, Keystone-SDA",
+   "vo": "Chiesa brauchte drei Wahlgänge. Im dritten erhielt er hundertzweiunddreissig Stimmen, nötig waren hundertdreiundzwanzig. Sein Parteikollege Thomas Aeschi kam auf achtundsiebzig Stimmen. Kurz vor zehn Uhr stand das Resultat fest."
+  },
+  {
+   "type": "statement",
+   "text": [
+    "1. Wahlgang: Chiesa 82, Aeschi 79 Stimmen.",
+    "Die Grünen ziehen ihre Kandidatin zurück.",
+    "Die SP stellt sich hinter Chiesa."
+   ],
+   "vo": "Im ersten Wahlgang lag Chiesa mit zweiundachtzig Stimmen nur knapp vor Aeschi. Danach zogen die Grünen ihre Kandidatin Delphine Klopfenstein Broggini zurück. Die SP hatte angekündigt, Chiesa zu wählen, Aeschi gilt bei der Ratslinken als weniger beliebt."
+  },
+  {
+   "type": "place",
+   "label": "Wer ist betroffen?",
+   "place": "Kanton Tessin",
+   "lat": 46.1946,
+   "lon": 9.0244,
+   "line": "Neu zwei Tessiner im Bundesrat",
+   "source": "Quelle: Parlament, Keystone-SDA",
+   "vo": "Mit Chiesa und Ignazio Cassis sitzen neu zwei Tessiner im Bundesrat. Die Romandie hat dafür nur noch eine Vertretung. Chiesa sagte in seiner Rede: Die Romandie wird nicht vergessen werden."
+  },
+  {
+   "type": "place",
+   "label": "Wie geht es weiter?",
+   "place": "Bundeshaus Bern",
+   "lat": 46.9466,
+   "lon": 7.444,
+   "line": "Amtsantritt Anfang 2027 · Departement offen",
+   "source": "Quelle: Parlament, Tages-Anzeiger",
+   "vo": "Chiesa tritt sein Amt Anfang 2027 an. Welches Departement er übernimmt, entscheidet der Bundesrat. Parmelin führt heute das Wirtschaftsdepartement. Gewählt ist Chiesa vorerst bis Ende 2027, dann wird der ganze Bundesrat neu gewählt."
+  }
+ ],
+ "title": "Marco Chiesa ist neuer Bundesrat – gewählt im dritten Wahlgang mit 132 Stimmen",
+ "caption": "Das Parlament hat den Tessiner SVP-Ständerat Marco Chiesa zum Nachfolger von Guy Parmelin gewählt – im dritten Wahlgang mit 132 Stimmen, Thomas Aeschi erhielt 78. Damit sitzen neu zwei Tessiner im Bundesrat, die Romandie hat nur noch eine Vertretung. Chiesa tritt sein Amt Anfang 2027 an, die Departemente verteilt der Bundesrat.",
+ "hashtags": [
+  "schweiz",
+  "news",
+  "swissnews",
+  "bundesrat",
+  "svp"
+ ]
+}
