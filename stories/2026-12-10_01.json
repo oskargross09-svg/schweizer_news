@@ -1,0 +1,65 @@
+{
+ "date": "2026-12-10",
+ "edition": "morgen",
+ "say": {
+  "Parmelin": "Parmeläng"
+ },
+ "scenes": [
+  {
+   "type": "recap",
+   "title": "Das Wichtigste seit gestern",
+   "items": [
+    {
+     "label": "Wetter",
+     "text": "Bis zu ein Meter Neuschnee"
+    },
+    {
+     "label": "Bundesrat",
+     "text": "Cassis wird Bundespräsident"
+    },
+    {
+     "label": "Uster",
+     "text": "Berichte kritisieren Stadtpolizei"
+    }
+   ],
+   "vo": "Das Wichtigste seit gestern Morgen. In den Alpen kann bis zu ein Meter Neuschnee fallen. Ignazio Cassis wird im nächsten Jahr Bundespräsident. Und in Uster zeigen Berichte grosse Mängel bei der Stadtpolizei."
+  },
+  {
+   "type": "number",
+   "label": "1 · Wetter",
+   "number": "1",
+   "unit": "Meter",
+   "text": "Neuschnee bis Samstag möglich über 1400 m, warnt der Bund",
+   "source": "Quelle: Bund, MeteoSchweiz, SLF",
+   "vo": "In den Alpen schneit es stark. Der Bund warnt vom Berner Oberland bis nach Davos. Über vierzehnhundert Metern sind bis Samstag bis zu ein Meter Neuschnee möglich. Regional gilt grosse Lawinengefahr, sagt das Lawinenforschungsinstitut."
+  },
+  {
+   "type": "number",
+   "label": "2 · Politik",
+   "number": "155",
+   "unit": "",
+   "text": "Stimmen für Ignazio Cassis als Bundes|präsident 2027",
+   "source": "Quelle: Parlament, swissinfo",
+   "vo": "Ignazio Cassis wird im nächsten Jahr Bundespräsident. Das Parlament wählte ihn mit hundertfünfundfünfzig Stimmen. Guy Parmelin hatte vor einem Jahr zweihundertdrei erhalten. Vizepräsident wird Albert Rösti."
+  },
+  {
+   "type": "place",
+   "label": "3 · Polizeiaffäre",
+   "place": "Uster",
+   "lat": 47.3476,
+   "lon": 8.7186,
+   "line": "Kanton Zürich · Externe Berichte",
+   "source": "Quelle: SRF, Stadt Uster",
+   "vo": "In Uster im Kanton Zürich kritisieren drei externe Berichte die Stadtpolizei und den Stadtrat. Genannt werden elf mutmasslich gestückelte Rechnungen über rund siebenhundertvierundsiebzigtausend Franken. Der Stadtrat räumt Fehler ein. Die zuständige Stadträtin tritt Ende Januar zurück."
+  }
+ ],
+ "title": "Bis zu ein Meter Neuschnee, Cassis wird Bundespräsident, Berichte zur Polizeiaffäre Uster",
+ "caption": "In den Alpen sind bis Samstag bis zu ein Meter Neuschnee möglich, regional gilt grosse Lawinengefahr. Das Parlament hat Ignazio Cassis mit 155 Stimmen zum Bundespräsidenten 2027 gewählt, Vizepräsident wird Albert Rösti. Und in Uster kritisieren drei externe Berichte die Stadtpolizei und den Stadtrat – die zuständige Stadträtin tritt Ende Januar zurück.",
+ "hashtags": [
+  "schweiz",
+  "news",
+  "swissnews",
+  "neuschnee",
+  "bundesrat"
+ ]
+}
