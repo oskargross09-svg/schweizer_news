@@ -1,0 +1,40 @@
+{
+ "job": "videos/2026-12-10_01.json",
+ "run": "20261210T041935",
+ "url": "https://raw.githubusercontent.com/oskargross09-svg/schweizer_news/media/videos/2026-12-10_01.mp4",
+ "draft": false,
+ "ok": true,
+ "results": {
+  "tiktok": {
+   "data": {
+    "createPost": {
+     "post": {
+      "id": "6b1a2863eaf8fcd7aca3b929",
+      "status": "scheduled",
+      "dueAt": "2026-12-10T05:30:00.000Z"
+     }
+    }
+   }
+  },
+  "instagram": {
+   "data": {
+    "createPost": {
+     "post": {
+      "id": "6b1a2864563a660e2799738b",
+      "status": "scheduled",
+      "dueAt": "2026-12-10T05:30:00.000Z"
+     }
+    }
+   }
+  },
+  "youtube": {
+   "ok": true,
+   "id": "ZsrfcFioBdI",
+   "url": "https://youtu.be/ZsrfcFioBdI",
+   "requested_privacy": "private",
+   "publishAt": "2026-12-10T05:30:00.000Z",
+   "reported_privacy": "private"
+  }
+ }
+}
+rc=0
