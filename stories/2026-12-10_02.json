@@ -1,0 +1,58 @@
+{
+ "date": "2026-12-10",
+ "edition": "abend",
+ "say": {},
+ "scenes": [
+  {
+   "type": "headline",
+   "label": "Wirtschaft",
+   "headline": "Nationalbank belässt Leitzins bei null",
+   "source": "Quelle: SNB, Blick",
+   "vo": "Die Schweizerische Nationalbank lässt den Leitzins bei null Prozent. Das hat sie heute Morgen bekannt gegeben. Die meisten Ökonominnen und Ökonomen hatten damit gerechnet."
+  },
+  {
+   "type": "number",
+   "label": "Was ist passiert?",
+   "number": "0",
+   "unit": "%",
+   "text": "Leitzins der SNB – seit Juni 2025 unverändert",
+   "source": "Quelle: SNB, cash.ch",
+   "vo": "Der Leitzins liegt seit Juni 2025 bei null Prozent. Daran ändert sich vorerst nichts. Die Nationalbank werde aber nicht zögern, die Geldpolitik wenn nötig anzupassen."
+  },
+  {
+   "type": "number",
+   "label": "Warum ist das wichtig?",
+   "number": "1,4",
+   "unit": "%",
+   "text": "Teuerung im November – im August waren es 0,8 %",
+   "source": "Quelle: SNB",
+   "vo": "Die Preise steigen wieder stärker. Im November lag die Teuerung bei eins Komma vier Prozent, im August erst bei null Komma acht. Grund sind vor allem Öl, Tourismus, Lebensmittel und Kleider. Laut Nationalbank bleibt sie aber im Zielbereich von null bis zwei Prozent."
+  },
+  {
+   "type": "statement",
+   "text": [
+    "Für Saron-Hypotheken ändert sich vorerst nichts.",
+    "Die SNB erwartet 2026 ein Wachstum von 1,7 %."
+   ],
+   "vo": "Wer eine Saron-Hypothek hat, zahlt vorerst nicht mehr, denn sie richtet sich nach dem Leitzins. Der Wirtschaft geht es laut Nationalbank solide, sie erwartet für 2026 ein Wachstum von eins Komma sieben Prozent."
+  },
+  {
+   "type": "number",
+   "label": "Wie geht es weiter?",
+   "number": "0,9",
+   "unit": "%",
+   "text": "erwartete Teuerung 2027 und 2028, sagt die SNB",
+   "source": "Quelle: SNB, cash.ch",
+   "vo": "Die Nationalbank erwartet für 2027 und 2028 eine Teuerung von null Komma neun Prozent. Mehrere Banken rechnen mit einer ersten Zinserhöhung im Frühling 2027. Die nächste Zinsentscheidung fällt im März."
+  }
+ ],
+ "title": "Nationalbank belässt Leitzins bei 0 Prozent – Teuerung steigt auf 1,4 Prozent",
+ "caption": "Die Schweizerische Nationalbank lässt den Leitzins bei 0 Prozent, obwohl die Teuerung im November auf 1,4 Prozent gestiegen ist. Für Saron-Hypotheken ändert sich damit vorerst nichts, die SNB erwartet für 2026 ein Wachstum von 1,7 Prozent. Mehrere Banken rechnen mit einer ersten Zinserhöhung im Frühling 2027 – die nächste Entscheidung fällt im März.",
+ "hashtags": [
+  "schweiz",
+  "news",
+  "swissnews",
+  "snb",
+  "leitzins"
+ ]
+}
