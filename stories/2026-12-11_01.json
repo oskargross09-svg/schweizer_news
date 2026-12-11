@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-11",
+ "edition": "morgen",
+ "say": {
+  "Chiesa": "Kiesa",
+  "Parmelin": "Parmeläng"
+ },
+ "scenes": [
+  {
+   "type": "recap",
+   "title": "Das Wichtigste seit gestern",
+   "items": [
+    {
+     "label": "Bundesrat",
+     "text": "Chiesa wird Wirtschafts|minister"
+    },
+    {
+     "label": "Nationalrat",
+     "text": "Ja zum Lohnschutz"
+    },
+    {
+     "label": "Bad Zurzach",
+     "text": "Zwei Tote bei Wohnungsbrand"
+    }
+   ],
+   "vo": "Das Wichtigste seit gestern Morgen. Marco Chiesa wird Wirtschaftsminister. Der Nationalrat sagt Ja zum Lohnschutz im EU-Vertragspaket. Und in Bad Zurzach sterben zwei Männer bei einem Wohnungsbrand."
+  },
+  {
+   "type": "photo",
+   "image": "File:Bundeshaus in Bern 2022.jpg",
+   "label": "1 · Bundesrat",
+   "text": "Chiesa übernimmt ab Januar das Wirtschafts|departement.",
+   "vo": "Der neue Bundesrat Marco Chiesa übernimmt das Wirtschaftsdepartement von Guy Parmelin. Das hat der Bundesrat gestern Abend entschieden. Alle anderen behalten ihre Departemente. Beat Jans bleibt also Justizminister und für das Asyl zuständig. Der Wechsel gilt ab dem ersten Januar."
+  },
+  {
+   "type": "number",
+   "label": "2 · Politik",
+   "number": "99",
+   "unit": "zu 91 Stimmen",
+   "text": "für mehr Kündigungs|schutz bei Personal|vertretungen",
+   "source": "Quelle: swissinfo, watson",
+   "vo": "Der Nationalrat sagt Ja zum Lohnschutz im EU-Vertragspaket. Damit sind sich beide Räte einig. Knapp war es beim besseren Kündigungsschutz für Personalvertretungen: neunundneunzig zu einundneunzig Stimmen. Die Gewerkschaften hatten diesen Punkt verlangt."
+  },
+  {
+   "type": "place",
+   "label": "3 · Unglück",
+   "place": "Bad Zurzach",
+   "lat": 47.5866,
+   "lon": 8.293,
+   "line": "Kanton Aargau · Wohnungsbrand",
+   "source": "Quelle: SRF, Kantonspolizei Aargau",
+   "vo": "In Bad Zurzach im Aargau sind in der Nacht auf Donnerstag zwei Männer bei einem Wohnungsbrand gestorben. Sie waren einunddreissig und einundvierzig Jahre alt. Rund fünfzehn Personen wurden evakuiert. Die Polizei geht nach ersten Erkenntnissen von einer technischen Ursache aus."
+  }
+ ],
+ "title": "Chiesa wird Wirtschaftsminister, Nationalrat sagt Ja zum Lohnschutz, zwei Tote in Bad Zurzach",
+ "caption": "Marco Chiesa übernimmt ab Januar das Wirtschaftsdepartement, Beat Jans bleibt Justizminister. Der Nationalrat hat den Lohnschutz im EU-Vertragspaket bereinigt, der bessere Kündigungsschutz für Personalvertretungen kam mit 99 zu 91 Stimmen durch. In Bad Zurzach AG sind bei einem Wohnungsbrand zwei Männer gestorben, die Polizei geht von einer technischen Ursache aus.",
+ "hashtags": [
+  "schweiz",
+  "news",
+  "swissnews",
+  "bundesrat",
+  "lohnschutz"
+ ]
+}
