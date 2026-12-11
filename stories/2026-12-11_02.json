@@ -1,0 +1,65 @@
+{
+ "date": "2026-12-11",
+ "edition": "abend",
+ "say": {
+  "Baume-Schneider": "Bohm-Schneider",
+  "Pharmabranche": "Pharmabrangsche",
+  "Washington": "Woschington",
+  "Parmelin": "Parmeläng"
+ },
+ "scenes": [
+  {
+   "type": "headline",
+   "label": "Wirtschaft",
+   "headline": "Bundesrat prüft 60 Vorschläge zu Medikamenten|preisen",
+   "source": "Quelle: SRF, Keystone-SDA",
+   "vo": "US-Präsident Donald Trump will tiefere Medikamentenpreise und vergleicht dafür mit reichen Ländern wie der Schweiz. Die Pharmabranche fordert deshalb höhere Preise hier. Heute liegen sechzig Vorschläge auf dem Tisch, wie das gehen soll, ohne die Prämien in die Höhe zu treiben."
+  },
+  {
+   "type": "place",
+   "label": "Was ist passiert?",
+   "place": "Bern",
+   "lat": 46.9466,
+   "lon": 7.4441,
+   "line": "Bundeshaus · Bericht zur Pharmabranche",
+   "source": "Quelle: SRF, Keystone-SDA",
+   "vo": "Erarbeitet hat sie eine Gruppe aus Bund, Kantonen und Industrie, geleitet vom Berner Gesundheitsdirektor Schnegg. Vorgestellt haben den Bericht Bundespräsident Guy Parmelin und Gesundheitsministerin Elisabeth Baume-Schneider."
+  },
+  {
+   "type": "number",
+   "label": "Wer ist betroffen?",
+   "number": "1",
+   "unit": "Mrd. Franken",
+   "text": "mögliche Mehrkosten langfristig – mindestens",
+   "source": "Quelle: SRF, Keystone-SDA",
+   "vo": "Höhere Preise für neue Medikamente kosten Geld. Laut Bericht kurzfristig mehrere hundert Millionen Franken, langfristig mindestens eine Milliarde. Ohne Ausgleich würde das die Krankenkassen und damit die Prämien belasten."
+  },
+  {
+   "type": "statement",
+   "text": [
+    "Neue Medikamente starten teurer, dann sinkt der Preis.",
+    "Medikamente ohne Patent werden dauerhaft günstiger.",
+    "Notfalls ein Fonds ausserhalb der Grundversicherung."
+   ],
+   "vo": "Deshalb schlägt die Arbeitsgruppe vor, dass neue Medikamente zuerst mehr kosten und dann günstiger werden. Ältere Medikamente ohne Patent sollen dauerhaft billiger werden. Reicht das nicht, könnte ein Fonds ausserhalb der Grundversicherung die Mehrkosten tragen."
+  },
+  {
+   "type": "number",
+   "label": "Wie geht es weiter?",
+   "number": "Juni",
+   "unit": "",
+   "text": "Bis Ende Juni 2027 legen die Departemente Vorschläge vor",
+   "source": "Quelle: SRF, Blick",
+   "vo": "Entschieden ist noch nichts. Der Bundesrat hat den Bericht zur Kenntnis genommen. Bis Ende Juni 2027 sollen die Departemente Vorschläge machen. Man wolle nicht vorauseilend handeln, aber vorbereitet sein, sagt Baume-Schneider."
+  }
+ ],
+ "title": "Druck aus den USA: 60 Vorschläge gegen teurere Medikamente und höhere Prämien",
+ "caption": "Wegen des Preisdrucks aus den USA könnten neue Medikamente in der Schweiz teurer werden – langfristig um mindestens eine Milliarde Franken. Eine Arbeitsgruppe schlägt vor, neue Medikamente zuerst teurer und später günstiger zu machen und Medikamente ohne Patent dauerhaft zu verbilligen. Der Bundesrat hat den Bericht zur Kenntnis genommen und will bis Ende Juni 2027 Vorschläge sehen.",
+ "hashtags": [
+  "schweiz",
+  "news",
+  "swissnews",
+  "medikamente",
+  "pharma"
+ ]
+}
