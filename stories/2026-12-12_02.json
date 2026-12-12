@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-12",
+ "edition": "abend",
+ "say": {
+  "Amaudruz": "Amodrü",
+  "Céline": "Seline",
+  "Romandie": "Romandii"
+ },
+ "scenes": [
+  {
+   "type": "headline",
+   "label": "Politik",
+   "headline": "Jositsch will Ticketsystem verbieten",
+   "source": "Quelle: Keystone-SDA, SRF",
+   "vo": "Nach der Bundesratswahl gibt es Streit um das Ticketsystem. Ständerat Daniel Jositsch will es gesetzlich verbieten. Nächste Woche reicht der Parteilose aus Zürich dazu eine parlamentarische Initiative ein."
+  },
+  {
+   "type": "photo",
+   "label": "Was ist das Ticket?",
+   "image": "File:Bundeshaus in Bern 2022.jpg",
+   "text": "Die Partei schlägt vor, das Parlament soll wählen.",
+   "vo": "Beim Ticketsystem schlägt eine Partei offizielle Kandidaten für den Bundesrat vor. Sie erwartet, dass das Parlament eine Person von diesem Ticket wählt. Laut SP gibt es das System seit den neunziger Jahren."
+  },
+  {
+   "type": "number",
+   "label": "Bundesratswahl",
+   "number": "35",
+   "unit": "Stimmen",
+   "text": "höchstens – für Céline Amaudruz, die nicht auf dem Ticket stand",
+   "source": "Quelle: Keystone-SDA",
+   "vo": "Jositsch sagt, das Ticket führe zu einem faktischen Wahlzwang. Das widerspreche der Verfassung. Als Beispiel nennt er SVP-Nationalrätin Céline Amaudruz. Sie stand nicht auf dem Ticket und erhielt am Mittwoch höchstens fünfunddreissig Stimmen. Ihre Partei wollte, dass sie eine Wahl öffentlich ablehnt."
+  },
+  {
+   "type": "statement",
+   "text": [
+    "Mitte und GLP wollen mehr Auswahl.",
+    "Die FDP will an der Vorauswahl festhalten.",
+    "Die SP sieht das Ticket als Schutz für Minderheiten."
+   ],
+   "vo": "Mitte und Grünliberale wollen mehr Auswahl, die GLP etwa drei bis vier Namen pro Ticket. Die FDP sagt, die Vorauswahl sei Aufgabe der Parteien. Die SP will das Ticket behalten, als Schutz für Minderheiten wie die Romandie."
+  },
+  {
+   "type": "place",
+   "label": "Wie geht es weiter?",
+   "place": "Bern",
+   "lat": 46.9466,
+   "lon": 7.4440,
+   "line": "Bundeshaus · Parlamentarische Initiative",
+   "source": "Quelle: Keystone-SDA, SRF",
+   "vo": "Jositsch erhielt 2022 und 2023 selbst viele Stimmen, ohne Nomination der SP. Im Sommer trat er aus der Partei aus. Persönliche Gründe bestreitet er. Über seine Initiative entscheidet nun das Parlament."
+  }
+ ],
+ "title": "Nach der Bundesratswahl: Daniel Jositsch will das Ticketsystem verbieten",
+ "caption": "Ständerat Daniel Jositsch will das Ticketsystem bei Bundesratswahlen gesetzlich verbieten und reicht nächste Woche eine parlamentarische Initiative ein. Er sieht darin einen faktischen Wahlzwang, der der Verfassung widerspreche. Die Parteien sind sich uneins: Mitte und GLP wollen mehr Auswahl, FDP und SP wollen an der Vorauswahl durch die Parteien festhalten. Entscheiden muss das Parlament.",
+ "hashtags": ["schweiz", "news", "swissnews", "bundesrat", "jositsch"]
+}
