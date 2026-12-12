@@ -1,0 +1,63 @@
+{
+ "date": "2026-12-12",
+ "edition": "morgen",
+ "say": {},
+ "scenes": [
+  {
+   "type": "recap",
+   "title": "Das Wichtigste seit gestern",
+   "items": [
+    {
+     "label": "Aargau",
+     "text": "SVP fordert Rücktritt von Huber"
+    },
+    {
+     "label": "Säntis",
+     "text": "Neue Bahn startet später"
+    },
+    {
+     "label": "Bahn",
+     "text": "Morgen gilt der neue Fahrplan"
+    }
+   ],
+   "vo": "Das Wichtigste seit gestern. Die SVP Aargau will, dass Nationalrat Alois Huber zurücktritt. Die neue Säntis-Bahn fährt vorerst nicht. Und morgen Sonntag gilt der neue Bahnfahrplan."
+  },
+  {
+   "type": "number",
+   "label": "1 · Politik",
+   "number": "1,5",
+   "unit": "Mio. Franken",
+   "text": "knapp – so viel in 25 Betreibungen seit 2021, laut SVP Aargau",
+   "source": "Quelle: SRF, watson",
+   "vo": "Gegen SVP-Nationalrat Alois Huber gab es seit 2021 fünfundzwanzig Betreibungen über knapp eineinhalb Millionen Franken, vor allem für Steuern und AHV-Beiträge. Das schreibt seine Partei. Die SVP Aargau will, dass er Ende Wintersession zurücktritt. Zwingen kann sie ihn nicht."
+  },
+  {
+   "type": "place",
+   "label": "2 · Säntis",
+   "place": "Säntis",
+   "lat": 47.2494,
+   "lon": 9.3431,
+   "line": "Schwägalp AR · Neue Schwebebahn",
+   "source": "Quelle: Baublatt, appenzell24",
+   "vo": "Die neue Schwebebahn auf den Säntis hätte am siebzehnten Dezember eröffnen sollen. Bei der Abnahme durch das Bundesamt für Verkehr zeigte sich ein Problem: Eine Befestigung an der Bergstation wirkt nicht wie vorgesehen. Die Eröffnung verschiebt sich um mehrere Wochen bis Monate."
+  },
+  {
+   "type": "number",
+   "label": "3 · Verkehr",
+   "number": "13.",
+   "unit": "Dez.",
+   "text": "Neuer Fahrplan ab Sonntag, mit Nachtzug Zürich–Chur",
+   "source": "Quelle: swissinfo, blue News",
+   "vo": "Morgen Sonntag wechselt der Fahrplan. Neu fährt am Wochenende ein Nachtzug von Zürich nach Chur. Zwischen Luzern und Zürich gibt es mehr Sitzplätze. Wegen Baustellen bleiben aber Umleitungen, etwa zwischen Zürich und Winterthur."
+  }
+ ],
+ "title": "SVP fordert Rücktritt von Alois Huber, Säntis-Bahn verspätet, neuer Fahrplan ab Sonntag",
+ "caption": "Die SVP Aargau fordert Nationalrat Alois Huber wegen 25 Betreibungen über knapp 1,5 Millionen Franken zum Rücktritt auf Ende der Wintersession auf. Die neue Säntis-Schwebebahn eröffnet nicht wie geplant am 17. Dezember, sondern Wochen bis Monate später. Ab Sonntag gilt der neue Bahnfahrplan, unter anderem mit einem Wochenend-Nachtzug von Zürich nach Chur.",
+ "hashtags": [
+  "schweiz",
+  "news",
+  "swissnews",
+  "säntis",
+  "fahrplanwechsel"
+ ]
+}
