@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-13",
+ "edition": "abend",
+ "say": {
+  "Lille": "Lill"
+ },
+ "scenes": [
+  {
+   "type": "headline",
+   "label": "Wirtschaft",
+   "headline": "Neuer Fahrplan macht ÖV teurer",
+   "source": "Quelle: SRF, SBB",
+   "vo": "Seit heute gilt in der Schweiz der neue Fahrplan. Damit wird auch der öffentliche Verkehr teurer. Die Preise für GA und Halbtax steigen im Schnitt um drei Komma sechs Prozent."
+  },
+  {
+   "type": "number",
+   "label": "Preise",
+   "number": "100",
+   "unit": "Fr.",
+   "text": "mehr kostet das GA 2. Klasse – neu 4 095 Franken",
+   "source": "Quelle: SRF, blue News",
+   "vo": "Das Generalabonnement zweiter Klasse kostet neu viertausendfünfundneunzig Franken. Das sind hundert Franken mehr als bisher. Das GA erster Klasse wird um zweihundertfünfzig Franken teurer. Das Halbtax kostet neu hundertfünfundneunzig Franken, fünf Franken mehr."
+  },
+  {
+   "type": "statement",
+   "text": [
+    "Die Branche nennt höhere Kosten als Grund.",
+    "Der Preisüberwacher hat die Erhöhung gesenkt.",
+    "Die SBB bieten mehr Sparbillette an."
+   ],
+   "vo": "Die Branche begründet die Erhöhung mit höheren Kosten, etwa für Personal, Energie und Unterhalt. Geplant waren ursprünglich drei Komma neun Prozent, doch der Preisüberwacher handelte weniger aus. Im Gegenzug wollen die SBB nächstes Jahr mehr Sparbillette anbieten, mit Rabatten von neunzig Millionen Franken."
+  },
+  {
+   "type": "place",
+   "label": "Neue Verbindungen",
+   "place": "Chur",
+   "lat": 46.8508,
+   "lon": 9.532,
+   "line": "Neu Nachtzüge zwischen Zürich und Chur",
+   "source": "Quelle: SRF, SBB",
+   "vo": "Beim Angebot gibt es neue Verbindungen. Zwischen Zürich und Chur fahren neu Nachtzüge, etwa für Reisende zu den ersten Flügen ab Zürich. Die Zürcher S8 fährt neu als S5 weiter bis Rapperswil, Uster und Zug. Wer von Luzern nach Konstanz will, muss an Werktagen meist in Zürich umsteigen."
+  },
+  {
+   "type": "number",
+   "label": "Wie geht es weiter?",
+   "number": "7",
+   "unit": "Stunden",
+   "text": "von Basel nach London, ab Juli 2027 mit einem Umstieg",
+   "source": "Quelle: SRF, SBB",
+   "vo": "Weitere Neuerungen folgen im nächsten Jahr. Ab Juli fahren freitags bis sonntags direkte Züge von Basel nach Brüssel. Mit einem Umstieg in Lille ist London dann in rund sieben Stunden erreichbar. Ab April gibt es zudem drei tägliche TGV von Lausanne über Genf nach Paris."
+  }
+ ],
+ "title": "Neuer Fahrplan: GA kostet neu 4095 Franken, dazu neue Nachtzüge nach Chur",
+ "caption": "Seit heute gilt der neue ÖV-Fahrplan, und die Preise für GA und Halbtax steigen im Schnitt um 3,6 Prozent. Das GA 2. Klasse kostet neu 4095 Franken, die Branche nennt höhere Kosten als Grund. Neu fahren Nachtzüge zwischen Zürich und Chur, ab Juli 2027 kommen direkte Züge von Basel nach Brüssel dazu.",
+ "hashtags": [
+  "schweiz",
+  "news",
+  "swissnews",
+  "sbb",
+  "fahrplanwechsel"
+ ]
+}
