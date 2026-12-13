@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-13",
+ "edition": "morgen",
+ "say": {"Essende": "Essendé"},
+ "scenes": [
+  {
+   "type": "recap",
+   "title": "Das Wichtigste seit gestern",
+   "items": [
+    {"label": "Alpen", "text": "Grosse Lawinengefahr nach Neuschnee"},
+    {"label": "Sursee", "text": "Schreinerei brennt komplett ab"},
+    {"label": "Fussball", "text": "YB übernimmt die Tabellenspitze"}
+   ],
+   "vo": "Das Wichtigste seit gestern. In den Alpen herrschte gestern grosse Lawinengefahr. In Sursee ist eine Schreinerei abgebrannt. Und die Young Boys sind neu Leader der Super League."
+  },
+  {
+   "type": "number",
+   "label": "1 · Wetter",
+   "number": "4",
+   "unit": "von 5 Stufen",
+   "text": "Grosse Lawinengefahr, von Graubünden bis Grindelwald",
+   "source": "Quelle: Keystone-SDA, SLF",
+   "vo": "Nach viel Neuschnee galt gestern in Teilen der Alpen die Lawinengefahrenstufe vier von fünf. Betroffen war ein Gebiet von Graubünden bis Grindelwald. Abseits der Pisten ist die Lage laut Lawinenbulletin sehr kritisch. Fachleute raten, vor jeder Tour das aktuelle Bulletin des SLF zu prüfen."
+  },
+  {
+   "type": "place",
+   "label": "2 · Unglück",
+   "place": "Sursee",
+   "lat": 47.1714,
+   "lon": 8.1111,
+   "line": "Kanton Luzern · Brand im Industriegebiet",
+   "source": "Quelle: Luzerner Polizei, Keystone-SDA",
+   "vo": "In Sursee ist am frühen Samstagmorgen eine Schreinerei komplett abgebrannt. Zwei weitere Gebäude wurden beschädigt. Rund fünfzehn Personen mussten ihre Häuser verlassen. Verletzt wurde niemand, sagt die Luzerner Polizei. Die Ursache ist noch unklar."
+  },
+  {
+   "type": "number",
+   "label": "3 · Sport",
+   "number": "40",
+   "unit": "Punkte",
+   "text": "YB neu an der Spitze, einen Punkt vor Lugano",
+   "source": "Quelle: SRF, blue Sport",
+   "vo": "Die Young Boys haben Lausanne fünf zu eins geschlagen. Samuel Essende traf dreimal. Damit übernimmt YB die Tabellenspitze, einen Punkt vor Lugano. Lugano hat allerdings ein Spiel weniger bestritten."
+  }
+ ],
+ "title": "Grosse Lawinengefahr in den Alpen, Brand in Sursee, YB neu an der Tabellenspitze",
+ "caption": "Nach starkem Schneefall galt gestern in Teilen der Alpen die Lawinengefahrenstufe 4 von 5. In Sursee LU brannte eine Schreinerei komplett ab, verletzt wurde niemand. Und YB schlug Lausanne 5:1 und führt die Super League neu an, einen Punkt vor Lugano, das ein Spiel weniger hat.",
+ "hashtags": ["schweiz", "news", "swissnews", "lawinen", "yb"]
+}
