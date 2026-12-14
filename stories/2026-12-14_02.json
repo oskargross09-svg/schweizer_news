@@ -1,0 +1,63 @@
+{
+ "date": "2026-12-14",
+ "edition": "abend",
+ "say": {},
+ "scenes": [
+  {
+   "type": "headline",
+   "label": "Justiz",
+   "headline": "Fünf Polizisten stehen vor Gericht",
+   "source": "Quelle: SRF, Keystone-SDA",
+   "vo": "In Bern hat heute der Prozess gegen fünf Berner Kantonspolizisten begonnen. Es geht um einen tödlichen Polizeieinsatz in Adelboden im Mai 2020."
+  },
+  {
+   "type": "place",
+   "label": "Mai 2020",
+   "place": "Adelboden",
+   "lat": 46.4916,
+   "lon": 7.5596,
+   "line": "Kanton Bern · Einsatz der Sondereinheit Enzian",
+   "source": "Quelle: SRF, Keystone-SDA",
+   "vo": "Die Polizei erhielt damals eine Meldung über einen Mann, der sich auffällig verhielt. Weil er möglicherweise bewaffnet war, rückte die Sondereinheit Enzian aus."
+  },
+  {
+   "type": "number",
+   "label": "Der Einsatz",
+   "number": "5",
+   "unit": "Schüsse",
+   "text": "gab ein Polizist im Schlafzimmer ab",
+   "source": "Quelle: SRF, Keystone-SDA",
+   "vo": "Die Polizisten brachen die verschlossene Schlafzimmertür auf. Laut den Berichten stand der Mann mit einer Waffe da. Ein Polizist gab fünf Schüsse ab. Der vierundvierzigjährige Mann starb."
+  },
+  {
+   "type": "statement",
+   "text": [
+    "2021 stellte die Staatsanwaltschaft das Verfahren ein.",
+    "Mutter und Brüder zogen den Fall weiter.",
+    "Das Obergericht verlangte neue Ermittlungen."
+   ],
+   "vo": "Die Staatsanwaltschaft stellte das Verfahren 2021 zuerst ein. Die Mutter und die Brüder des Mannes zogen den Fall weiter. Das Obergericht ordnete darauf neue Ermittlungen an."
+  },
+  {
+   "type": "number",
+   "label": "Die Anklage",
+   "number": "5",
+   "unit": "Angeklagte",
+   "text": "der Schütze und vier Vorgesetzte",
+   "source": "Quelle: Keystone-SDA, Plattform J",
+   "vo": "Dem Schützen wirft die Anklage vorsätzliche Tötung und Amtsmissbrauch vor. Vier Vorgesetzten fahrlässige Tötung und Amtsmissbrauch. Für alle gilt die Unschuldsvermutung."
+  },
+  {
+   "type": "number",
+   "label": "Wie geht es weiter?",
+   "number": "19",
+   "unit": "Januar",
+   "text": "An diesem Tag soll das Urteil fallen",
+   "source": "Quelle: Keystone-SDA, Plattform J",
+   "vo": "Im Zentrum steht die Frage, ob alle Schüsse als verhältnismässige Notwehr gelten. Wegen der vielen Beteiligten tagt das Regionalgericht Oberland im Amthaus in Bern. Der Prozess dauert vier Tage. Das Urteil soll am neunzehnten Januar fallen."
+  }
+ ],
+ "title": "Tödlicher Einsatz in Adelboden: Prozess gegen fünf Berner Polizisten hat begonnen",
+ "caption": "Fünf Berner Kantonspolizisten stehen wegen eines tödlichen Einsatzes der Sondereinheit Enzian in Adelboden im Mai 2020 vor Gericht. Dem Schützen wird vorsätzliche Tötung vorgeworfen, vier Vorgesetzten fahrlässige Tötung, allen auch Amtsmissbrauch – es gilt die Unschuldsvermutung. Das Urteil des Regionalgerichts Oberland ist für den 19. Januar angekündigt.",
+ "hashtags": ["schweiz", "news", "swissnews", "adelboden", "justiz"]
+}
