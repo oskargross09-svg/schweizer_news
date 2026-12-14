@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-14",
+ "edition": "morgen",
+ "say": {"Meillard": "Mejar", "Loïc": "Loïk", "Yule": "Jul", "Val d'Isère": "Wal Disär"},
+ "scenes": [
+  {
+   "type": "recap",
+   "title": "Das Wichtigste seit gestern",
+   "items": [
+    {"label": "Samnaun", "text": "Polizei sucht Snowboarder nach Lawine"},
+    {"label": "Ski", "text": "Schweizer Ausfälle im Slalom"},
+    {"label": "Fussball", "text": "Lugano wieder an der Spitze"}
+   ],
+   "vo": "Das Wichtigste seit gestern. Nach einer tödlichen Lawine in Samnaun sucht die Polizei zwei Snowboarder. Im Slalom von Val d'Isère kam nur ein Schweizer ins Ziel. Und Lugano ist wieder Leader der Super League."
+  },
+  {
+   "type": "place",
+   "label": "1 · Unglück",
+   "place": "Samnaun",
+   "lat": 46.9436,
+   "lon": 10.3606,
+   "line": "Kanton Graubünden · Lawine auf offener Piste",
+   "source": "Quelle: Kantonspolizei Graubünden, SRF",
+   "vo": "In Samnaun hat am Samstag eine Lawine zwei Wintersportler auf einer offenen Piste verschüttet. Ein achtundzwanzigjähriger Deutscher starb. Laut einem Augenzeugen lösten zwei Snowboarder die Lawine abseits der Piste aus. Die Polizei bittet die beiden, sich zu melden."
+  },
+  {
+   "type": "number",
+   "label": "2 · Ski",
+   "number": "13",
+   "unit": "Rang",
+   "text": "Daniel Yule ist der einzige Schweizer in den Punkten",
+   "source": "Quelle: watson, 20 Minuten",
+   "vo": "Im Slalom von Val d'Isère erlebten die Schweizer einen schwierigen Tag. Loïc Meillard lag auf Siegkurs und schied im zweiten Lauf aus. Nur Daniel Yule kam ins Ziel, auf Rang dreizehn."
+  },
+  {
+   "type": "number",
+   "label": "3 · Fussball",
+   "number": "42",
+   "unit": "Punkte",
+   "text": "Lugano führt neu zwei Punkte vor YB",
+   "source": "Quelle: SRF, nau.ch",
+   "vo": "Lugano hat Thun zwei zu eins geschlagen. Damit ist Lugano wieder Leader der Super League, zwei Punkte vor den Young Boys. Der FC Basel verlor in Sion zwei zu drei."
+  }
+ ],
+ "title": "Lawine in Samnaun: Polizei sucht Snowboarder, Slalom-Frust, Lugano wieder Leader",
+ "caption": "Nach der tödlichen Lawine auf einer offenen Piste in Samnaun GR sucht die Polizei zwei Snowboarder, die sie laut einem Augenzeugen ausgelöst haben sollen. Im Slalom von Val d'Isère schied Loïc Meillard auf Siegkurs aus, nur Daniel Yule holte als 13. Punkte. Und Lugano schlug Thun 2:1 und ist wieder Leader der Super League.",
+ "hashtags": ["schweiz", "news", "swissnews", "samnaun", "superleague"]
+}
