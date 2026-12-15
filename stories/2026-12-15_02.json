@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-15",
+ "edition": "abend",
+ "say": {},
+ "scenes": [
+  {
+   "type": "headline",
+   "label": "Politik",
+   "headline": "Nationalrat macht Weg für Rüstungsfonds frei",
+   "source": "Quelle: SRF, Keystone-SDA",
+   "vo": "Im Streit um mehr Geld für die Armee zeichnet sich eine Lösung ab. Der Nationalrat ist heute dem Ständerat entgegengekommen."
+  },
+  {
+   "type": "place",
+   "label": "Wintersession",
+   "place": "Bundeshaus",
+   "lat": 46.9466,
+   "lon": 7.4440,
+   "line": "Bern · Nationalrat stimmt 126 zu 62",
+   "source": "Quelle: nau.ch, zentralplus",
+   "vo": "Der Nationalrat hat mit hundertsechsundzwanzig zu zweiundsechzig Stimmen entschieden. Der geplante Rüstungsfonds soll auch dann starten können, wenn eine höhere Mehrwertsteuer scheitert. Den Ausschlag gab die SVP, die ihre Haltung geändert hat."
+  },
+  {
+   "type": "number",
+   "label": "Der Fonds",
+   "number": "24",
+   "unit": "Mrd. CHF",
+   "text": "für den Fonds für Sicherheit und Verteidigung",
+   "source": "Quelle: AWP, Keystone-SDA",
+   "vo": "Der Fonds soll insgesamt vierundzwanzig Milliarden Franken umfassen. Damit will die Armee schneller aufrüsten. Etwa gegen Angriffe aus der Distanz, gegen Cyberangriffe und gegen Drohnen. Geplant ist auch ein zweites Luftabwehrsystem neben Patriot."
+  },
+  {
+   "type": "number",
+   "label": "Die Finanzierung",
+   "number": "0,2",
+   "unit": "Punkte",
+   "text": "Prozentpunkte mehr Mehrwertsteuer verlangte der Nationalrat",
+   "source": "Quelle: AWP, zentralplus",
+   "vo": "Bezahlt werden soll der Fonds auch mit einer höheren Mehrwertsteuer. Der Nationalrat verlangte ein Plus von null Komma zwei Prozentpunkten. Darüber müssen Volk und Stände abstimmen. Sagen sie nein, hat der Bundesrat ein Jahr Zeit für eine andere Lösung."
+  },
+  {
+   "type": "statement",
+   "text": [
+    "Kleine Differenzen bleiben offen.",
+    "Nun ist die Einigungs|konferenz am Zug."
+   ],
+   "vo": "Zwischen den beiden Räten bleiben noch kleine Differenzen. Weil der Ständerat schon dreimal beraten hat, ist nun die Einigungskonferenz am Zug."
+  },
+  {
+   "type": "number",
+   "label": "Wie geht es weiter?",
+   "number": "18",
+   "unit": "Dezember",
+   "text": "Schlussabstimmung erwartet, sagt Bundesrat Pfister",
+   "source": "Quelle: SRF, nau.ch",
+   "vo": "Verteidigungsminister Martin Pfister rechnet mit der Schlussabstimmung am Freitag. Er zeigt sich erleichtert. Der Streit um die Finanzierung dauerte laut Pfister vier Jahre. Danach könnte es noch zu einer Volksabstimmung kommen."
+  }
+ ],
+ "title": "Mehr Geld für die Armee: Nationalrat macht Weg für Rüstungsfonds frei",
+ "caption": "Der Nationalrat ist beim geplanten Rüstungsfonds von 24 Milliarden Franken dem Ständerat entgegengekommen: Der Fonds soll auch starten können, wenn die Mehrwertsteuererhöhung scheitert. Über eine höhere Mehrwertsteuer müssen Volk und Stände entscheiden. Die letzten Differenzen klärt die Einigungskonferenz, die Schlussabstimmung wird am Freitag erwartet.",
+ "hashtags": ["schweiz", "news", "swissnews", "armee", "parlament"]
+}
