@@ -1,0 +1,60 @@
+{
+ "date": "2026-12-15",
+ "edition": "morgen",
+ "say": {},
+ "scenes": [
+  {
+   "type": "recap",
+   "title": "Das Wichtigste seit gestern",
+   "items": [
+    {
+     "label": "EU-Verträge",
+     "text": "Nationalrat gegen Zuwanderungsabgabe"
+    },
+    {
+     "label": "Cyber",
+     "text": "Schlag gegen Hackergruppe Akira"
+    },
+    {
+     "label": "Energie",
+     "text": "Ständerat für längere AKW-Laufzeit"
+    }
+   ],
+   "vo": "Das Wichtigste seit gestern. Der Nationalrat lehnt eine Abgabe auf die Zuwanderung aus der EU ab. Mit Schweizer Hilfe ist ein mutmasslicher Helfer der Hackergruppe Akira gefasst worden. Und der Ständerat will, dass Atomkraftwerke länger laufen können."
+  },
+  {
+   "type": "photo",
+   "label": "1 · Politik",
+   "image": "File:Bundeshaus in Bern 2022.jpg",
+   "text": "Nationalrat gegen Zuwanderungs|abgabe",
+   "vo": "Der Nationalrat hat in einer Nachtsitzung über die Personenfreizügigkeit mit der EU beraten. Er lehnt die Zuwanderungsabgabe ab, die der Ständerat beschlossen hatte. Die Schutzklausel soll der Bundesrat nur in der Regel anrufen müssen. Die Differenzen gehen zurück an den Ständerat."
+  },
+  {
+   "type": "number",
+   "label": "2 · Cyber",
+   "number": "300+",
+   "unit": "",
+   "text": "Server und Domains von Akira beschlagnahmt oder abgeschaltet",
+   "source": "Quelle: Keystone-SDA, inside-it.ch",
+   "vo": "Auf einen Schweizer Haftbefehl hin wurde in Rumänien ein mutmasslicher Helfer der Hackergruppe Akira festgenommen. Bei der internationalen Aktion wurden über dreihundert Server und Domains lahmgelegt. Akira hat laut den Behörden über zweihundert Firmen in der Schweiz erpresst."
+  },
+  {
+   "type": "number",
+   "label": "3 · Energie",
+   "number": "80",
+   "unit": "Jahre",
+   "text": "könnten Gösgen und Leibstadt laut Bundesrat laufen",
+   "source": "Quelle: Keystone-SDA, cash.ch",
+   "vo": "Der Ständerat will bessere Bedingungen für den Langzeitbetrieb der Atomkraftwerke. Er hat eine Motion mit neunundzwanzig zu zwölf Stimmen angenommen. Laut einem Bericht des Bundesrats könnten Gösgen und Leibstadt bis zu achtzig Jahre laufen. Der Bundesrat lehnt die Motion ab. Nun entscheidet der Nationalrat."
+  }
+ ],
+ "title": "Nationalrat gegen Zuwanderungsabgabe, Schlag gegen Akira-Hacker, Ständerat für längere AKW-Laufzeit",
+ "caption": "Der Nationalrat hat in einer Nachtsitzung zu den EU-Verträgen die Zuwanderungsabgabe des Ständerats abgelehnt und die Schutzklausel gelockert, die Differenzen gehen zurück an den Ständerat. Auf einen Schweizer Haftbefehl hin wurde in Rumänien ein mutmasslicher Server-Betreiber der Hackergruppe Akira festgenommen, die über 200 Schweizer Firmen erpresst haben soll. Und der Ständerat will bessere Bedingungen für einen längeren Betrieb der Atomkraftwerke, nun ist der Nationalrat am Zug.",
+ "hashtags": [
+  "schweiz",
+  "news",
+  "swissnews",
+  "euvertraege",
+  "akw"
+ ]
+}
