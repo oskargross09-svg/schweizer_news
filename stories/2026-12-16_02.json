@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-16",
+ "edition": "abend",
+ "say": {},
+ "scenes": [
+  {
+   "type": "headline",
+   "label": "Politik",
+   "headline": "Ständerat lehnt Grenzschutz|initiative ab",
+   "source": "Quelle: SRF, Keystone-SDA",
+   "vo": "Die Grenzschutzinitiative der SVP ist im Ständerat klar gescheitert. Die kleine Kammer empfiehlt sie zur Ablehnung."
+  },
+  {
+   "type": "place",
+   "label": "Wintersession",
+   "place": "Bundeshaus",
+   "lat": 46.9466,
+   "lon": 7.444,
+   "line": "Bern · Ständerat stimmt 38 zu 5",
+   "source": "Quelle: SRF, cash.ch",
+   "vo": "Mit achtunddreissig zu fünf Stimmen sagte der Ständerat heute nein. Einen Gegenvorschlag will er auch nicht. Er folgt damit dem Bundesrat. Ein Antrag, Teile der Initiative für ungültig zu erklären, scheiterte."
+  },
+  {
+   "type": "number",
+   "label": "Die Forderungen",
+   "number": "5 000",
+   "unit": "",
+   "text": "Asyl|gewährungen pro Jahr höchstens, verlangt die Initiative",
+   "source": "Quelle: SRF, cash.ch",
+   "vo": "Die Initiative heisst Asylmissbrauch stoppen. Sie verlangt systematische Kontrollen an der Grenze. Wer über einen sicheren Drittstaat einreist, soll kein Asyl mehr erhalten. Und die Schweiz soll pro Jahr höchstens fünftausend Mal Asyl gewähren."
+  },
+  {
+   "type": "statement",
+   "text": [
+    "Widersprechende Verträge müssten neu verhandelt werden.",
+    "Sonst müsste die Schweiz sie kündigen."
+   ],
+   "vo": "Widersprechen internationale Verträge diesen Regeln, müsste der Bund sie neu verhandeln. Gelingt das nicht, müsste die Schweiz sie kündigen."
+  },
+  {
+   "type": "number",
+   "label": "Die Kritik",
+   "number": "16,1",
+   "unit": "Mrd. CHF",
+   "text": "pro Jahr könnte ein Schengen-Aus höchstens kosten, schätzt der Bund",
+   "source": "Quelle: Bundesrat, cash.ch",
+   "vo": "Die Mehrheit befürchtet, dass die Schweiz aus Schengen fallen würde. Das würde laut Bund jedes Jahr bis zu sechzehn Milliarden Franken kosten. Justizminister Beat Jans warnt vor Stau an der Grenze und mehr Asylgesuchen."
+  },
+  {
+   "type": "headline",
+   "label": "Wie geht es weiter?",
+   "headline": "Nun entscheidet der Nationalrat",
+   "source": "Quelle: SRF, Keystone-SDA",
+   "vo": "Die SVP hält dagegen: Es brauche grundlegende Lösungen im Asylwesen. Als Nächstes berät der Nationalrat über die Initiative. Das letzte Wort haben dann Volk und Stände."
+  }
+ ],
+ "title": "Ständerat sagt klar Nein zur Grenzschutzinitiative der SVP",
+ "caption": "Der Ständerat hat die Grenzschutzinitiative der SVP mit 38 zu 5 Stimmen zur Ablehnung empfohlen, ohne Gegenvorschlag. Die Initiative verlangt systematische Grenzkontrollen und höchstens 5000 Asylgewährungen pro Jahr. Kritiker befürchten das Aus für Schengen und Milliardenkosten. Als Nächstes entscheidet der Nationalrat, danach stimmen Volk und Stände ab.",
+ "hashtags": [
+  "schweiz",
+  "news",
+  "swissnews",
+  "asyl",
+  "parlament"
+ ]
+}
