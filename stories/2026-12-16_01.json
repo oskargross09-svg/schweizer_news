@@ -1,0 +1,65 @@
+{
+ "date": "2026-12-16",
+ "edition": "morgen",
+ "say": {
+  "Homeoffice": "Hohm-Offis"
+ },
+ "scenes": [
+  {
+   "type": "recap",
+   "title": "Das Wichtigste seit gestern",
+   "items": [
+    {
+     "label": "Arbeit",
+     "text": "Lockerere Regeln fürs Homeoffice"
+    },
+    {
+     "label": "Detailhandel",
+     "text": "Keine zusätzlichen Sonntagsverkäufe"
+    },
+    {
+     "label": "Umwelt",
+     "text": "Wind verteilt viel Reifenabrieb"
+    }
+   ],
+   "vo": "Das Wichtigste seit gestern. Der Ständerat will die Regeln fürs Homeoffice lockern. Mehr Sonntagsverkäufe sind dagegen definitiv vom Tisch. Und eine Studie zeigt, dass der Wind viel Reifenabrieb durch die Schweiz trägt."
+  },
+  {
+   "type": "number",
+   "label": "1 · Arbeit",
+   "number": "17",
+   "unit": "Stunden",
+   "text": "maximale Arbeits|spanne pro Tag im Homeoffice",
+   "source": "Quelle: Keystone-SDA, nau.ch",
+   "vo": "Wer im Homeoffice arbeitet, soll seinen Tag über bis zu siebzehn Stunden verteilen dürfen, statt wie heute über vierzehn. Die Ruhezeit sinkt von elf auf neun Stunden. Arbeit an Sonntagen ohne Bewilligung hat der Ständerat aber gestrichen. Nun ist wieder der Nationalrat am Zug."
+  },
+  {
+   "type": "place",
+   "label": "2 · Detailhandel",
+   "place": "Bundeshaus",
+   "lat": 46.9466,
+   "lon": 7.444,
+   "line": "Bern · Ständerat stimmt 25 zu 19",
+   "source": "Quelle: Keystone-SDA, work",
+   "vo": "Läden dürfen weiterhin nur an vier Sonntagen pro Jahr ohne Bewilligung öffnen. Eine Vorlage wollte bis zu zwölf erlauben. Der Ständerat ist zum zweiten Mal nicht darauf eingetreten. Damit ist sie definitiv vom Tisch."
+  },
+  {
+   "type": "number",
+   "label": "3 · Umwelt",
+   "number": "2 410",
+   "unit": "",
+   "text": "Tonnen Reifenabrieb trägt der Wind pro Jahr weiträumig in die Umwelt",
+   "source": "Quelle: Empa, SRF",
+   "vo": "Auf Schweizer Strassen entstehen pro Jahr bis zu zehntausend Tonnen Reifenabrieb. Rund ein Viertel davon verteilt der Wind weiträumig, zeigt eine Studie der Empa. Frühere Schätzungen gingen von höchstens fünf Prozent aus. Ein Empa-Forscher plädiert für Vorgaben zu den Inhaltsstoffen von Reifen."
+  }
+ ],
+ "title": "Lockerere Homeoffice-Regeln, keine Sonntagsverkäufe mehr, Wind verteilt Reifenabrieb",
+ "caption": "Der Ständerat will die Arbeitsspanne im Homeoffice auf 17 Stunden ausdehnen, hat bewilligungsfreie Sonntagsarbeit aber gestrichen – nun entscheidet der Nationalrat. Mehr verkaufsoffene Sonntage sind definitiv vom Tisch, es bleibt bei vier pro Jahr. Und laut einer Empa-Studie verteilt der Wind rund ein Viertel des Reifenabriebs weiträumig in der Schweiz.",
+ "hashtags": [
+  "schweiz",
+  "news",
+  "swissnews",
+  "homeoffice",
+  "ständerat"
+ ]
+}
