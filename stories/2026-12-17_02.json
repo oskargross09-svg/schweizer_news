@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-17",
+ "edition": "abend",
+ "say": {},
+ "scenes": [
+  {
+   "type": "headline",
+   "label": "Wirtschaft",
+   "headline": "Cyberangriffe in der Schweiz nehmen zu",
+   "source": "Quelle: BACS, Axpo",
+   "vo": "Hackerangriffe auf Schweizer Firmen und Behörden nehmen stark zu. Jetzt hat es auch den grössten Stromproduzenten des Landes getroffen."
+  },
+  {
+   "type": "place",
+   "label": "Stromkonzern getroffen",
+   "place": "Baden",
+   "lat": 47.4733,
+   "lon": 8.3078,
+   "line": "Kanton Aargau · Cyberangriff auf Axpo",
+   "source": "Quelle: SRF, Keystone-SDA",
+   "vo": "Axpo mit Sitz in Baden ist Opfer eines Cyberangriffs geworden. Das hat der Konzern gestern mitgeteilt. Der Strom fliesst normal, Netze und Kraftwerke sind nicht betroffen, sagt Axpo. Welche Systeme getroffen wurden und ob Daten abflossen, ist offen."
+  },
+  {
+   "type": "number",
+   "label": "Neuer Höchstwert",
+   "number": "101",
+   "unit": "Vorfälle",
+   "text": "in zwei Wochen gemeldet, sonst rund 40 pro Monat",
+   "source": "Quelle: BACS, Keystone-SDA",
+   "vo": "Axpo ist kein Einzelfall. Betreiber kritischer Infrastruktur meldeten bisher rund vierzig Vorfälle pro Monat. Im November waren es zweiundachtzig. In den ersten zwei Dezemberwochen schon hunderteins, sagt das Bundesamt für Cybersicherheit."
+  },
+  {
+   "type": "number",
+   "label": "Angriffe mit KI",
+   "number": "1 000",
+   "unit": "",
+   "text": "und mehr Vorfälle mit KI-Agenten vermutet das Bundesamt",
+   "source": "Quelle: BACS, Axpo",
+   "vo": "Ein Grund sind KI-Agenten. Das sind Programme, die Angriffe weitgehend selbständig und sehr schnell ausführen. Das Bundesamt hat Hinweise auf über tausend solche Vorfälle. Siebzehn betroffene Firmen in der Schweiz hat es selbst informiert. Teilweise wurden Daten gestohlen."
+  },
+  {
+   "type": "statement",
+   "text": [
+    "Kritische Lücken innert 24 Stunden schliessen.",
+    "Zugänge mit mehreren Faktoren schützen."
+   ],
+   "vo": "Das Bundesamt rät Firmen, kritische Sicherheitslücken sofort, spätestens innert vierundzwanzig Stunden, zu schliessen. Und Zugänge aus dem Internet sollen mit mehreren Faktoren geschützt sein."
+  },
+  {
+   "type": "headline",
+   "label": "Wie geht es weiter?",
+   "headline": "Axpo will später informieren",
+   "source": "Quelle: BACS, Keystone-SDA",
+   "vo": "Zu Ausfällen kam es durch die bekannten Angriffe bisher nicht, sagt das Bundesamt. Es rechnet aber mit vielen unentdeckten Fällen. Axpo will später mehr über den Angriff sagen."
+  }
+ ],
+ "title": "Cyberangriff auf Axpo: Hackerangriffe in der Schweiz erreichen Rekordwert",
+ "caption": "Der Stromkonzern Axpo ist Opfer eines Cyberangriffs geworden, die Stromversorgung läuft laut Axpo normal. Das Bundesamt für Cybersicherheit meldet 101 Vorfälle bei kritischer Infrastruktur in nur zwei Wochen und warnt vor Angriffen mit KI-Agenten. Firmen sollen Sicherheitslücken innert 24 Stunden schliessen.",
+ "hashtags": [
+  "schweiz",
+  "news",
+  "swissnews",
+  "cybersecurity",
+  "axpo"
+ ]
+}
