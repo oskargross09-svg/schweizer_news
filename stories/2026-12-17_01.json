@@ -1,0 +1,50 @@
+{
+ "date": "2026-12-17",
+ "edition": "morgen",
+ "say": {},
+ "scenes": [
+  {
+   "type": "headline",
+   "label": "Politik",
+   "headline": "Nationalrat will kein Ständemehr",
+   "source": "Quelle: SRF, Keystone-SDA",
+   "vo": "Der Nationalrat will beim neuen Vertragspaket mit der EU kein Ständemehr. Bei einer Abstimmung soll allein die Mehrheit des Volkes entscheiden."
+  },
+  {
+   "type": "place",
+   "label": "Wintersession",
+   "place": "Bundeshaus",
+   "lat": 46.9466,
+   "lon": 7.444,
+   "line": "Bern · Bilaterale III",
+   "source": "Quelle: SRF, Keystone-SDA",
+   "vo": "Der Entscheid fiel gestern Abend im Bundeshaus in Bern. Es geht um die Bilateralen drei. Der Nationalrat will ein fakultatives Referendum. Dafür reicht das Volksmehr. Die Mehrheit der Kantone braucht es nicht."
+  },
+  {
+   "type": "number",
+   "label": "Knapper Entscheid",
+   "number": "104",
+   "unit": "",
+   "text": "Stimmen gegen das Ständemehr, 93 dafür, eine Enthaltung",
+   "source": "Quelle: Keystone-SDA, nau.ch",
+   "vo": "Das Resultat war knapp: hundertvier zu dreiundneunzig Stimmen, bei einer Enthaltung. Der Nationalrat folgt damit dem Bundesrat. Die SVP wollte ein obligatorisches Referendum mit Volks- und Ständemehr. Sie unterlag."
+  },
+  {
+   "type": "statement",
+   "text": [
+    "Der Ständerat will ein Ständemehr.",
+    "Im Frühling beraten die Räte weiter."
+   ],
+   "vo": "Der Ständerat hatte im Herbst anders entschieden und will Volk und Kantone abstimmen lassen. In der Frühjahrssession 2027 geht die Frage deshalb zurück an den Ständerat."
+  }
+ ],
+ "title": "Nationalrat will für das EU-Vertragspaket kein Ständemehr",
+ "caption": "Der Nationalrat hat mit 104 zu 93 Stimmen entschieden: Beim EU-Vertragspaket soll allein das Volksmehr zählen, nicht auch das Ständemehr. Der Ständerat sieht das anders. Im Frühling 2027 geht die Frage zurück an die kleine Kammer.",
+ "hashtags": [
+  "schweiz",
+  "news",
+  "swissnews",
+  "eu",
+  "nationalrat"
+ ]
+}
