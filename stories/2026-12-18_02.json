@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-18",
+ "edition": "abend",
+ "say": {},
+ "scenes": [
+  {
+   "type": "headline",
+   "label": "Politik",
+   "headline": "Nationalrat versenkt Steuer für Armee",
+   "source": "Quelle: Keystone-SDA, CH Media",
+   "vo": "Keine höhere Mehrwertsteuer für die Armee. Das hat der Nationalrat heute in den Schlussabstimmungen entschieden. Den neuen Rüstungsfonds gibt es trotzdem."
+  },
+  {
+   "type": "number",
+   "label": "Klares Nein",
+   "number": "151",
+   "unit": "",
+   "text": "Nein-Stimmen gegen die Steuer|erhöhung, nur 44 Ja-Stimmen",
+   "source": "Quelle: Keystone-SDA, CH Media",
+   "vo": "Geplant war eine Erhöhung um null Komma zwei Prozentpunkte. Sie scheitert im Nationalrat deutlich, mit hunderteinundfünfzig zu vierundvierzig Stimmen. Der Ständerat hatte noch Ja gesagt."
+  },
+  {
+   "type": "statement",
+   "text": [
+    "Mitte und GLP waren für die Steuer.",
+    "SVP, FDP, SP und Grüne stimmten dagegen."
+   ],
+   "vo": "Dafür waren nur Mitte und GLP. Die übrigen Parteien sagten Nein, auch SP und Grüne, die die Steuer zuerst unterstützt hatten."
+  },
+  {
+   "type": "place",
+   "label": "Fonds angenommen",
+   "place": "Bern",
+   "lat": 46.9466,
+   "lon": 7.444,
+   "line": "Bundeshaus · Ja zum Rüstungsfonds",
+   "source": "Quelle: Keystone-SDA, CH Media",
+   "vo": "Den Rüstungsfonds hat das Parlament angenommen. Er soll der Armee über achtzehn Jahre zusätzliches Geld bringen, etwa für den Schutz vor Luftangriffen und Drohnen. Vorerst fliesst die Hälfte der Überschüsse im Bundeshaushalt hinein."
+  },
+  {
+   "type": "number",
+   "label": "Weniger Geld",
+   "number": "9",
+   "unit": "Mrd. CHF",
+   "text": "Schulden darf der Fonds höchstens machen",
+   "source": "Quelle: Keystone-SDA, CH Media",
+   "vo": "Der Fonds darf sich mit höchstens neun Milliarden Franken verschulden. Ab 2029 sinkt diese Grenze jedes Jahr. Der Bundesrat wollte vierundzwanzig Milliarden. Das reiche nicht, sagt das Verteidigungsdepartement."
+  },
+  {
+   "type": "headline",
+   "label": "Wie geht es weiter?",
+   "headline": "Bundesrat muss Finanzierung neu planen",
+   "source": "Quelle: Keystone-SDA, CH Media",
+   "vo": "Jetzt muss der Bundesrat innert eines Jahres einen neuen Finanzierungsplan vorlegen. Gegen den Fonds ist zudem ein Referendum möglich. Rot-grüne Kreise prüfen das. Kommt es dazu, hat das Volk das letzte Wort."
+  }
+ ],
+ "title": "Nationalrat lehnt höhere Mehrwertsteuer für die Armee ab, Rüstungsfonds kommt trotzdem",
+ "caption": "Der Nationalrat hat in den Schlussabstimmungen die Erhöhung der Mehrwertsteuer um 0,2 Prozentpunkte für die Armee mit 151 zu 44 Stimmen abgelehnt. Der Rüstungsfonds wurde trotzdem angenommen, darf sich aber vorerst nur mit höchstens 9 Milliarden Franken verschulden. Der Bundesrat muss innert eines Jahres eine neue Finanzierung vorlegen, ein Referendum ist möglich.",
+ "hashtags": [
+  "schweiz",
+  "news",
+  "swissnews",
+  "armee",
+  "parlament"
+ ]
+}
