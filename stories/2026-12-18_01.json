@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-18",
+ "edition": "morgen",
+ "say": {},
+ "scenes": [
+  {
+   "type": "recap",
+   "title": "Das Wichtigste seit gestern",
+   "items": [
+    {
+     "label": "Armee",
+     "text": "Einigung beim Rüstungsfonds"
+    },
+    {
+     "label": "Ski",
+     "text": "Odermatt Zweiter in Gröden"
+    },
+    {
+     "label": "Preise",
+     "text": "Island teurer als die Schweiz"
+    }
+   ],
+   "vo": "Das Wichtigste seit gestern. Das Parlament einigt sich beim Rüstungsfonds für die Armee. Marco Odermatt fährt in Gröden auf Platz zwei. Und Island ist neu teurer als die Schweiz."
+  },
+  {
+   "type": "number",
+   "label": "1 · Armee",
+   "number": "9",
+   "unit": "Mrd. CHF",
+   "text": "darf der Rüstungs|fonds höchstens leihen, statt 12 Milliarden",
+   "source": "Quelle: Keystone-SDA, nau.ch",
+   "vo": "Der Rüstungsfonds soll starten, bevor über eine höhere Mehrwertsteuer für die Armee entschieden ist. Bis die Finanzierung steht, darf er höchstens neun Milliarden Franken leihen. Ab 2029 sinkt diese Grenze jedes Jahr. SP und Grüne stimmten dagegen. Heute folgen die Schlussabstimmungen."
+  },
+  {
+   "type": "number",
+   "label": "2 · Ski",
+   "number": "2",
+   "unit": "Platz",
+   "text": "für Marco Odermatt in der Abfahrt von Gröden",
+   "source": "Quelle: nau.ch, 20 Minuten",
+   "vo": "Bei der Weltcup-Abfahrt in Gröden wird Marco Odermatt knapp Zweiter. Es gewinnt der Südtiroler Dominik Paris, mit siebenunddreissig Jahren. Franjo von Allmen wird Fünfter. Heute folgt der Super-G."
+  },
+  {
+   "type": "number",
+   "label": "3 · Preise",
+   "number": "158,2",
+   "unit": "",
+   "text": "Preisniveau-Index der Schweiz, EU-Schnitt = 100. Island: 164,5",
+   "source": "Quelle: BFS, AWP",
+   "vo": "Die Schweiz ist nicht mehr das teuerste Land Europas, zeigen Zahlen des Bundesamts für Statistik für 2025. Die Preise liegen hier gut achtundfünfzig Prozent über dem EU-Schnitt. In Island sind es rund vierundsechzig Prozent. Besonders teuer sind in der Schweiz Spitalleistungen."
+  }
+ ],
+ "title": "Einigung beim Rüstungsfonds, Odermatt Zweiter in Gröden, Island teurer als die Schweiz",
+ "caption": "Das Parlament hat sich beim Rüstungsfonds geeinigt: Er darf vorerst höchstens 9 Milliarden Franken leihen, heute folgen die Schlussabstimmungen. Marco Odermatt wird in der Abfahrt von Gröden Zweiter hinter Dominik Paris. Und laut Bundesamt für Statistik ist Island neu das teuerste Land Europas, vor der Schweiz.",
+ "hashtags": [
+  "schweiz",
+  "news",
+  "swissnews",
+  "armee",
+  "odermatt"
+ ]
+}
