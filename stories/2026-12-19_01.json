@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-19",
+ "edition": "morgen",
+ "say": {},
+ "scenes": [
+  {
+   "type": "recap",
+   "title": "Das Wichtigste seit gestern",
+   "items": [
+    {"label": "Politik", "text": "Tempo 80 bei Treibstoff|mangel"},
+    {"label": "Zermatt", "text": "Kunstraub aufgeklärt"},
+    {"label": "Ski", "text": "Super-G in Gröden abgesagt"}
+   ],
+   "vo": "Das Wichtigste seit gestern. Der Bundesrat plant Tempo 80 auf Autobahnen, falls Benzin und Diesel knapp werden. Die Walliser Polizei klärt einen Kunstraub in Zermatt auf. Und im Ski-Weltcup fällt der Super-G in Gröden aus."
+  },
+  {
+   "type": "number",
+   "label": "1 · Politik",
+   "number": "80",
+   "unit": "km/h",
+   "text": "auf Autobahnen, wenn Benzin und Diesel lange knapp sind",
+   "source": "Quelle: Bundesrat, Keystone-SDA",
+   "vo": "Werden Benzin und Diesel lange knapp, soll auf Autobahnen und Autostrassen Tempo 80 gelten. Das schlägt der Bundesrat vor. Gelten würde es für alle Fahrzeuge, auch für Elektroautos. Nun läuft die Vernehmlassung."
+  },
+  {
+   "type": "place",
+   "label": "2 · Zermatt",
+   "place": "Zermatt",
+   "lat": 46.0207,
+   "lon": 7.7491,
+   "line": "Kanton Wallis · 14 Gemälde sichergestellt",
+   "source": "Quelle: Kantonspolizei Wallis, Tages-Anzeiger",
+   "vo": "Im September 2025 wurden in einem Luxus-Chalet in Zermatt vierzehn Gemälde gestohlen, Wert rund fünfzig Millionen Euro. Nun sind alle Bilder sichergestellt, die meisten in Polen. Fünf Verdächtige sind in Haft, sagt die Kantonspolizei Wallis."
+  },
+  {
+   "type": "headline",
+   "label": "3 · Ski",
+   "headline": "Wetter stoppt Super-G in Gröden",
+   "source": "Quelle: SRF, nau.ch",
+   "vo": "Im Ski-Weltcup der Männer fällt der Super-G in Gröden aus. Zu viel Neuschnee, Nebel und warme Temperaturen, die Sicherheit war nicht gewährleistet. Heute um zwölf Uhr ist auf der Saslong eine Abfahrt geplant."
+  }
+ ],
+ "title": "Tempo 80 bei Treibstoffmangel, Kunstraub in Zermatt aufgeklärt, Super-G in Gröden abgesagt",
+ "caption": "Der Bundesrat schlägt vor, bei einem schweren Mangel an Benzin und Diesel auf Autobahnen und Autostrassen Tempo 80 einzuführen. In Zermatt hat die Kantonspolizei Wallis einen Kunstraub aufgeklärt: Alle 14 gestohlenen Gemälde im Wert von rund 50 Millionen Euro sind sichergestellt. Und der Super-G der Männer in Gröden fiel wegen des Wetters aus, heute ist eine Abfahrt geplant.",
+ "hashtags": ["schweiz", "news", "swissnews", "tempo80", "zermatt"]
+}
