@@ -1,0 +1,60 @@
+{
+ "date": "2026-12-19",
+ "edition": "abend",
+ "say": {"Infracore": "Infrakor"},
+ "scenes": [
+  {
+   "type": "headline",
+   "label": "Wirtschaft",
+   "headline": "Spital Wetzikon ist Konkurs",
+   "source": "Quelle: SRF, watson",
+   "vo": "Das Spital Wetzikon im Zürcher Oberland ist Konkurs. Das hat das Bezirksgericht Hinwil am Freitag entschieden. Der Betrieb läuft vorerst weiter."
+  },
+  {
+   "type": "place",
+   "label": "Betroffen",
+   "place": "Wetzikon",
+   "lat": 47.3262,
+   "lon": 8.7978,
+   "line": "Kanton Zürich · 900 Angestellte, 150 Betten",
+   "source": "Quelle: SRF, watson",
+   "vo": "Das Spital hat rund neunhundert Angestellte und etwa hundertfünfzig Betten. Es gehört zwölf Gemeinden im Zürcher Oberland. Geplante Operationen und der Notfall laufen normal weiter, sagt das Spital."
+  },
+  {
+   "type": "number",
+   "label": "Der Grund",
+   "number": "170",
+   "unit": "Mio. CHF",
+   "text": "Anleihe konnte 2024 nicht zurückbezahlt werden",
+   "source": "Quelle: SRF, watson",
+   "vo": "Der Grund ist eine Anleihe über hundertsiebzig Millionen Franken. Damit wollte das Spital einen Ausbau finanzieren. Im Juni 2024 konnte es das Geld nicht zurückzahlen. Der Kanton Zürich lehnte eine Rettung ab."
+  },
+  {
+   "type": "statement",
+   "text": [
+    "Die meisten Gläubiger sagten Ja zur Sanierung.",
+    "Gläubiger mit 195 Mio. Franken Forderungen sagten Nein."
+   ],
+   "vo": "Die meisten Gläubiger stimmten dem Sanierungsplan zu. Doch Gläubiger mit Forderungen von hundertfünfundneunzig Millionen Franken lehnten ab, darum fehlte die nötige Mehrheit."
+  },
+  {
+   "type": "number",
+   "label": "Kaufangebot",
+   "number": "70",
+   "unit": "Mio. CHF",
+   "text": "bietet die Firma Infracore für das Spital",
+   "source": "Quelle: SRF, Infracore",
+   "vo": "Die Immobilienfirma Infracore will das Spital für siebzig Millionen Franken kaufen. Betreiben würde es Swiss Medical Network, mit allen Angestellten. Heute haben die beiden einen Vertrag unterzeichnet, damit der Betrieb ohne Unterbruch weiterläuft."
+  },
+  {
+   "type": "headline",
+   "label": "Wie geht es weiter?",
+   "headline": "Konkurs|verwaltung entscheidet über Zukunft",
+   "source": "Quelle: SRF, watson",
+   "vo": "Jetzt entscheidet die Konkursverwaltung über das Angebot. Offen ist, ob der Kanton die Leistungsaufträge an die neuen Betreiber gibt. Für den Notfall bereitet der Kanton auch eine Schliessung vor. Dann würden andere Spitäler wie Uster übernehmen."
+  }
+ ],
+ "title": "Spital Wetzikon ist Konkurs: Was das für Patienten und Angestellte bedeutet",
+ "caption": "Das Bezirksgericht Hinwil hat den Konkurs über das Spital Wetzikon eröffnet, nachdem Gläubiger den Sanierungsplan abgelehnt hatten. Der Betrieb mit rund 900 Angestellten läuft vorerst weiter. Infracore und Swiss Medical Network wollen das Spital für 70 Millionen Franken übernehmen, nun entscheidet die Konkursverwaltung.",
+ "hashtags": ["schweiz", "news", "swissnews", "wetzikon", "spital"]
+}
