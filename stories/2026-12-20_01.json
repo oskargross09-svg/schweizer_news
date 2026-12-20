@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-20",
+ "edition": "morgen",
+ "say": {"Infracore": "Infrakor", "Network": "Nettwörk"},
+ "scenes": [
+  {
+   "type": "recap",
+   "title": "Das Wichtigste seit gestern",
+   "items": [
+    {"label": "Wetzikon", "text": "Neuer Betreiber für Konkurs|spital"},
+    {"label": "Wetter", "text": "Neuschnee, rund 100 Skigebiete offen"},
+    {"label": "Ski", "text": "Auch Abfahrt in Gröden abgesagt"}
+   ],
+   "vo": "Das Wichtigste seit gestern. Das Spital Wetzikon bleibt nach dem Konkurs offen, mit einem neuen Betreiber. Neuschnee bringt den Saisonstart in vielen Skigebieten. Und in Gröden fällt nach dem Super-G auch die Abfahrt aus."
+  },
+  {
+   "type": "number",
+   "label": "1 · Wetzikon",
+   "number": "70",
+   "unit": "Mio. CHF",
+   "text": "Kaufangebot für Gebäude und Betrieb des Spitals",
+   "source": "Quelle: SRF, Keystone-SDA",
+   "vo": "Ab Montag führt Swiss Medical Network das Spital Wetzikon, im Auftrag des Konkursamts. Für Patienten und die rund neunhundert Angestellten ändert sich vorerst nichts. Mit einem Partner bietet die Gruppe siebzig Millionen Franken. Im Februar entscheiden die Gläubiger."
+  },
+  {
+   "type": "place",
+   "label": "2 · Wetter",
+   "place": "San Bernardino",
+   "lat": 46.4637,
+   "lon": 9.1849,
+   "line": "Kanton Graubünden · 45 cm Neuschnee in 48 Stunden",
+   "source": "Quelle: MeteoSchweiz, Keystone-SDA",
+   "vo": "Der Winter ist da. Am meisten Schnee fiel südlich der Alpen, in San Bernardino fünfundvierzig Zentimeter in zwei Tagen. Am Wochenende waren rund hundert von hundertdreiundachtzig Skigebieten offen. Bis Montag kommt in vielen Gebieten noch mehr Neuschnee dazu."
+  },
+  {
+   "type": "headline",
+   "label": "3 · Ski",
+   "headline": "Nebel stoppt auch Abfahrt in Gröden",
+   "source": "Quelle: SRF, Bote der Urschweiz",
+   "vo": "Im Ski-Weltcup der Männer ist auch die zweite Abfahrt in Gröden abgesagt. Neuschnee und dichter Nebel liessen kein Rennen zu. Heute steht in Alta Badia ein Riesenslalom an."
+  }
+ ],
+ "title": "Neuer Betreiber für Spital Wetzikon, Neuschnee in den Skigebieten, Gröden-Abfahrt abgesagt",
+ "caption": "Das Spital Wetzikon bleibt nach dem Konkurs offen: Ab Montag führt Swiss Medical Network den Betrieb im Auftrag des Konkursamts, über den Verkauf entscheiden die Gläubiger im Februar. Neuschnee hat am Wochenende rund 100 Skigebiete in die Saison starten lassen. Und im Ski-Weltcup fiel in Gröden nach dem Super-G auch die Abfahrt wegen Nebel und Schnee aus.",
+ "hashtags": ["schweiz", "news", "swissnews", "wetzikon", "skiweltcup"]
+}
