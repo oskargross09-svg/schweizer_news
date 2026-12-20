@@ -1,0 +1,69 @@
+{
+ "date": "2026-12-20",
+ "edition": "abend",
+ "say": {
+  "Artieda": "Artjeda",
+  "McMullen": "Mäckmallen",
+  "Parmelin": "Parmeläng",
+  "Richemont": "Rischmong"
+ },
+ "scenes": [
+  {
+   "type": "headline",
+   "label": "Politik",
+   "headline": "Zollaffäre bringt Seco-Chefin unter Druck",
+   "source": "Quelle: SRF, Blick",
+   "vo": "Im Zollstreit mit den USA gerät die Chefin des Staatssekretariats für Wirtschaft unter Druck. Helene Budliger Artieda soll vertrauliche Unterlagen an Private weitergegeben haben. Es gilt die Unschuldsvermutung."
+  },
+  {
+   "type": "number",
+   "label": "Rückblick",
+   "number": "39",
+   "unit": "% Zoll",
+   "text": "auf Schweizer Waren ab August 2025, später 15 %",
+   "source": "Quelle: SRF, ORF",
+   "vo": "Zur Erinnerung: Im August 2025 belegten die USA Schweizer Waren mit Zöllen von neununddreissig Prozent. Im November sanken sie nach einer Einigung auf fünfzehn Prozent. Wie es dazu kam, hat die Geschäftsprüfungskommission des Ständerats untersucht."
+  },
+  {
+   "type": "place",
+   "label": "Der Bericht",
+   "place": "Bern",
+   "lat": 46.9466,
+   "lon": 7.444,
+   "line": "Seco · Bericht der GPK des Ständerats",
+   "source": "Quelle: SRF, Blick",
+   "vo": "Ihr Bericht kam am Mittwoch. Er kritisiert: Ab August 2025 stützte sich das Seco fast nur auf einzelne Unternehmer. Diese bekamen Zugang zu nicht öffentlichen Informationen. Interessenkonflikte wurden nicht geprüft."
+  },
+  {
+   "type": "statement",
+   "text": [
+    "Die Bundeskanzlei hat die Bundesanwaltschaft kontaktiert.",
+    "Es geht um eine mögliche Amtsgeheimnis|verletzung."
+   ],
+   "vo": "Die Bundeskanzlei hat deshalb die Bundesanwaltschaft kontaktiert. Es geht um eine mögliche Verletzung des Amtsgeheimnisses."
+  },
+  {
+   "type": "headline",
+   "label": "Neu am Sonntag",
+   "headline": "Unterlagen gingen an Ex-US-Botschafter",
+   "source": "Quelle: NZZ am Sonntag, Keystone-SDA",
+   "vo": "Laut der NZZ am Sonntag gingen Unterlagen auch an den früheren US-Botschafter Ed McMullen und an Richemont-Präsident Johann Rupert. Ein internes Papier von 2025 sah vor, das Angebot Schlüsselpersonen um Trump bekannt zu machen. Budliger äussert sich nicht."
+  },
+  {
+   "type": "headline",
+   "label": "Wie geht es weiter?",
+   "headline": "Bundesrat antwortet bis März 2027",
+   "source": "Quelle: SRF, Blick",
+   "vo": "Die Grünen fordern, Budliger sofort freizustellen. Die SP kritisiert Wirtschaftsminister Guy Parmelin. Budliger hatte schon im September gekündigt und geht Ende März. Bis am neunzehnten März muss der Bundesrat zum Bericht Stellung nehmen."
+  }
+ ],
+ "title": "Zollaffäre: Warum Seco-Chefin Budliger Artieda unter Druck steht",
+ "caption": "Die Seco-Chefin Helene Budliger Artieda soll im Zollstreit mit den USA vertrauliche Unterlagen an Private weitergegeben haben, die Bundeskanzlei hat die Bundesanwaltschaft kontaktiert. Laut NZZ am Sonntag gingen Dokumente auch an Ex-US-Botschafter Ed McMullen und Richemont-Präsident Johann Rupert. Es gilt die Unschuldsvermutung. Der Bundesrat muss bis 19. März 2027 zum GPK-Bericht Stellung nehmen.",
+ "hashtags": [
+  "schweiz",
+  "news",
+  "swissnews",
+  "zollstreit",
+  "seco"
+ ]
+}
