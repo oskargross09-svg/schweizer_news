@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-21",
+ "edition": "morgen",
+ "say": {
+  "Meillard": "Mejar",
+  "Pinheiro": "Pinjeiro",
+  "Loïc": "Lo-ik"
+ },
+ "scenes": [
+  {
+   "type": "recap",
+   "title": "Das Wichtigste seit gestern",
+   "items": [
+    {
+     "label": "Wetter",
+     "text": "Grosse Lawinengefahr im Süden"
+    },
+    {
+     "label": "Belarus",
+     "text": "Kritik an Schweizer Botschafter"
+    },
+    {
+     "label": "Ski",
+     "text": "Meillard Zweiter in Alta Badia"
+    }
+   ],
+   "vo": "Das Wichtigste seit gestern. Im Süden der Schweiz ist die Lawinengefahr gross. Der Schweizer Botschafter in Belarus steht nach einem Empfang bei Lukaschenko in der Kritik. Und Loïc Meillard fährt in Alta Badia auf Platz zwei."
+  },
+  {
+   "type": "number",
+   "label": "1 · Wetter",
+   "number": "94",
+   "unit": "cm",
+   "text": "Neuschnee in Maloja seit Freitag, Lawinengefahr Stufe 4 im Süden",
+   "source": "Quelle: SRF Meteo, SLF",
+   "vo": "Seit Freitag gab es im Süden bis fast einen Meter Neuschnee, in Maloja vierundneunzig Zentimeter. Im Tessin und in Teilen Graubündens gilt Lawinengefahr Stufe vier, die zweithöchste. Weisse Weihnachten gibt es laut SRF Meteo wohl nur in den Bergen."
+  },
+  {
+   "type": "headline",
+   "label": "2 · Belarus",
+   "headline": "Botschafter stösst mit Lukaschenko an",
+   "source": "Quelle: SonntagsBlick, Tages-Anzeiger",
+   "vo": "Der neue Schweizer Botschafter in Belarus, Stefan Estermann, hat Machthaber Alexander Lukaschenko sein Beglaubigungsschreiben übergeben und mit ihm angestossen. Die Organisation Libereco nennt den Auftritt zynisch. Das Aussendepartement sagt, die Schweiz anerkenne Staaten, nicht Regierungen."
+  },
+  {
+   "type": "number",
+   "label": "3 · Ski",
+   "number": "0,17",
+   "unit": "Sek.",
+   "text": "Rückstand von Meillard auf Sieger Pinheiro Braathen",
+   "source": "Quelle: watson, blue Sport",
+   "vo": "Im Riesenslalom von Alta Badia wird Loïc Meillard Zweiter. Ihm fehlen nur siebzehn Hundertstel auf den Brasilianer Lucas Pinheiro Braathen. Marco Odermatt wird Achter. Heute Abend folgt in Alta Badia ein Slalom."
+  }
+ ],
+ "title": "Grosse Lawinengefahr im Süden, Kritik an Belarus-Botschafter, Meillard Zweiter in Alta Badia",
+ "caption": "Bis fast einen Meter Neuschnee seit Freitag: Im Tessin und in Teilen Graubündens gilt Lawinengefahr Stufe 4. Der Schweizer Botschafter in Belarus steht in der Kritik, weil er bei der Übergabe seines Beglaubigungsschreibens mit Alexander Lukaschenko angestossen hat. Und im Ski-Weltcup fährt Loïc Meillard im Riesenslalom von Alta Badia auf Platz zwei, heute Abend folgt der Slalom.",
+ "hashtags": [
+  "schweiz",
+  "news",
+  "swissnews",
+  "lawinengefahr",
+  "skiweltcup"
+ ]
+}
