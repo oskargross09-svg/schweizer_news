@@ -1,0 +1,70 @@
+{
+ "date": "2026-12-21",
+ "edition": "abend",
+ "say": {
+  "Medical": "Mädikel",
+  "Network": "Nettwörk",
+  "Infracore": "Infrakor",
+  "Hinwil": "Hinnwil"
+ },
+ "scenes": [
+  {
+   "type": "headline",
+   "label": "Wirtschaft",
+   "headline": "Spital Wetzikon bleibt trotz Konkurs offen",
+   "source": "Quelle: Kanton Zürich, Keystone-SDA",
+   "vo": "Das Spital Wetzikon im Zürcher Oberland ist in Konkurs. Trotzdem bleibt es offen. Seit heute führt die Privatklinikgruppe Swiss Medical Network den Betrieb."
+  },
+  {
+   "type": "place",
+   "label": "Was ist passiert?",
+   "place": "Wetzikon",
+   "lat": 47.3245,
+   "lon": 8.7955,
+   "line": "Kanton Zürich · Konkurs seit Freitag",
+   "source": "Quelle: Kanton Zürich, Keystone-SDA",
+   "vo": "Am Freitag hat das Bezirksgericht Hinwil den Konkurs eröffnet. Es genehmigte den Sanierungsplan des Spitals nicht. Viele Gläubiger hatten ihn abgelehnt."
+  },
+  {
+   "type": "number",
+   "label": "Warum?",
+   "number": "170",
+   "unit": "Mio. CHF",
+   "text": "Anleihe für den Neubau, im Juni 2024 nicht zurückbezahlt",
+   "source": "Quelle: SRF, Kanton Zürich",
+   "vo": "Der Grund liegt Jahre zurück. Für einen Neubau lieh sich das Spital hundertsiebzig Millionen Franken über eine Anleihe. Im Juni 2024 konnte es das Geld nicht zurückzahlen. Der Kanton Zürich lehnte eine Rettung ab."
+  },
+  {
+   "type": "number",
+   "label": "Wer ist betroffen?",
+   "number": "900",
+   "text": "Angestellte arbeiten unverändert weiter, der Notfall bleibt offen",
+   "source": "Quelle: Swiss Medical Network, Infracore",
+   "vo": "Betroffen sind rund neunhundert Mitarbeitende und die Patientinnen und Patienten der Region. Laut Swiss Medical Network arbeiten alle unverändert weiter. Das Spital ist rund um die Uhr offen, auch der Notfall."
+  },
+  {
+   "type": "statement",
+   "text": [
+    "Infracore finanziert den Betrieb in der Übergangszeit.",
+    "Dafür überweist die Firma 15 Millionen Franken."
+   ],
+   "vo": "Das Geld für den Betrieb kommt von der Immobilienfirma Infracore. Sie hat dafür fünfzehn Millionen Franken an die Konkursmasse überwiesen."
+  },
+  {
+   "type": "headline",
+   "label": "Wie geht es weiter?",
+   "headline": "Gläubiger entscheiden im Februar über Verkauf",
+   "source": "Quelle: Swiss Medical Network, Infracore",
+   "vo": "Anfang Februar stimmen die Gläubiger über einen Verkauf ab. Infracore will Gebäude und Betrieb kaufen. Sagen die Gläubiger ja, übernimmt Swiss Medical Network das Spital und alle Angestellten. Abgeschlossen sein soll der Verkauf Mitte 2027."
+  }
+ ],
+ "title": "Spital Wetzikon in Konkurs: Warum es trotzdem offen bleibt",
+ "caption": "Das Bezirksgericht Hinwil hat am Freitag den Konkurs über das Spital Wetzikon eröffnet. Seit heute führt Swiss Medical Network den Betrieb im Auftrag der Konkursverwaltung weiter, rund 900 Mitarbeitende arbeiten unverändert, der Notfall bleibt offen. Anfang Februar 2027 entscheiden die Gläubiger über einen Verkauf an Infracore.",
+ "hashtags": [
+  "schweiz",
+  "news",
+  "swissnews",
+  "wetzikon",
+  "spital"
+ ]
+}
