@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-22",
+ "edition": "morgen",
+ "say": {
+  "Meillard": "Mejar",
+  "Noël": "Noäll",
+  "Pinheiro": "Pinjeiro",
+  "Braathen": "Bratten",
+  "Yule": "Jul",
+  "Badia": "Badija",
+  "Loïc": "Lo-ik"
+ },
+ "scenes": [
+  {
+   "type": "recap",
+   "title": "Das Wichtigste seit gestern",
+   "items": [
+    {
+     "label": "Ski",
+     "text": "Meillard gewinnt Nachtslalom"
+    },
+    {
+     "label": "Wirtschaft",
+     "text": "Migros bekommt neuen Chef"
+    }
+   ],
+   "vo": "Das Wichtigste seit gestern. Loïc Meillard gewinnt den Nachtslalom von Alta Badia. Und die Migros hat einen neuen Chef bestimmt."
+  },
+  {
+   "type": "number",
+   "label": "1 · Ski",
+   "number": "0,48",
+   "unit": "s",
+   "text": "Vorsprung von Meillard auf Clément Noël in Alta Badia",
+   "source": "Quelle: SRF Sport, nau.ch",
+   "vo": "Loïc Meillard gewinnt gestern Abend den Slalom in Alta Badia. Er ist achtundvierzig Hundertstel schneller als der Franzose Clément Noël. Für Meillard ist es der zehnte Weltcupsieg, der erste in diesem Winter."
+  },
+  {
+   "type": "number",
+   "label": "1 · Ski",
+   "number": "4",
+   "unit": "Schweizer in den Top 12",
+   "text": "Zenhäusern Achter, Nef Zehnter, Yule Zwölfter",
+   "source": "Quelle: SRF Sport, nau.ch",
+   "vo": "Vier Schweizer fahren in die Top zwölf. Ramon Zenhäusern wird Achter, Tanguy Nef Zehnter und Daniel Yule Zwölfter. Der Gesamtführende Lucas Pinheiro Braathen patzt kurz vor dem Ziel und wird Siebter."
+  },
+  {
+   "type": "headline",
+   "label": "2 · Wirtschaft",
+   "headline": "Thomas Eisele wird neuer Migros-Chef",
+   "source": "Quelle: SRF, nau.ch",
+   "vo": "Thomas Eisele wird neuer Chef der Migros-Gruppe. Der Zweiundfünfzigjährige leitet heute den Umbau beim Migros-Genossenschafts-Bund. Er folgt am ersten Juli 2027 auf Mario Irminger. Die Supermärkte führt dann Martin Lutz."
+  },
+  {
+   "type": "number",
+   "label": "2 · Wirtschaft",
+   "number": "2,3",
+   "unit": "Mio.",
+   "text": "Mitglieder stimmen Mitte 2027 über die Gruppen|genossenschaft ab",
+   "source": "Quelle: SRF, nau.ch",
+   "vo": "Die Migros will sich als eine einzige Gruppengenossenschaft neu aufstellen. Darüber stimmen Mitte 2027 rund zwei Komma drei Millionen Mitglieder ab. Laut Migros soll das die Wege verkürzen und die Firma stärken."
+  }
+ ],
+ "title": "Meillard gewinnt Nachtslalom in Alta Badia, Thomas Eisele wird neuer Migros-Chef",
+ "caption": "Loïc Meillard gewinnt den Nachtslalom von Alta Badia mit 0,48 Sekunden Vorsprung auf Clément Noël, vier Schweizer fahren in die Top 12. Die Migros hat Thomas Eisele zum neuen Konzernchef ernannt: Er folgt am 1. Juli 2027 auf Mario Irminger. Mitte 2027 stimmen rund 2,3 Millionen Mitglieder über die neue Gruppengenossenschaft ab.",
+ "hashtags": [
+  "schweiz",
+  "news",
+  "swissnews",
+  "skiweltcup",
+  "migros"
+ ]
+}
