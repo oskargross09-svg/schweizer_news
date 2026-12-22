@@ -1,0 +1,63 @@
+{
+ "date": "2026-12-22",
+ "edition": "abend",
+ "say": {
+  "Gruyère": "Grüjär",
+  "Isler": "Isler",
+  "AOP": "A O P"
+ },
+ "scenes": [
+  {
+   "type": "headline",
+   "label": "Wirtschaft",
+   "headline": "Gruyère-Branche drosselt die Käse|produktion",
+   "source": "Quelle: SRF, Keystone-SDA",
+   "vo": "Auf dem Markt gibt es zu viel Gruyère. Darum stellt die Branche nächstes Jahr deutlich weniger von dem bekannten Käse her. Das hat die Sortenorganisation Gruyère entschieden."
+  },
+  {
+   "type": "number",
+   "label": "Was ist passiert?",
+   "number": "10",
+   "unit": "%",
+   "text": "weniger Gruyère AOP dürfen die Käsereien 2027 herstellen",
+   "source": "Quelle: SRF, Keystone-SDA",
+   "vo": "Die Käsereien dürfen 2027 zehn Prozent weniger Gruyère herstellen. Schon dieses Jahr gilt eine Kürzung von fünf Prozent. Nun wird sie verdoppelt."
+  },
+  {
+   "type": "statement",
+   "source": "Quelle: SRF, Keystone-SDA",
+   "text": [
+    "Der Export in die USA läuft schlechter.",
+    "Auch in der Schweiz verkauft sich weniger Gruyère.",
+    "Es gibt sehr viel Käse auf dem Markt."
+   ],
+   "vo": "Warum? Der Export in die USA läuft schlechter, vor allem wegen der Zölle. Auch in der Schweiz verkauft sich weniger Gruyère. Und es gibt sehr viel Käse auf dem Markt, sagt Olivier Isler von der Sortenorganisation."
+  },
+  {
+   "type": "place",
+   "label": "Wer ist betroffen?",
+   "place": "Gruyères",
+   "lat": 46.5836,
+   "lon": 7.0822,
+   "line": "Kanton Freiburg · Käsereien und Milchbauern",
+   "source": "Quelle: SRF, Keystone-SDA",
+   "vo": "Betroffen sind die Käsereien und die Milchbauern. Gruyère wird in den Kantonen Freiburg, Waadt, Neuenburg und Jura hergestellt, dazu in Teilen von Bern. Weniger Käse heisst für die Käser weniger Einnahmen. Die Kürzung soll aber die Preise stabil halten, sagt die Branche."
+  },
+  {
+   "type": "headline",
+   "label": "Wie geht es weiter?",
+   "headline": "Gruyère sucht neue Märkte im Ausland",
+   "source": "Quelle: SRF, RTS",
+   "vo": "Wie geht es weiter? Die Branche will neue Märkte im Ausland erschliessen, zum Beispiel in Südkorea. Ob die Kürzung reicht, zeigt sich erst später. Denn der Käse reift viele Monate, bevor er in den Laden kommt."
+  }
+ ],
+ "title": "Zu viel Käse: Gruyère-Branche stellt 2027 zehn Prozent weniger Gruyère her",
+ "caption": "Die Sortenorganisation Gruyère kürzt die Produktion von Gruyère AOP 2027 um 10 Prozent, nach 5 Prozent in diesem Jahr. Grund sind der schwächere Export in die USA, sinkende Verkäufe und zu viel Käse auf dem Markt. Die Branche will so die Preise stabil halten und sucht neue Märkte, etwa in Südkorea.",
+ "hashtags": [
+  "schweiz",
+  "news",
+  "swissnews",
+  "gruyere",
+  "landwirtschaft"
+ ]
+}
