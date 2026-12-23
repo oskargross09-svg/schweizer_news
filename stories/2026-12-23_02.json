@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-23",
+ "edition": "abend",
+ "say": {
+  "BAG": "B A G",
+  "PJ.2.1": "P J zwei eins"
+ },
+ "scenes": [
+  {
+   "type": "headline",
+   "label": "Gesellschaft",
+   "headline": "Corona-Welle erreicht Höchststand seit 2023",
+   "source": "Quelle: SRF, Keystone-SDA",
+   "vo": "Kurz vor Weihnachten werden in der Schweiz so viele Corona-Fälle gemeldet wie seit drei Jahren nicht mehr. Und auch die Grippe breitet sich schnell aus. Das zeigen neue Zahlen des Bundesamts für Gesundheit."
+  },
+  {
+   "type": "number",
+   "label": "Was ist passiert?",
+   "number": "1 517",
+   "unit": "",
+   "text": "Covid-Fälle in der Woche vor Weihnachten, rund 4 % mehr",
+   "source": "Quelle: BAG, SRF, Keystone-SDA",
+   "vo": "In der Woche vor Weihnachten wurden tausendfünfhundertsiebzehn Covid-Fälle gemeldet. Das sind rund vier Prozent mehr als in der Woche davor. Mehr Fälle gab es zuletzt in der Neujahrswoche 2023."
+  },
+  {
+   "type": "number",
+   "label": "Und die Grippe?",
+   "number": "69",
+   "unit": "%",
+   "text": "mehr Grippefälle als in der Vorwoche, total 1 226",
+   "source": "Quelle: BAG, SRF, Keystone-SDA",
+   "vo": "Bei der Grippe steigen die Zahlen noch stärker. Es gab tausendzweihundertsechsundzwanzig Fälle, rund neunundsechzig Prozent mehr als in der Vorwoche. Letztes Jahr waren es um diese Zeit aber fast doppelt so viele."
+  },
+  {
+   "type": "statement",
+   "source": "Quelle: BAG, SRF, Keystone-SDA",
+   "text": [
+    "Im Abwasser ist mehr Virus als in den Vorjahren.",
+    "Die Variante PJ.2.1 hat sich durchgesetzt.",
+    "Die WHO stuft das Zusatz|risiko als gering ein."
+   ],
+   "vo": "Auch im Abwasser messen die Kantone deutlich mehr Virus als in den zwei Vorjahren. Die Variante PJ.2.1 hat sich seit dem Herbst durchgesetzt. Die WHO stuft das zusätzliche Risiko als gering ein."
+  },
+  {
+   "type": "place",
+   "label": "Wer ist betroffen?",
+   "place": "Genf",
+   "lat": 46.1934,
+   "lon": 6.149,
+   "line": "Universitätsspital HUG · Intensivstationen fast voll",
+   "source": "Quelle: SRF, Keystone-SDA",
+   "vo": "Am stärksten belastet ist das Universitätsspital Genf. Dort sind die Intensivstationen fast voll, die Notfälle überlastet. Es gilt eine Maskenpflicht. Die Spitäler in Zürich und Bern sagen, sie hätten genug Kapazität."
+  },
+  {
+   "type": "headline",
+   "label": "Wie geht es weiter?",
+   "headline": "Kein Höhepunkt der Welle in Sicht",
+   "source": "Quelle: BAG, Keystone-SDA",
+   "vo": "Wie geht es weiter? Laut BAG gibt es noch keine Hinweise, dass die Welle ihren Höhepunkt erreicht hat. Zudem beginnt sich das RS-Virus auszubreiten. Mehr als zweitausendsiebenhundert Menschen dürften die Festtage krank verbringen."
+  }
+ ],
+ "title": "Corona vor Weihnachten auf Höchststand seit 2023, Grippefälle steigen stark",
+ "caption": "In der Woche vor Weihnachten meldete das BAG 1 517 Covid-Fälle, so viele wie seit Anfang 2023 nicht mehr. Die Grippefälle stiegen um rund 69 Prozent auf 1 226. In Genf sind die Intensivstationen des Universitätsspitals fast voll. Laut BAG ist noch kein Höhepunkt der Welle in Sicht.",
+ "hashtags": [
+  "schweiz",
+  "news",
+  "swissnews",
+  "corona",
+  "grippe"
+ ]
+}
