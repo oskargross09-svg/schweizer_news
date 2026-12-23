@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-23",
+ "edition": "morgen",
+ "say": {
+  "Constellation": "Konstelasjong",
+  "Oberhünigen": "Oberhünigen"
+ },
+ "scenes": [
+  {
+   "type": "recap",
+   "title": "Das Wichtigste seit gestern",
+   "items": [
+    {
+     "label": "Crans-Montana",
+     "text": "Staatsanwaltschaft zieht Zwischenbilanz"
+    },
+    {
+     "label": "Bern",
+     "text": "Zwei Schwerverletzte nach Explosion"
+    }
+   ],
+   "vo": "Das Wichtigste seit gestern. Fast ein Jahr nach dem Brand von Crans-Montana zieht die Walliser Staatsanwaltschaft Bilanz. Und im Kanton Bern werden bei einer Explosion zwei Menschen schwer verletzt."
+  },
+  {
+   "type": "number",
+   "label": "1 · Crans-Montana",
+   "number": "17",
+   "unit": "Personen",
+   "text": "sind im Verfahren zum Brand in der Bar «Le Constellation» beschuldigt",
+   "source": "Quelle: SRF, Keystone-SDA",
+   "vo": "Im Verfahren zum Brand gibt es siebzehn Beschuldigte. Darunter sind das Betreiberpaar der Bar, acht Politiker und sieben Angestellte der Gemeinde. Ihnen wird unter anderem fahrlässige Tötung vorgeworfen."
+  },
+  {
+   "type": "number",
+   "label": "1 · Crans-Montana",
+   "number": "40",
+   "unit": "Terabyte",
+   "text": "digitale Daten haben die Ermittler ausgewertet",
+   "source": "Quelle: SRF, Keystone-SDA",
+   "vo": "Die Ermittler haben vierzig Terabyte Daten ausgewertet und siebenundsiebzig Befragungen geführt. Die Akten umfassen über zehntausend Seiten. Ein Gutachten zur Brandursache soll bis Mitte 2027 vorliegen. Beim Brand starben einundvierzig Menschen."
+  },
+  {
+   "type": "place",
+   "label": "2 · Bern",
+   "place": "Oberhünigen",
+   "lat": 46.883,
+   "lon": 7.667,
+   "line": "Kanton Bern · Explosion in Bauernhaus",
+   "source": "Quelle: Kantonspolizei Bern, Keystone-SDA",
+   "vo": "In Oberhünigen gab es gestern Abend eine Explosion in einem Bauernhaus. Zwei Personen wurden schwer verletzt. Die Rega flog sie ins Universitätsspital Zürich. Die Ursache ist noch unklar, sagt die Polizei."
+  }
+ ],
+ "title": "Crans-Montana: 17 Beschuldigte im Brandverfahren, Explosion in Oberhünigen BE",
+ "caption": "Fast ein Jahr nach dem Brand in der Bar «Le Constellation» in Crans-Montana hat die Walliser Staatsanwaltschaft Bilanz gezogen: 17 Beschuldigte, 77 Befragungen, 40 Terabyte Daten und über 10 000 Seiten Akten. Ein Gutachten zur Brandursache wird im ersten Halbjahr 2027 erwartet. In Oberhünigen BE wurden bei einer Explosion in einem Bauernhaus zwei Personen schwer verletzt, die Ursache ist noch unklar.",
+ "hashtags": [
+  "schweiz",
+  "news",
+  "swissnews",
+  "cransmontana",
+  "bern"
+ ]
+}
