@@ -1,0 +1,68 @@
+{
+ "date": "2026-12-24",
+ "edition": "morgen",
+ "say": {
+  "Maurice Lacroix": "Moriss Lakroa",
+  "Saignelégier": "Sänjeleschee",
+  "Saat&Saat": "Saat änd Saat",
+  "Mauritius": "Mauritzius"
+ },
+ "scenes": [
+  {
+   "type": "recap",
+   "title": "Das Wichtigste seit gestern",
+   "items": [
+    {
+     "label": "Jura",
+     "text": "Maurice Lacroix geht in die Türkei"
+    },
+    {
+     "label": "Bern",
+     "text": "Luftlagedaten-Austausch mit der Nato"
+    },
+    {
+     "label": "Wallis",
+     "text": "Heiligenfiguren in Blatten gefunden"
+    }
+   ],
+   "vo": "Das Wichtigste seit gestern. Die Uhrenmarke Maurice Lacroix wird an eine türkische Firma verkauft. Der Bundesrat will Luftlagedaten mit der Nato austauschen. Und in Blatten tauchen unter dem Schutt alte Heiligenfiguren auf."
+  },
+  {
+   "type": "number",
+   "label": "1 · Jura",
+   "number": "17",
+   "unit": "Mio. CHF",
+   "text": "zahlt Saat&Saat aus Istanbul für Maurice Lacroix",
+   "source": "Quelle: Keystone-SDA, AWP",
+   "vo": "Der Konzern DKSH verkauft Maurice Lacroix für siebzehn Millionen Franken an Saat&Saat aus Istanbul. Die Marke hat ihren Sitz in Saignelégier im Jura und rund hundertfünfzig Angestellte. Der Verkauf soll Ende März 2027 abgeschlossen sein."
+  },
+  {
+   "type": "number",
+   "label": "2 · Bern",
+   "number": "200",
+   "unit": "km",
+   "text": "Luftdistanz zum Mittelmeerraum – kaum Zeit für eine Warnung",
+   "source": "Quelle: SRF, VBS",
+   "vo": "Der Bundesrat will 2027 Abkommen mit der Nato, den USA und den Nachbarländern abschliessen. So soll die Schweiz früher vor Raketen gewarnt werden. Vom Mittelmeer sind es teils nur zweihundert Kilometer. Wegen der Neutralität soll der Austausch im Kriegsfall stoppbar sein."
+  },
+  {
+   "type": "place",
+   "label": "3 · Wallis",
+   "place": "Blatten",
+   "lat": 46.4203,
+   "lon": 7.8211,
+   "line": "Lötschental · drei Holzfiguren unter Kirchentrümmern",
+   "source": "Quelle: SRF, Keystone-SDA",
+   "vo": "In Blatten sind unter rund zehn Metern Schutt der zerstörten Kirche drei Holzfiguren gefunden worden. Sie zeigen die Heiligen Antonius, Mauritius und Josef. Die Figuren stammen vermutlich aus dem frühen 18. Jahrhundert. Sie sind beschädigt, aber erstaunlich gut erhalten, sagt die Kirchgemeinde."
+  }
+ ],
+ "title": "Maurice Lacroix wird türkisch, Nato-Luftlagedaten, Heiligenfiguren in Blatten gefunden",
+ "caption": "Die jurassische Uhrenmarke Maurice Lacroix geht für 17 Millionen Franken an die türkische Saat&Saat, der Abschluss ist bis Ende März 2027 geplant. Der Bundesrat will 2027 Abkommen über den Austausch militärischer Luftlagedaten mit Nato, USA und Nachbarländern abschliessen, um früher vor Bedrohungen aus der Luft warnen zu können. In Blatten VS wurden unter dem Schutt der zerstörten Kirche drei historische Heiligenfiguren entdeckt.",
+ "hashtags": [
+  "schweiz",
+  "news",
+  "swissnews",
+  "uhren",
+  "blatten"
+ ]
+}
