@@ -1,0 +1,72 @@
+{
+ "date": "2026-12-24",
+ "edition": "abend",
+ "say": {
+  "EZB": "E Z B",
+  "Yotpo": "Jotpo",
+  "Jegenstorf": "Jegenstorf"
+ },
+ "scenes": [
+  {
+   "type": "headline",
+   "label": "Wirtschaft",
+   "headline": "Bund rät zu Bargeld für Notfälle",
+   "source": "Quelle: SRF, Keystone-SDA",
+   "vo": "Wegen der vielen Cyberangriffe rät der Bund, etwas Bargeld zu Hause zu haben. Und heute meldet mit Interdiscount die nächste Schweizer Firma einen Hackerangriff."
+  },
+  {
+   "type": "number",
+   "label": "Was rät der Bund?",
+   "number": "1",
+   "unit": "Woche",
+   "text": "Einkäufe und eine Tankfüllung bar bezahlen können",
+   "source": "Quelle: BWL, SRF, Keystone-SDA",
+   "vo": "Das Bundesamt für wirtschaftliche Landesversorgung empfiehlt kleine Noten und Münzen für eine Woche Einkäufe und eine Tankfüllung. Einen festen Betrag nennt das Amt nicht. Fast neunzig Prozent der Menschen in der Schweiz tragen ohnehin regelmässig Bargeld bei sich."
+  },
+  {
+   "type": "statement",
+   "source": "Quelle: EZB, SRF, watson",
+   "text": [
+    "Die EZB warnt vor Ausfällen bei Banken.",
+    "Kriminelle greifen mit Hilfe von KI an.",
+    "E-Banking, Bankomaten und Karten könnten ausfallen."
+   ],
+   "vo": "Auslöser ist eine Warnung der Europäischen Zentralbank vor Störungen bei Banken. Kriminelle nutzen KI für immer raffiniertere Angriffe, schreibt sie. Bis Lücken geschlossen sind, könnten E-Banking, Bankomaten und Kartenzahlungen gleichzeitig ausfallen."
+  },
+  {
+   "type": "number",
+   "label": "Wer ist betroffen?",
+   "number": "0,7",
+   "unit": "Mio.",
+   "text": "Ikea-Kundinnen und -Kunden in der Schweiz betroffen",
+   "source": "Quelle: Blick, swissinfo",
+   "vo": "Die Angriffswelle trifft viele Schweizer Firmen. Bei Ikea sind Daten von rund siebenhundertdreiundzwanzigtausend Kundinnen und Kunden in der Schweiz betroffen. Das Leck war bei einem Dienstleister."
+  },
+  {
+   "type": "place",
+   "label": "Neuster Fall",
+   "place": "Jegenstorf",
+   "lat": 47.0487,
+   "lon": 7.5077,
+   "line": "Kanton Bern · Sitz von Interdiscount",
+   "source": "Quelle: Keystone-SDA, AWP",
+   "vo": "Heute bestätigte auch Interdiscount einen Angriff. Unbekannte griffen auf Bestelldaten zu, also Namen, Adressen, Telefonnummern und gekaufte Artikel. Kartendaten und Passwörter sind nicht betroffen, sagt die Firma."
+  },
+  {
+   "type": "headline",
+   "label": "Wie geht es weiter?",
+   "headline": "Guthaben auf Konten bleiben geschützt",
+   "source": "Quelle: BWL, SRF, watson",
+   "vo": "Wie geht es weiter? Laut den Behörden gibt es keinen Grund, das Konto leerzuräumen. Guthaben bis hunderttausend Franken sind gesetzlich gesichert. Lebenswichtige Einkäufe sollen auch bei einem Internetausfall mit Karte bezahlbar sein. Vorsicht gilt jetzt bei verdächtigen Mails."
+  }
+ ],
+ "title": "Wegen Cyberangriffen: Bund rät zu Bargeld für eine Woche, auch Interdiscount gehackt",
+ "caption": "Nach einer Warnung der EZB vor Ausfällen bei Banken empfiehlt das Bundesamt für wirtschaftliche Landesversorgung, Bargeld für eine Woche Einkäufe und eine Tankfüllung zu Hause zu haben. Die Hackerwelle trifft weiter Schweizer Firmen: Bei Ikea sind rund 723 000 Kundinnen und Kunden betroffen, heute bestätigte auch Interdiscount einen Zugriff auf Bestelldaten. Bankguthaben bis 100 000 Franken bleiben gesetzlich geschützt.",
+ "hashtags": [
+  "schweiz",
+  "news",
+  "swissnews",
+  "bargeld",
+  "cyberangriff"
+ ]
+}
