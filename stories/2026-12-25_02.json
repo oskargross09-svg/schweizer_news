@@ -1,0 +1,70 @@
+{
+ "date": "2026-12-25",
+ "edition": "abend",
+ "say": {
+  "St. Moritz": "Sankt Moritz"
+ },
+ "scenes": [
+  {
+   "type": "headline",
+   "label": "Unglück",
+   "headline": "Gruppe bricht auf St. Moritzersee ein",
+   "source": "Quelle: Kantonspolizei Graubünden, Keystone-SDA",
+   "vo": "Am Weihnachtstag sind auf dem St. Moritzersee mehrere Menschen ins Eis eingebrochen. Alle konnten gerettet werden, sagt die Kantonspolizei Graubünden."
+  },
+  {
+   "type": "place",
+   "label": "Was ist passiert?",
+   "place": "St. Moritzersee",
+   "lat": 46.4952,
+   "lon": 9.8455,
+   "line": "Oberengadin · Notruf kurz vor 13.50 Uhr",
+   "source": "Quelle: Kantonspolizei Graubünden, watson",
+   "vo": "Kurz vor zehn vor zwei am Nachmittag ging bei der Polizei ein Notruf ein. Zuerst hiess es, zwei Personen seien eingebrochen. Die erste Patrouille vor Ort stellte dann fest: Es waren mehr."
+  },
+  {
+   "type": "number",
+   "label": "Wer ist betroffen?",
+   "number": "10",
+   "unit": "Personen",
+   "text": "in der Gruppe aus Italien, ein Teil brach ins Eis ein",
+   "source": "Quelle: Kantonspolizei Graubünden, nau.ch",
+   "vo": "Unterwegs war eine Gruppe von rund zehn Personen aus Italien. Ein Teil von ihnen brach durch das Eis. Alle wurden ans Ufer gebracht und vor Ort betreut."
+  },
+  {
+   "type": "place",
+   "label": "Leicht verletzt",
+   "place": "Samedan",
+   "lat": 46.534,
+   "lon": 9.872,
+   "line": "Spital Oberengadin · Einsatz mit Rega und Feuerwehr",
+   "source": "Quelle: Kantonspolizei Graubünden, Keystone-SDA",
+   "vo": "Einige erlitten leichte Verletzungen. Rettungswagen brachten sie ins Spital nach Samedan. Im Einsatz standen die Feuerwehr St. Moritz, die Rega, Kantons- und Gemeindepolizei sowie der Rettungsdienst."
+  },
+  {
+   "type": "statement",
+   "source": "Quelle: Kantonspolizei Graubünden, watson",
+   "text": [
+    "Die Eisschicht war noch nicht dick genug.",
+    "Das Eis ist teils dünn oder kaum vorhanden."
+   ],
+   "vo": "Warum? Die Eisschicht war noch nicht dick genug, schreibt die Polizei. Auf den Oberengadiner Seen ist das Eis derzeit an vielen Stellen dünn oder kaum vorhanden."
+  },
+  {
+   "type": "headline",
+   "label": "Wie geht es weiter?",
+   "headline": "Polizei warnt vor dünnem Eis",
+   "source": "Quelle: Kantonspolizei Graubünden, nau.ch",
+   "vo": "Wie geht es weiter? Die Kantonspolizei warnt, das Eis sei trügerisch. Wer die Seen im Oberengadin jetzt betritt, tut das auf eigene Gefahr. Heisst für dich: Auch wenn ein See gefroren aussieht, muss das Eis noch nicht tragen."
+  }
+ ],
+ "title": "Gruppe bricht am Weihnachtstag auf dem St. Moritzersee ins Eis ein, alle gerettet",
+ "caption": "Am Weihnachtstag ist auf dem St. Moritzersee ein Teil einer rund zehnköpfigen Gruppe aus Italien ins Eis eingebrochen. Alle wurden gerettet, einige kamen mit leichten Verletzungen ins Spital Samedan. Die Kantonspolizei Graubünden warnt: Das Eis auf den Oberengadiner Seen ist noch dünn, wer es betritt, tut das auf eigene Gefahr.",
+ "hashtags": [
+  "schweiz",
+  "news",
+  "swissnews",
+  "stmoritz",
+  "graubünden"
+ ]
+}
