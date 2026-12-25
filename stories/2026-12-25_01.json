@@ -1,0 +1,49 @@
+{
+ "date": "2026-12-25",
+ "edition": "morgen",
+ "say": {
+  "Teggiolo": "Teddschollo",
+  "BACS": "Bacs"
+ },
+ "scenes": [
+  {
+   "type": "recap",
+   "title": "Das Wichtigste seit gestern",
+   "items": [
+    {"label": "Kantone", "text": "Online-Dienste fürs Ausland gesperrt"},
+    {"label": "Schaffhausen", "text": "Vogelgrippe bei Stockente nachgewiesen"},
+    {"label": "Wallis", "text": "Gesuch für Abschuss junger Wölfe"}
+   ],
+   "vo": "Das Wichtigste seit gestern. Mehrere Kantone sperren über die Festtage Zugriffe aus dem Ausland. In Schaffhausen ist die Vogelgrippe zurück. Und das Wallis will weitere Wölfe schiessen."
+  },
+  {
+   "type": "headline",
+   "label": "1 · Kantone",
+   "headline": "Kantone schränken Online-Dienste ein",
+   "source": "Quelle: watson, Keystone-SDA",
+   "vo": "Aus Angst vor Cyberangriffen sperren mehrere Kantone Zugriffe aus dem Ausland. Betroffen sind etwa Basel-Stadt, Baselland und Solothurn. Aus der Schweiz funktionieren die Dienste meist weiter. Die Sperren gelten bis etwa am vierten Januar."
+  },
+  {
+   "type": "place",
+   "label": "2 · Schaffhausen",
+   "place": "Schaffhausen",
+   "lat": 47.6970,
+   "lon": 8.6349,
+   "line": "Rhein und Bodensee · Kontrollgebiet ab 31. Dezember",
+   "source": "Quelle: Kanton Schaffhausen, Keystone-SDA",
+   "vo": "Im Kanton Schaffhausen ist eine tote Stockente positiv auf Vogelgrippe getestet worden. Es ist der erste Fall im Kanton seit Februar. Ab dem 31. Dezember sind die Ufer von Rhein und Bodensee Kontrollgebiet. Geflügel muss dort im Stall oder unter Netzen bleiben."
+  },
+  {
+   "type": "number",
+   "label": "3 · Wallis",
+   "number": "31",
+   "unit": "Wölfe",
+   "text": "erlegt in der laufenden Regulierungs|periode 2026/27",
+   "source": "Quelle: Kanton Wallis, Keystone-SDA",
+   "vo": "Das Wallis beantragt beim Bundesamt für Umwelt den Abschuss von Jungwölfen des Monte-Teggiolo-Rudels. So sollen Risse von Nutztieren verhindert werden. Es ist das achte Gesuch des Kantons in dieser Periode. Bisher wurden einunddreissig Wölfe erlegt."
+  }
+ ],
+ "title": "Kantone sperren Online-Dienste fürs Ausland, Vogelgrippe in Schaffhausen, Wolfsgesuch im Wallis",
+ "caption": "Aus Angst vor Cyberangriffen sperren mehrere Kantone, darunter Basel-Stadt, Basel-Landschaft und Solothurn, über die Festtage Zugriffe aus dem Ausland auf ihre Online-Dienste, voraussichtlich bis 4. Januar. In Schaffhausen wurde die Vogelgrippe bei einer Stockente nachgewiesen, ab 31. Dezember gilt entlang von Rhein und Bodensee ein Kontrollgebiet. Das Wallis beantragt beim Bafu den Abschuss von Jungwölfen des Monte-Teggiolo-Rudels.",
+ "hashtags": ["schweiz", "news", "swissnews", "cybersicherheit", "vogelgrippe"]
+}
