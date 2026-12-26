@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-26",
+ "edition": "abend",
+ "say": {},
+ "scenes": [
+  {
+   "type": "headline",
+   "label": "Wirtschaft",
+   "headline": "2027 bringt höhere Prämien und Renten",
+   "source": "Quelle: Keystone-SDA, AWP",
+   "vo": "Ab dem ersten Januar ändert sich einiges im Portemonnaie. Die Krankenkasse wird teurer, der Strom günstiger, und die AHV-Renten steigen. Ein Überblick."
+  },
+  {
+   "type": "number",
+   "label": "Krankenkasse",
+   "number": "412",
+   "unit": "Fr.",
+   "text": "durchschnittliche Monatsprämie der Grund|versicherung, plus 5 %",
+   "source": "Quelle: Keystone-SDA, AWP",
+   "vo": "Am meisten spürst du die Krankenkasse. Die durchschnittliche Prämie der Grundversicherung steigt um fünf Prozent auf vierhundertzwölf Franken im Monat. Das sind rund zwanzig Franken mehr. Je nach Kanton und Kasse sind die Unterschiede gross."
+  },
+  {
+   "type": "number",
+   "label": "Strom",
+   "number": "26,5",
+   "unit": "Rp.",
+   "text": "pro Kilowattstunde, Strompreis 2027 im Schweizer Schnitt",
+   "source": "Quelle: Keystone-SDA, AWP",
+   "vo": "Beim Strom gibt es Entlastung. Der Durchschnittspreis sinkt auf sechsundzwanzig Komma fünf Rappen pro Kilowattstunde. Ein typischer Haushalt spart so rund dreiundfünfzig Franken im Jahr."
+  },
+  {
+   "type": "number",
+   "label": "AHV",
+   "number": "1,6",
+   "unit": "%",
+   "text": "höhere AHV-Renten, Maximalrente neu 2560 Franken im Monat",
+   "source": "Quelle: Keystone-SDA, AWP",
+   "vo": "Die AHV-Renten steigen um rund eins Komma sechs Prozent. Die Maximalrente beträgt neu zweitausendfünfhundertsechzig Franken im Monat, die Minimalrente zwölfhundertachtzig Franken."
+  },
+  {
+   "type": "statement",
+   "source": "Quelle: Keystone-SDA, AWP",
+   "text": [
+    "BVG-Mindestzins steigt von 1,25 auf 2 Prozent.",
+    "Säule 3a: Abzug neu bis 7373 Franken."
+   ],
+   "vo": "Bei der Pensionskasse steigt der Mindestzins auf dem obligatorischen Guthaben von eins Komma fünfundzwanzig auf zwei Prozent. Und in die Säule 3a kannst du neu bis zu siebentausenddreihundertdreiundsiebzig Franken einzahlen und von den Steuern abziehen."
+  },
+  {
+   "type": "headline",
+   "label": "Wie geht es weiter?",
+   "headline": "Zwei Neuerungen folgen später im Jahr",
+   "source": "Quelle: Keystone-SDA, AWP",
+   "vo": "Wie geht es weiter? Die meisten Änderungen gelten ab dem ersten Januar. Ab April zahlt der Bund höhere Beiträge für Solaranlagen. Und ab Juli übernimmt die Erwerbsersatzordnung Kosten für externe Kinderbetreuung."
+  }
+ ],
+ "title": "Neuerungen 2027: höhere Prämien, günstigerer Strom und mehr AHV-Rente",
+ "caption": "Ab dem 1. Januar 2027 steigt die durchschnittliche Krankenkassenprämie um 5 Prozent auf 412 Franken im Monat, während der Strompreis im Schnitt auf 26,5 Rappen pro Kilowattstunde sinkt. Die AHV-Renten steigen um rund 1,6 Prozent, der BVG-Mindestzins auf 2 Prozent und der Säule-3a-Abzug auf 7373 Franken. Ab April gibt es mehr Geld für Solaranlagen, ab Juli zahlt die EO an externe Kinderbetreuung.",
+ "hashtags": [
+  "schweiz",
+  "news",
+  "swissnews",
+  "neuerungen2027",
+  "krankenkasse"
+ ]
+}
