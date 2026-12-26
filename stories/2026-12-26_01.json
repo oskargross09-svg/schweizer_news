@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-26",
+ "edition": "morgen",
+ "say": {
+  "Gstaad": "Gestaad"
+ },
+ "scenes": [
+  {
+   "type": "recap",
+   "title": "Das Wichtigste seit gestern",
+   "items": [
+    {
+     "label": "St. Gallen",
+     "text": "Einbruch in Waffengeschäft"
+    },
+    {
+     "label": "Gstaad",
+     "text": "Auto erfasst Frau und Kleinkind"
+    },
+    {
+     "label": "Davos",
+     "text": "Spengler Cup beginnt heute"
+    }
+   ],
+   "vo": "Das Wichtigste seit gestern. Im Kanton St. Gallen brechen Unbekannte in ein Waffengeschäft ein. In Gstaad erfasst ein Auto eine Frau und ein Kleinkind. Und in Davos beginnt heute der Spengler Cup."
+  },
+  {
+   "type": "place",
+   "label": "1 · St. Gallen",
+   "place": "Gossau",
+   "lat": 47.4155,
+   "lon": 9.2546,
+   "line": "Kanton St. Gallen · Einbrüche über die Festtage",
+   "source": "Quelle: Kantonspolizei St. Gallen, Keystone-SDA",
+   "vo": "In Gossau ist am frühen Weihnachtsmorgen in ein Waffengeschäft eingebrochen worden. Gestohlen wurden ausgestellte Sportwaffen und Luftgewehre im Wert von mehreren zehntausend Franken. Die Täterschaft konnte entkommen. Bei weiteren Einbrüchen in Uzwil nahm die Polizei zwei Frauen fest."
+  },
+  {
+   "type": "place",
+   "label": "2 · Gstaad",
+   "place": "Gstaad",
+   "lat": 46.475,
+   "lon": 7.2861,
+   "line": "Kanton Bern · Spielplatz beim Eisbahnareal",
+   "source": "Quelle: Kantonspolizei Bern, Blick",
+   "vo": "In Gstaad ist am Heiligabend ein Auto vom Parkplatz der Eisbahn auf einen Spielplatz gefahren. Eine Frau und ein Kleinkind gerieten unter das Fahrzeug. Beide wurden schwer verletzt ins Spital geflogen. Warum es dazu kam, ist noch unklar, sagt die Polizei."
+  },
+  {
+   "type": "number",
+   "label": "3 · Davos",
+   "number": "6",
+   "unit": "Teams",
+   "text": "spielen bis 31. Dezember um den Spengler Cup",
+   "source": "Quelle: Blick, Destination Davos Klosters",
+   "vo": "In Davos beginnt heute der achtundneunzigste Spengler Cup. Sechs Teams spielen mit, darunter der HC Davos und die SCL Tigers. Zum Auftakt treffen die Tigers auf Adler Mannheim. Der Final ist an Silvester."
+  }
+ ],
+ "title": "Einbruch in Waffengeschäft, Unfall auf Spielplatz in Gstaad, Spengler Cup beginnt",
+ "caption": "Im Kanton St. Gallen haben Unbekannte über Weihnachten in ein Waffengeschäft in Gossau eingebrochen und Sportwaffen im Wert von mehreren zehntausend Franken gestohlen. In Gstaad wurden eine Frau und ein Kleinkind schwer verletzt, als ein Auto auf einen Spielplatz fuhr. In Davos startet heute der 98. Spengler Cup mit sechs Teams, der Final ist am 31. Dezember.",
+ "hashtags": [
+  "schweiz",
+  "news",
+  "swissnews",
+  "spenglercup",
+  "polizei"
+ ]
+}
