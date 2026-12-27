@@ -1,0 +1,49 @@
+{
+ "date": "2026-12-27",
+ "edition": "morgen",
+ "say": {"Evionnaz": "Ewionna", "Salanfe": "Salanf"},
+ "scenes": [
+  {
+   "type": "recap",
+   "title": "Das Wichtigste seit gestern",
+   "items": [
+    {"label": "Wallis", "text": "Skitourengänger stirbt in Lawine"},
+    {"label": "Jona", "text": "Drei Verletzte bei Frontal|kollision"},
+    {"label": "Davos", "text": "SCL Tigers gewinnen zum Auftakt"}
+   ],
+   "vo": "Das Wichtigste seit gestern. Im Wallis stirbt ein Skitourengänger in einer Lawine. Auf der A15 bei Jona werden drei Personen bei einer Frontalkollision verletzt. Und am Spengler Cup gewinnen die SCL Tigers das erste Spiel."
+  },
+  {
+   "type": "place",
+   "label": "1 · Wallis",
+   "place": "Salanfe",
+   "lat": 46.148,
+   "lon": 6.955,
+   "line": "Gemeinde Evionnaz · Lawine am Weihnachtstag",
+   "source": "Quelle: Blick, RTS",
+   "vo": "Oberhalb von Evionnaz hat am Weihnachtstag eine Lawine zwei Skitourengänger mitgerissen. Ein dreiunddreissigjähriger Schweizer starb. Sein achtzehnjähriger Begleiter befreite sich selbst und alarmierte die Rettung. Er ist nicht in Lebensgefahr. Die Staatsanwaltschaft ermittelt."
+  },
+  {
+   "type": "place",
+   "label": "2 · Jona",
+   "place": "A15 bei Jona",
+   "lat": 47.2287,
+   "lon": 8.8345,
+   "line": "Kanton St. Gallen · Frontalkollision am Mittag",
+   "source": "Quelle: Kantonspolizei St. Gallen, Keystone-SDA",
+   "vo": "Auf der A15 kurz vor der Ausfahrt Jona prallte gestern Mittag ein Auto in die Leitplanke. Es geriet auf die Gegenfahrbahn und stiess frontal mit einem anderen Auto zusammen. Drei Personen kamen erheblich verletzt ins Spital. Die Ursache ist noch unklar, sagt die Polizei."
+  },
+  {
+   "type": "number",
+   "label": "3 · Davos",
+   "number": "4:2",
+   "unit": "Sieg",
+   "text": "SCL Tigers schlagen Adler Mannheim am Spengler Cup",
+   "source": "Quelle: nau.ch, sport.ch",
+   "vo": "In Davos haben die SCL Tigers das Eröffnungsspiel des Spengler Cups gewonnen. Sie schlugen Adler Mannheim vier zu zwei. Langnaus Stürmer Julian Schmutz wurde nach einem Check verletzt und ins Spital gebracht. Er kehrte später an Krücken ins Stadion zurück."
+  }
+ ],
+ "title": "Tödliche Lawine im Wallis, Frontalkollision auf der A15, SCL Tigers siegen am Spengler Cup",
+ "caption": "Bei Evionnaz im Wallis hat am Weihnachtstag eine Lawine zwei Skitourengänger mitgerissen, ein 33-Jähriger starb. Auf der A15 bei Jona wurden bei einer Frontalkollision drei Personen erheblich verletzt, die Ursache ist unklar. Am Spengler Cup in Davos gewannen die SCL Tigers das Eröffnungsspiel gegen Adler Mannheim 4:2.",
+ "hashtags": ["schweiz", "news", "swissnews", "lawine", "spenglercup"]
+}
