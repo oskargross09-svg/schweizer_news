@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-27",
+ "edition": "abend",
+ "say": {"Segnas": "Senjas"},
+ "scenes": [
+  {
+   "type": "headline",
+   "label": "Justiz",
+   "headline": "Bundes|anwaltschaft stellt Ju-52-Verfahren ein",
+   "source": "Quelle: Keystone-SDA, SRF",
+   "vo": "Mehr als acht Jahre nach dem Absturz der Ju zweiundfünfzig bei Flims stellt die Bundesanwaltschaft ihr Strafverfahren ein. Das hat sie heute bestätigt. Rechtskräftig ist der Entscheid aber noch nicht."
+  },
+  {
+   "type": "place",
+   "label": "Was ist passiert?",
+   "place": "Piz Segnas",
+   "lat": 46.8925,
+   "lon": 9.2286,
+   "line": "Flims GR · Absturz am 4. August 2018",
+   "source": "Quelle: SRF, Keystone-SDA",
+   "vo": "Am vierten August 2018 stürzte die historische Ju zweiundfünfzig am Piz Segnas oberhalb von Flims ab. Sie war von Locarno nach Dübendorf unterwegs. Alle zwanzig Menschen an Bord starben."
+  },
+  {
+   "type": "statement",
+   "source": "Quelle: SUST, Keystone-SDA",
+   "text": [
+    "Die Unfallermittler fanden schwere Fehler der Piloten.",
+    "Sie kritisierten auch Ju-Air und die Aufsicht des Bundes."
+   ],
+   "vo": "Die Sicherheitsuntersuchungsstelle des Bundes fand schwere Fehler der Piloten. Sie kritisierte auch die Sicherheitskultur bei der Betreiberin Ju-Air und Mängel bei der Aufsicht durch das Bundesamt für Zivilluftfahrt."
+  },
+  {
+   "type": "number",
+   "label": "Warum erst jetzt?",
+   "number": "7",
+   "unit": "Monate",
+   "text": "blieb die Einstellung vom 20. Mai unbekannt",
+   "source": "Quelle: Keystone-SDA, watson",
+   "vo": "Ermittelt wurde gegen Unbekannt, wegen fahrlässiger Tötung und fahrlässiger Störung des öffentlichen Verkehrs. Eingestellt hat die Bundesanwaltschaft das Verfahren schon am zwanzigsten Mai. Bekannt wurde das erst jetzt, durch einen Bericht des Sonntagsblicks."
+  },
+  {
+   "type": "number",
+   "label": "Wer ist betroffen?",
+   "number": "3",
+   "unit": "Ju-52",
+   "text": "sind seit dem Unglück in der Schweiz nicht mehr geflogen",
+   "source": "Quelle: SRF, Keystone-SDA",
+   "vo": "Betroffen sind vor allem die Angehörigen der zwanzig Opfer. Nach dem Unglück verbot der Bund weitere Flüge mit den historischen Maschinen. Keine der drei Ju zweiundfünfzig ist seither in der Schweiz geflogen. Im August 2024 gab Ju-Air ihre Comeback-Pläne auf."
+  },
+  {
+   "type": "headline",
+   "label": "Wie geht es weiter?",
+   "headline": "Bundes|strafgericht prüft Beschwerde",
+   "source": "Quelle: Keystone-SDA, SRF",
+   "vo": "Wie geht es weiter? Eine Partei im Verfahren hat beim Bundesstrafgericht Beschwerde gegen die Einstellung eingereicht. Wer, ist nicht bekannt. Das Gericht in Bellinzona entscheidet nun, ob weiter ermittelt werden muss."
+  }
+ ],
+ "title": "Ju-52-Absturz bei Flims: Bundesanwaltschaft stellt Strafverfahren ein",
+ "caption": "Mehr als acht Jahre nach dem Absturz der Ju-52 am Piz Segnas bei Flims mit 20 Toten hat die Bundesanwaltschaft ihr Strafverfahren eingestellt, bereits am 20. Mai, wie erst jetzt bekannt wurde. Die Unfallermittler hatten schwere Pilotenfehler sowie Mängel bei Ju-Air und der Aufsicht festgestellt. Gegen die Einstellung ist eine Beschwerde beim Bundesstrafgericht hängig.",
+ "hashtags": ["schweiz", "news", "swissnews", "ju52", "flims"]
+}
