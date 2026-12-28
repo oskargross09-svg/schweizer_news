@@ -1,0 +1,72 @@
+{
+ "date": "2026-12-28",
+ "edition": "morgen",
+ "say": {
+  "Zadina": "Sadina"
+ },
+ "scenes": [
+  {
+   "type": "recap",
+   "title": "Das Wichtigste seit gestern",
+   "items": [
+    {
+     "label": "Davos",
+     "text": "HCD verliert eins zu elf"
+    },
+    {
+     "label": "Winterthur",
+     "text": "Rieter will Werk in Deutschland schliessen"
+    },
+    {
+     "label": "Zug",
+     "text": "Mann bedroht Jugendliche mit Waffe"
+    }
+   ],
+   "vo": "Das Wichtigste seit gestern. Am Spengler Cup verliert der HC Davos eins zu elf. Rieter will offenbar ein Werk in Deutschland schliessen. Und in Zug bedroht ein Mann drei junge Menschen mit einer Waffe."
+  },
+  {
+   "type": "number",
+   "label": "1 · Davos",
+   "number": "11",
+   "unit": "Tore",
+   "text": "kassiert der HC Davos gegen die US Collegiate Selects",
+   "source": "Quelle: SRF, Keystone-SDA",
+   "vo": "Der HC Davos hat sein erstes Spiel am Spengler Cup eins zu elf verloren, gegen ein Team aus amerikanischen College-Spielern. Es ist die höchste Niederlage der Davoser am Turnier seit 1984. Heute Abend trifft Davos auf Frölunda aus Schweden."
+  },
+  {
+   "type": "headline",
+   "label": "2 · Winterthur",
+   "headline": "Spuhler kündigt Schliessung von Rieter-Werk an",
+   "source": "Quelle: NZZ am Sonntag, Keystone-SDA",
+   "vo": "Der Textilmaschinen-Hersteller Rieter aus Winterthur will offenbar sein Werk im deutschen Heinsberg schliessen. Das sagt Verwaltungsrat und Grossaktionär Peter Spuhler der NZZ am Sonntag."
+  },
+  {
+   "type": "number",
+   "label": "2 · Winterthur",
+   "number": "280",
+   "unit": "Mio. CHF",
+   "text": "Verlust erwartet Rieter für das Jahr 2026",
+   "source": "Quelle: Rieter, Keystone-SDA",
+   "vo": "Rieter erwartet für 2026 einen Verlust von zweihundertachtzig Millionen Franken. Die Schweizer Standorte seien nicht betroffen, sagt das Unternehmen. Forschung und Entwicklung bleiben in Winterthur."
+  },
+  {
+   "type": "place",
+   "label": "3 · Zug",
+   "place": "Baarerstrasse, Zug",
+   "lat": 47.1745,
+   "lon": 8.5155,
+   "line": "Kanton Zug · Festnahme in der Nacht auf Samstag",
+   "source": "Quelle: Zuger Polizei, Keystone-SDA",
+   "vo": "In der Stadt Zug hat ein Mann in der Nacht auf Samstag zwei Jugendliche und einen jungen Mann mit einer Faustfeuerwaffe bedroht. Die drei flüchteten unverletzt. Die Polizei nahm den vierunddreissigjährigen Schweizer kurz darauf fest. Die Staatsanwaltschaft hat Untersuchungshaft beantragt."
+  }
+ ],
+ "title": "HCD verliert 1:11 am Spengler Cup, Rieter will Werk in Deutschland schliessen, Festnahme in Zug",
+ "caption": "Der HC Davos hat zum Auftakt des Spengler Cups 1:11 gegen die US Collegiate Selects verloren, die höchste Turnier-Niederlage seit 1984. Rieter will laut Peter Spuhler sein Werk in Heinsberg (D) schliessen, die Schweizer Standorte seien nicht betroffen. In Zug wurde ein 34-Jähriger festgenommen, der drei junge Menschen mit einer Waffe bedroht haben soll.",
+ "hashtags": [
+  "schweiz",
+  "news",
+  "swissnews",
+  "spenglercup",
+  "rieter"
+ ]
+}
