@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-28",
+  "edition": "abend",
+  "say": {"Lausanne": "Losann"},
+  "scenes": [
+    {
+      "type": "headline",
+      "label": "Gesellschaft",
+      "headline": "Hacker greifen Stadt Lausanne an",
+      "source": "Quelle: Keystone-SDA, Le Matin",
+      "vo": "Die Stadt Lausanne ist Opfer eines Cyberangriffs geworden. Die Informatik der Stadt hat den Angriff am Sonntag entdeckt. Heute hat die Stadt ihn öffentlich gemacht."
+    },
+    {
+      "type": "place",
+      "label": "Was ist passiert?",
+      "place": "Lausanne",
+      "lat": 46.5197,
+      "lon": 6.6323,
+      "line": "Kanton Waadt · Angriff am Sonntag entdeckt",
+      "source": "Quelle: Stadt Lausanne, Keystone-SDA",
+      "vo": "Was ist passiert? Seit heute Morgen ist die Website der Stadt nicht erreichbar. Die Stadt hat erste technische Notmassnahmen ergriffen. Wie gross der Schaden an der Informatik ist, lässt sich laut der Stadt noch nicht sagen."
+    },
+    {
+      "type": "number",
+      "label": "Wer ist betroffen?",
+      "number": "4.",
+      "unit": "grösste Stadt",
+      "text": "der Schweiz ist Lausanne",
+      "source": "Quelle: Stadt Lausanne, Keystone-SDA",
+      "vo": "Wer ist betroffen? Lausanne ist die viertgrösste Stadt der Schweiz. Die Stadt prüft jetzt, welche Folgen der Angriff für ihre Dienste und für die Bevölkerung hat. Das ist bisher unklar."
+    },
+    {
+      "type": "statement",
+      "source": "Quelle: Le Matin, Borncity",
+      "text": ["Die Hackergruppe WASP beansprucht den Angriff für sich.", "Die Stadt bestätigt das bisher nicht."],
+      "vo": "Eine neue Hackergruppe namens WASP hat den Angriff im Internet für sich beansprucht. Die Stadt nennt keine Täter und bestätigt diese Angaben bisher nicht."
+    },
+    {
+      "type": "headline",
+      "label": "Wie geht es weiter?",
+      "headline": "Krisenstab sucht nach den Folgen",
+      "source": "Quelle: Stadt Lausanne, Keystone-SDA",
+      "vo": "Wie geht es weiter? Die Stadt hat einen Krisenstab eingesetzt. Er arbeitet mit Cyber-Fachleuten des Kantons Waadt und mit externen Spezialisten. Ob Daten gestohlen wurden, ist nicht bekannt. Die Stadt will regelmässig informieren, auch über die sozialen Medien."
+    }
+  ],
+  "title": "Cyberangriff auf die Stadt Lausanne: Website offline, Krisenstab im Einsatz",
+  "caption": "Die Stadt Lausanne ist Opfer eines Cyberangriffs geworden, entdeckt am Sonntag. Die Website der Stadt ist seit Montag nicht erreichbar, die Folgen für Dienste und Bevölkerung sind noch unklar. Eine Hackergruppe namens WASP beansprucht den Angriff für sich, die Stadt bestätigt das nicht. Ein Krisenstab analysiert den Vorfall mit Fachleuten des Kantons Waadt.",
+  "hashtags": ["schweiz", "news", "swissnews", "lausanne", "cyberangriff"]
+}
