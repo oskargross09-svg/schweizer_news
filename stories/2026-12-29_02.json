@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-29",
+  "edition": "abend",
+  "say": {},
+  "scenes": [
+    {
+      "type": "headline",
+      "label": "Gesellschaft",
+      "headline": "Ansturm bringt Skigebiete an Grenzen",
+      "source": "Quelle: watson, Nau.ch",
+      "vo": "Volle Parkplätze, lange Schlangen und Stau auf dem Weg in die Berge. Perfektes Pistenwetter hat heute Tausende in die Skigebiete gelockt. Einige Gebiete baten ihre Gäste, gar nicht erst anzureisen."
+    },
+    {
+      "type": "place",
+      "label": "Was ist passiert?",
+      "place": "Pizol",
+      "lat": 47.02,
+      "lon": 9.43,
+      "line": "Kanton St. Gallen · Parkplätze voll",
+      "source": "Quelle: Pizolbahnen, Nau.ch",
+      "vo": "Was ist passiert? Am Pizol im Kanton St. Gallen waren am Mittag alle Parkplätze besetzt. Die Bergbahnen raten dringend von einer Anreise ab. Heute sei sicher ein Rekordtag, sagt Pizol-Chef Christian Kubli zu Nau.ch. Auch die Klewenalp in Nidwalden meldet volle Parkplätze."
+    },
+    {
+      "type": "statement",
+      "source": "Quelle: watson, blue News",
+      "text": ["Im Flachland liegt Nebel, in den Bergen scheint die Sonne.", "Viele Menschen haben zwischen den Festtagen frei."],
+      "vo": "Im Flachland lag zum Teil Nebel, in den Bergen schien die Sonne. Dazu haben viele zwischen Weihnachten und Neujahr frei."
+    },
+    {
+      "type": "number",
+      "label": "Wer ist betroffen?",
+      "number": "45",
+      "unit": "Minuten",
+      "text": "standen Gäste in Adelboden an der Talstation an",
+      "source": "Quelle: Blick, watson",
+      "vo": "Wer ist betroffen? In Adelboden standen die Gäste laut Blick bis zu fünfundvierzig Minuten an. Auch aus Laax, Sörenberg und vom Stoos werden lange Schlangen gemeldet. Manche brachen ihren Skitag schon vor dem Mittag ab."
+    },
+    {
+      "type": "headline",
+      "label": "Wie geht es weiter?",
+      "headline": "Kaltfront beendet das Traumwetter",
+      "source": "Quelle: SRF Meteo, Meteo News",
+      "vo": "Wie geht es weiter? Ab Mittwoch ziehen wieder Wolken auf, in den Alpen weht Föhn. An Silvester kommt laut SRF Meteo eine Kaltfront mit Regen und Wind. Die Schneefallgrenze sinkt auf rund achthundert Meter. Die Klewenalp empfiehlt, mit dem öffentlichen Verkehr anzureisen."
+    }
+  ],
+  "title": "Pistenwetter: Volle Parkplätze und lange Schlangen in Schweizer Skigebieten",
+  "caption": "Perfektes Wetter in den Bergen und Ferientage haben am Dienstag Tausende in die Skigebiete gelockt. Am Pizol SG waren alle Parkplätze voll, die Bergbahnen rieten von der Anreise ab, in Adelboden warteten Gäste laut Blick bis zu 45 Minuten. An Silvester bringt eine Kaltfront Regen und Wind, die Schneefallgrenze sinkt auf rund 800 Meter.",
+  "hashtags": ["schweiz", "news", "swissnews", "skifahren", "winter"]
+}
