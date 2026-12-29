@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-29",
+  "edition": "morgen",
+  "say": {},
+  "scenes": [
+    {
+      "type": "recap",
+      "title": "Das Wichtigste seit gestern",
+      "items": [
+        {"label": "Davos", "text": "Tigers im Spengler-Cup-Halbfinal"},
+        {"label": "Zentralschweiz", "text": "Strengere Regeln wegen Vogelgrippe"},
+        {"label": "Wetter", "text": "Silvester wird nass und windig"}
+      ],
+      "vo": "Das Wichtigste seit gestern. Die SCL Tigers stehen im Halbfinal des Spengler Cups. In der Zentralschweiz gelten wegen der Vogelgrippe bald strengere Regeln. Und an Silvester wird es nass und windig."
+    },
+    {
+      "type": "number",
+      "label": "1 · Davos",
+      "number": "2:0",
+      "unit": "Sieg",
+      "text": "der SCL Tigers gegen Ilves Tampere am Spengler Cup",
+      "source": "Quelle: SRF, watson",
+      "vo": "Die SCL Tigers haben Ilves Tampere zwei zu null geschlagen und stehen direkt im Halbfinal. Der HC Davos verlor auch sein zweites Spiel, eins zu zwei gegen Frölunda. Heute Nachmittag muss Davos im Viertelfinal gegen Ilves gewinnen."
+    },
+    {
+      "type": "place",
+      "label": "2 · Zentralschweiz",
+      "place": "Vierwaldstättersee",
+      "lat": 47.0,
+      "lon": 8.43,
+      "line": "Kontrollgebiete ab 31. Dezember",
+      "source": "Quelle: Keystone-SDA, Kanton Luzern",
+      "vo": "Ab Donnerstag verschärft der Bund an mehreren Seen der Zentralschweiz die Massnahmen gegen die Vogelgrippe. Er hat Kontrollgebiete angeordnet, einen Kilometer breit entlang des Ufers."
+    },
+    {
+      "type": "number",
+      "label": "2 · Zentralschweiz",
+      "number": "1",
+      "unit": "Huhn",
+      "text": "genügt: Dann gelten im Kontrollgebiet die strengeren Regeln",
+      "source": "Quelle: Keystone-SDA, zentralplus",
+      "vo": "Dort gelten die Vorschriften schon ab einem einzigen Huhn. Ziel ist, dass Hausgeflügel keinen Kontakt zu Wildvögeln hat. Tote Wildvögel soll man nicht anfassen, sondern der Polizei melden."
+    },
+    {
+      "type": "headline",
+      "label": "3 · Wetter",
+      "headline": "Regen und Wind an Silvester",
+      "source": "Quelle: Meteo News, Blick",
+      "vo": "An Silvester wird es laut Meteo News bewölkt, windig und nass. In der Nacht sinkt die Schneefallgrenze unter tausend Meter. Im Mittelland bleibt es an Neujahr aber grün."
+    }
+  ],
+  "title": "Tigers im Spengler-Cup-Halbfinal, Vogelgrippe-Regeln in der Zentralschweiz, Silvesterwetter",
+  "caption": "Die SCL Tigers schlagen Ilves Tampere 2:0 und stehen im Halbfinal des Spengler Cups, der HC Davos verliert 1:2 gegen Frölunda und muss heute in den Viertelfinal. Ab 31. Dezember gelten an mehreren Zentralschweizer Seen wegen der Vogelgrippe strengere Regeln, schon ab einem Huhn. An Silvester wird es laut Meteo News nass und windig, die Schneefallgrenze sinkt unter 1000 Meter.",
+  "hashtags": ["schweiz", "news", "swissnews", "spenglercup", "vogelgrippe"]
+}
