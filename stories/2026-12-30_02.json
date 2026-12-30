@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-30",
+  "edition": "abend",
+  "say": {},
+  "scenes": [
+    {
+      "type": "headline",
+      "label": "Gesellschaft",
+      "headline": "Feuerwerk an Silvester bleibt erlaubt",
+      "source": "Quelle: Keystone-SDA, Südostschweiz",
+      "vo": "Morgen ist Silvester. Und viele fragen sich: Darf man noch Raketen zünden? Die Antwort ist ja. Das neue Verbot für lautes Feuerwerk gilt noch nicht."
+    },
+    {
+      "type": "number",
+      "label": "Was ist passiert?",
+      "number": "59,8",
+      "unit": "%",
+      "text": "Ja-Stimmen für die Feuerwerks|initiative",
+      "source": "Quelle: swissinfo, Südostschweiz",
+      "vo": "Was ist passiert? Am neunundzwanzigsten November hat die Schweiz die Feuerwerksinitiative angenommen. Fast sechzig Prozent stimmten Ja, dazu alle Kantone. Künftig sind Verkauf und Gebrauch von lautem Feuerwerk grundsätzlich verboten. Für überregionale Anlässe können die Kantone Ausnahmen bewilligen."
+    },
+    {
+      "type": "statement",
+      "source": "Quelle: Koordinationsstelle Feuerwerk, Südostschweiz",
+      "text": [
+        "Bis zur Umsetzung gilt das bisherige Recht.",
+        "Lokale Verbote der Gemeinden gelten weiterhin."
+      ],
+      "vo": "Bis das Verbot umgesetzt ist, gelten die bisherigen Regeln. Lokale Verbote der Gemeinden bleiben aber gültig."
+    },
+    {
+      "type": "number",
+      "label": "Wer ist betroffen?",
+      "number": "250",
+      "unit": "Jobs",
+      "text": "zählt die Feuerwerks|branche laut Gewerbeverband",
+      "source": "Quelle: Keystone-SDA, watson",
+      "vo": "Wer ist betroffen? Die Branche beschäftigt laut Gewerbeverband rund zweihundertfünfzig Menschen. Vier Schweizer Firmen stellen noch grössere Mengen her."
+    },
+    {
+      "type": "headline",
+      "label": "Der Verkauf",
+      "headline": "Händler bestellten weniger Feuerwerk",
+      "source": "Quelle: Keystone-SDA, watson",
+      "vo": "Die Bestellungen der Händler waren dieses Jahr sehr tief. Der Direktverkauf lief laut einer Herstellerin aber gut. Manche Kunden glauben, das Verbot gelte schon. Andere kaufen extra mehr, sagt ein Versandhändler."
+    },
+    {
+      "type": "photo",
+      "image": "File:Bundeshaus in Bern 2022.jpg",
+      "label": "Wie geht es weiter?",
+      "position": "51% 40%",
+      "text": "Umsetzung bis spätestens 29. November 2028.",
+      "vo": "Wie geht es weiter? Nun muss das Parlament ein Gesetz ausarbeiten. Laut dem Umweltdepartement hat es dafür Zeit bis spätestens Ende November 2028. Bis dahin bleibt Feuerwerk laut der Koordinationsstelle Feuerwerk auch am ersten August 2027 erlaubt."
+    }
+  ],
+  "title": "Silvester: Feuerwerk bleibt trotz Ja zur Feuerwerksinitiative noch erlaubt",
+  "caption": "Am 29. November hat die Schweiz die Feuerwerksinitiative mit 59,8 Prozent Ja angenommen, lautes Feuerwerk soll künftig verboten sein. An Silvester gelten aber noch die bisherigen Regeln, lokale Verbote der Gemeinden bleiben gültig. Das Parlament muss die Initiative bis spätestens November 2028 umsetzen.",
+  "hashtags": [
+    "schweiz",
+    "news",
+    "swissnews",
+    "silvester",
+    "feuerwerk"
+  ]
+}
