@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-30",
+  "edition": "morgen",
+  "say": {},
+  "scenes": [
+    {
+      "type": "recap",
+      "title": "Das Wichtigste seit gestern",
+      "items": [
+        {"label": "Davos", "text": "HCD scheidet am Spengler Cup aus"},
+        {"label": "Bormio", "text": "Drei Schweizer auf dem Podest"},
+        {"label": "Lachen SZ", "text": "Bombendrohung gegen Eisfeld"}
+      ],
+      "vo": "Das Wichtigste seit gestern. Der HC Davos ist am Spengler Cup ausgeschieden. Im Super-G von Bormio fahren drei Schweizer aufs Podest. Und in Lachen im Kanton Schwyz wurde ein Eisfeld nach einer Bombendrohung geräumt."
+    },
+    {
+      "type": "number",
+      "label": "1 · Davos",
+      "number": "3:4",
+      "unit": "Aus",
+      "text": "für den HC Davos gegen Ilves Tampere im Viertelfinal",
+      "source": "Quelle: blue News, Nau.ch",
+      "vo": "Der Titelverteidiger HC Davos hat im Viertelfinal drei zu vier gegen Ilves Tampere verloren. Davos führte schon drei zu eins. Das Siegtor zählte erst nach langem Videostudium. Heute stehen die SCL Tigers als letztes Schweizer Team im Halbfinal."
+    },
+    {
+      "type": "headline",
+      "label": "2 · Bormio",
+      "headline": "Drei Schweizer stehen auf dem Podest",
+      "source": "Quelle: SRF, 20 Minuten",
+      "vo": "Den Super-G in Bormio gewann der Österreicher Raphael Haaser. Stefan Rogentin wurde Zweiter. Marco Odermatt und Lenz Hächler teilen sich Rang drei. Für Hächler ist es der erste Podestplatz im Weltcup."
+    },
+    {
+      "type": "place",
+      "label": "3 · Lachen SZ",
+      "place": "Lachen",
+      "lat": 47.1925,
+      "lon": 8.853,
+      "line": "Kanton Schwyz · Eisfeld evakuiert",
+      "source": "Quelle: SRF, Kantonspolizei Schwyz",
+      "vo": "In Lachen drohte ein Anrufer mit zwei Sprengsätzen auf dem Eisfeld und forderte mehrere tausend Franken. Die Polizei räumte das Eisfeld. Spürhunde fanden nichts. Der Täter ist laut Polizei noch unbekannt."
+    }
+  ],
+  "title": "HCD raus am Spengler Cup, drei Schweizer auf dem Podest in Bormio, Bombendrohung in Lachen",
+  "caption": "Titelverteidiger HC Davos verliert am Spengler Cup im Viertelfinal 3:4 gegen Ilves Tampere, heute spielen die SCL Tigers im Halbfinal. Im Super-G von Bormio gewinnt Raphael Haaser vor Stefan Rogentin, Marco Odermatt und Lenz Hächler teilen sich Rang drei. In Lachen SZ wurde ein Eisfeld nach einer telefonischen Bombendrohung evakuiert, gefunden wurde nichts.",
+  "hashtags": ["schweiz", "news", "swissnews", "spenglercup", "skialpin"]
+}
