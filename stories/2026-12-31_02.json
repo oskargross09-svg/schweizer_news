@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-31",
+  "edition": "abend",
+  "say": {},
+  "scenes": [
+    {
+      "type": "headline",
+      "label": "Wetter",
+      "headline": "Sturmtief Eric erreicht morgen die Schweiz",
+      "source": "Quelle: SRF, watson",
+      "vo": "Das neue Jahr beginnt stürmisch. Morgen zieht Sturmtief Eric über die Schweiz. Die Wetterdienste warnen vor Orkanböen."
+    },
+    {
+      "type": "number",
+      "label": "Was kommt?",
+      "number": "160",
+      "unit": "km/h",
+      "text": "Böen sind auf exponierten Berggipfeln möglich",
+      "source": "Quelle: SRF, euronews",
+      "vo": "Was kommt auf uns zu? Ab Freitagmittag erreicht der Sturm zuerst den Westen und den Jura. Am stärksten wird er am Abend. Im Flachland sind Böen um hundert Kilometer pro Stunde möglich, auf den Bergen bis hundertsechzig. In der Nacht auf Samstag lässt der Wind rasch nach."
+    },
+    {
+      "type": "number",
+      "label": "Wer ist betroffen?",
+      "number": "4",
+      "unit": "von 5",
+      "text": "Warnstufe «grosse Gefahr» in Teilen der Schweiz",
+      "source": "Quelle: MeteoSchweiz, watson",
+      "vo": "Wer ist betroffen? MeteoSchweiz warnt in weiten Teilen des Landes vor erheblicher Gefahr. In einigen Regionen gilt sogar Stufe vier von fünf. Bäume können umstürzen, Dächer beschädigt werden. Auch Bahn und Strassen können gestört sein."
+    },
+    {
+      "type": "place",
+      "label": "Erste Folgen",
+      "place": "Genf",
+      "lat": 46.2095,
+      "lon": 6.1585,
+      "line": "Quai Gustave-Ador · Silvesterfest abgesagt",
+      "source": "Quelle: SRF, watson",
+      "vo": "Erste Folgen gibt es schon heute. Die Stadt Genf hat ihr Silvesterfest und das Feuerwerk am Seeufer abgesagt. Der Abbau morgen wäre zu gefährlich, sagt die Stadt. Im Berner Oberland stehen wegen des Winds bereits einige Skilifte still."
+    },
+    {
+      "type": "statement",
+      "source": "Quelle: Polizei Genf, MeteoNews",
+      "text": [
+        "Wälder und Bäume meiden.",
+        "Lose Gegenstände im Freien sichern."
+      ],
+      "vo": "Die Behörden raten, Wälder und Bäume zu meiden. Lose Gegenstände draussen solltest du sichern."
+    },
+    {
+      "type": "number",
+      "label": "Wie geht es weiter?",
+      "number": "120",
+      "unit": "cm",
+      "text": "Neuschnee bis Samstagabend im Wallis und in den Berner Alpen möglich",
+      "source": "Quelle: Naturgefahrenbulletin, watson",
+      "vo": "Wie geht es weiter? In den Bergen bringt Eric auch viel Schnee. Im Wallis und in den Berner Alpen ist bis Samstagabend bis zu ein Meter zwanzig Neuschnee möglich. Der Sturm selbst ist am Samstagmorgen vorbei."
+    }
+  ],
+  "title": "Sturmtief Eric: Orkanböen bis 160 km/h zum Start ins neue Jahr",
+  "caption": "Sturmtief Eric erreicht die Schweiz am Neujahrstag ab Mittag, mit Böen um 100 km/h im Flachland und bis 160 km/h auf den Bergen. MeteoSchweiz warnt in Teilen des Landes mit Stufe 4 von 5, Genf hat sein Silvesterfest und das Feuerwerk abgesagt. In der Nacht auf Samstag lässt der Wind nach, in den Alpen fällt viel Neuschnee.",
+  "hashtags": [
+    "schweiz",
+    "news",
+    "swissnews",
+    "sturm",
+    "wetter"
+  ]
+}
