@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-31",
+  "edition": "morgen",
+  "say": {
+    "College": "Kolledsch"
+  },
+  "scenes": [
+    {
+      "type": "recap",
+      "title": "Das Wichtigste seit gestern",
+      "items": [
+        {
+          "label": "Mobiliar",
+          "text": "Datenleck trifft viel mehr Kunden"
+        },
+        {
+          "label": "Davos",
+          "text": "Tigers verpassen den Final"
+        },
+        {
+          "label": "Kanton Bern",
+          "text": "104 Einbrüche über Weihnachten"
+        }
+      ],
+      "vo": "Das Wichtigste seit gestern. Vom Cyberangriff auf die Mobiliar sind viel mehr Kunden betroffen als gedacht. Die SCL Tigers scheiden am Spengler Cup im Halbfinal aus. Und im Kanton Bern meldet die Polizei hundertvier Einbrüche über Weihnachten."
+    },
+    {
+      "type": "number",
+      "label": "1 · Mobiliar",
+      "number": "0,7",
+      "unit": "Mio. Kunden",
+      "text": "sind laut Mobiliar vom Datenleck betroffen",
+      "source": "Quelle: Keystone-SDA, AWP",
+      "vo": "Beim Angriff auf die Mobiliar gelangten Daten von knapp siebenhunderttausend Kunden an Unbekannte. Mitte Dezember war noch von über zehntausend die Rede. Betroffen sind Namen, Kundennummern und E-Mail-Adressen. Passwörter nicht, sagt der Versicherer."
+    },
+    {
+      "type": "headline",
+      "label": "2 · Davos",
+      "headline": "Tigers verpassen den Spengler-Cup-Final",
+      "source": "Quelle: SRF, SwissHabs",
+      "vo": "Die SCL Tigers verlieren den Halbfinal gegen eine amerikanische College-Auswahl eins zu fünf. Damit ist kein Schweizer Team mehr dabei. Im Final spielen die Amerikaner heute Mittag gegen Frölunda."
+    },
+    {
+      "type": "number",
+      "label": "3 · Kanton Bern",
+      "number": "104",
+      "unit": "Fälle",
+      "text": "Einbruch- und Einschleich|diebstähle über Weihnachten",
+      "source": "Quelle: Kantonspolizei Bern, Berner Zeitung",
+      "vo": "Über die Weihnachtstage registrierte die Kantonspolizei Bern hundertvier Einbruch- und Einschleich|diebstähle. Zwölf mutmassliche Täter wurden angehalten. Die Polizei rät, Türen und Fenster immer abzuschliessen."
+    }
+  ],
+  "title": "Datenleck bei der Mobiliar, Tigers raus am Spengler Cup, 104 Einbrüche im Kanton Bern",
+  "caption": "Vom Cyberangriff auf die Mobiliar sind laut dem Versicherer knapp 700 000 Kunden betroffen, Passwörter seien nicht abgeflossen. Die SCL Tigers verlieren den Spengler-Cup-Halbfinal 1:5 gegen die US Collegiate Selects, die heute im Final auf Frölunda treffen. Die Kantonspolizei Bern registrierte über Weihnachten 104 Einbrüche und hielt zwölf mutmassliche Täter an.",
+  "hashtags": [
+    "schweiz",
+    "news",
+    "swissnews",
+    "mobiliar",
+    "spenglercup"
+  ]
+}
