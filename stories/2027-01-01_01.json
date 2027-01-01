@@ -1,0 +1,50 @@
+{
+  "date": "2027-01-01",
+  "edition": "morgen",
+  "say": {
+    "Crans-Montana": "Krang-Montana",
+    "Constellation": "Konstelasjong",
+    "Grône": "Grohn"
+  },
+  "scenes": [
+    {
+      "type": "recap",
+      "title": "Das Wichtigste seit gestern",
+      "items": [
+        {"label": "Crans-Montana", "text": "Gedenken ein Jahr nach Brand"},
+        {"label": "Schweiz", "text": "Neue Preise für Briefe"},
+        {"label": "Wetter", "text": "Sturmtief Eric kommt heute"}
+      ],
+      "vo": "Das Wichtigste seit gestern. Crans-Montana gedenkt der Opfer der Brandkatastrophe vor einem Jahr. Seit heute gelten neue Preise für Briefe und die Serafe-Abgabe. Und Sturmtief Eric erreicht heute die Schweiz."
+    },
+    {
+      "type": "place",
+      "label": "1 · Crans-Montana",
+      "place": "Crans-Montana",
+      "lat": 46.3110,
+      "lon": 7.4800,
+      "line": "Kanton Wallis · Jahrestag des Brands",
+      "source": "Quelle: SRF, Keystone-SDA",
+      "vo": "In Crans-Montana läuteten um ein Uhr siebenundzwanzig die Kirchenglocken. Genau dann brach vor einem Jahr in der Bar Constellation das Feuer aus. Einundvierzig Menschen starben. Um zehn Uhr beginnt in Grône die Gedenkfeier mit Bundespräsident Cassis."
+    },
+    {
+      "type": "number",
+      "label": "2 · Neu ab heute",
+      "number": "1,40",
+      "unit": "Fr.",
+      "text": "kostet ein A-Post-Brief, 20 Rappen mehr als bisher",
+      "source": "Quelle: SRF, Keystone-SDA",
+      "vo": "Ab heute kostet ein A-Post-Brief einen Franken vierzig, zwanzig Rappen mehr. Günstiger wird die Serafe-Abgabe: Haushalte zahlen neu dreihundertzwölf statt dreihundertfünfunddreissig Franken im Jahr."
+    },
+    {
+      "type": "headline",
+      "label": "3 · Wetter",
+      "headline": "Sturmtief Eric erreicht heute die Schweiz",
+      "source": "Quelle: MeteoSchweiz, SRF",
+      "vo": "Sturmtief Eric erreicht die Schweiz ab heute Mittag, zuerst im Nordwesten. Der Bund warnt vor Böen bis hundertsechzig Kilometer pro Stunde."
+    }
+  ],
+  "title": "Gedenken in Crans-Montana, neue Post- und Serafe-Preise, Sturmtief Eric",
+  "caption": "Ein Jahr nach dem Brand in der Bar «Le Constellation» mit 41 Toten gedenkt Crans-Montana der Opfer, die offizielle Feier mit Bundespräsident Ignazio Cassis findet um 10 Uhr in Grône statt. Ab heute kostet ein A-Post-Brief 1.40 Franken, die Serafe-Abgabe sinkt auf 312 Franken pro Jahr. Sturmtief Eric erreicht die Schweiz ab Mittag mit Böen bis 160 km/h.",
+  "hashtags": ["schweiz", "news", "swissnews", "cransmontana", "sturm"]
+}
