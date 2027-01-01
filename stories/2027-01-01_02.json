@@ -1,0 +1,61 @@
+{
+  "date": "2027-01-01",
+  "edition": "abend",
+  "say": {
+    "Crans-Montana": "Krang-Montana",
+    "Constellation": "Konstelasjong",
+    "Grône": "Grohn"
+  },
+  "scenes": [
+    {
+      "type": "headline",
+      "label": "Unglück",
+      "headline": "Schweiz gedenkt der Brandopfer",
+      "source": "Quelle: SRF, Keystone-SDA",
+      "vo": "Ein Jahr nach der Brandkatastrophe von Crans-Montana hat die Schweiz heute der Opfer gedacht. In der Bar Le Constellation starben in der Neujahrsnacht einundvierzig Menschen. Hundertfünfzehn wurden verletzt, viele davon schwer."
+    },
+    {
+      "type": "place",
+      "label": "Gedenkfeier",
+      "place": "Grône",
+      "lat": 46.2514,
+      "lon": 7.4589,
+      "line": "Kanton Wallis · Rund 500 Gäste",
+      "source": "Quelle: Kanton Wallis, SRF",
+      "vo": "Die offizielle Feier fand auf Wunsch der Familien in Grône im Rhonetal statt. Rund fünfhundert Menschen nahmen teil, darunter Angehörige und Überlebende, sagt der Kanton Wallis. Auch Italien und Frankreich gedachten der Opfer, unter ihnen junge Menschen aus beiden Ländern."
+    },
+    {
+      "type": "statement",
+      "text": [
+        "Cassis: «Sie haben ein Recht auf Wahrheit.»",
+        "«Sie haben ein Recht auf Gerechtigkeit.»"
+      ],
+      "vo": "Bundespräsident Ignazio Cassis sprach direkt zu den Familien: Sie haben ein Recht auf Wahrheit. Sie haben ein Recht auf Gerechtigkeit."
+    },
+    {
+      "type": "number",
+      "label": "Strafverfahren",
+      "number": "17",
+      "unit": "Personen",
+      "text": "beschuldigt: Betreiber der Bar, Politiker, Gemeinde|angestellte",
+      "source": "Quelle: SRF, nau.ch",
+      "vo": "Die Walliser Staatsanwaltschaft ermittelt gegen siebzehn Personen. Darunter sind das Betreiberpaar der Bar sowie aktuelle und frühere Politiker und Angestellte der Gemeinde. Der Vorwurf lautet unter anderem auf fahrlässige Tötung. Es gilt die Unschuldsvermutung."
+    },
+    {
+      "type": "headline",
+      "label": "Justiz",
+      "headline": "Gutachten zur Brandursache folgt 2027",
+      "source": "Quelle: SRF, nau.ch",
+      "vo": "Wie geht es weiter? Die Akten umfassen schon über zehntausend Seiten. Das entscheidende Gutachten zur Brandursache soll in der ersten Jahreshälfte vorliegen. Einen Termin für einen Prozess gibt es noch nicht."
+    }
+  ],
+  "title": "Ein Jahr nach Crans-Montana: Gedenkfeier in Grône und Stand der Ermittlungen",
+  "caption": "Ein Jahr nach dem Brand in der Bar «Le Constellation» mit 41 Toten und 115 Verletzten hat die Schweiz in Grône VS der Opfer gedacht, rund 500 Menschen nahmen teil. Bundespräsident Ignazio Cassis sagte den Angehörigen, sie hätten ein Recht auf Wahrheit und Gerechtigkeit. Die Staatsanwaltschaft ermittelt gegen 17 Beschuldigte, das Gutachten zur Brandursache wird im ersten Halbjahr 2027 erwartet. Es gilt die Unschuldsvermutung.",
+  "hashtags": [
+    "schweiz",
+    "news",
+    "swissnews",
+    "cransmontana",
+    "wallis"
+  ]
+}
