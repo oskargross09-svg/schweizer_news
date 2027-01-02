@@ -1,0 +1,65 @@
+{
+  "date": "2027-01-02",
+  "edition": "morgen",
+  "say": {
+    "Chasseral": "Schasseral"
+  },
+  "scenes": [
+    {
+      "type": "recap",
+      "title": "Das Wichtigste seit gestern",
+      "items": [
+        {
+          "label": "Sturm",
+          "text": "Eric bringt Böen bis 150 km/h"
+        },
+        {
+          "label": "Zürich",
+          "text": "17 Festnahmen an Silvester"
+        },
+        {
+          "label": "St. Gallen",
+          "text": "So viele Einsätze wie nie"
+        }
+      ],
+      "vo": "Das Wichtigste seit gestern. Sturmtief Eric ist mit heftigen Böen über die Schweiz gezogen. In Zürich hat die Polizei an Silvester siebzehn Personen festgenommen. Und in St. Gallen musste die Polizei so oft ausrücken wie noch nie an einem Jahreswechsel."
+    },
+    {
+      "type": "place",
+      "label": "1 · Sturm Eric",
+      "place": "Chasseral",
+      "lat": 47.1333,
+      "lon": 7.0539,
+      "line": "Berner Jura · Böen bis 150 km/h",
+      "source": "Quelle: SRF, Keystone-SDA",
+      "vo": "Auf dem Chasseral im Berner Jura hat der Wind hundertfünfzig Kilometer pro Stunde erreicht. In mehreren Kantonen fiel der Strom aus. Umgestürzte Bäume sperrten Strassen, Swiss strich zehn Flüge. Heute Morgen soll der Wind nachlassen, sagt SRF Meteo."
+    },
+    {
+      "type": "number",
+      "label": "2 · Zürich",
+      "number": "17",
+      "unit": "",
+      "text": "Festnahmen in der Silvesternacht, sagt die Stadtpolizei",
+      "source": "Quelle: SRF, Stadtpolizei Zürich",
+      "vo": "In Zürich nahm die Stadtpolizei in der Silvesternacht siebzehn Personen fest. Zwei von ihnen sollen eine Feuerwerksbatterie in eine Menschenmenge abgefeuert haben. Am Hauptbahnhof meldet die Kantonspolizei zehn weitere Festnahmen."
+    },
+    {
+      "type": "number",
+      "label": "3 · St. Gallen",
+      "number": "120",
+      "unit": "",
+      "text": "Einsätze an Silvester, so viele wie nie",
+      "source": "Quelle: SRF, Kantonspolizei St. Gallen",
+      "vo": "Die Kantonspolizei St. Gallen zählte rund hundertzwanzig Einsätze. Das sind so viele wie noch nie an einem Jahreswechsel. Feuerwerk wurde auf Menschen abgefeuert, Briefkästen wurden gesprengt."
+    }
+  ],
+  "title": "Sturmtief Eric, 17 Festnahmen in Zürich, Rekord an Silvester-Einsätzen in St. Gallen",
+  "caption": "Sturmtief Eric brachte am Neujahrstag Böen bis 150 km/h auf dem Chasseral, Stromausfälle in mehreren Kantonen und zehn gestrichene Swiss-Flüge. In Zürich nahm die Stadtpolizei in der Silvesternacht 17 Personen fest, die Kantonspolizei am Hauptbahnhof weitere 10. Die Kantonspolizei St. Gallen leistete rund 120 Einsätze, so viele wie noch nie an einem Jahreswechsel.",
+  "hashtags": [
+    "schweiz",
+    "news",
+    "swissnews",
+    "sturm",
+    "silvester"
+  ]
+}
